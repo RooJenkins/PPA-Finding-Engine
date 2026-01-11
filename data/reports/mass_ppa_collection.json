@@ -1,0 +1,1943 @@
+{
+  "generated_at": "2026-01-09T15:49:22.627574",
+  "summary": {
+    "total": 234,
+    "coal_related": 117,
+    "total_capacity_mw": 390420.0,
+    "by_source": {
+      "Illinois ICC": 4,
+      "Georgia GPSC": 1,
+      "World Bank PPP": 4,
+      "IFC": 2,
+      "ADB": 2,
+      "India CERC": 161,
+      "South Africa NERSA": 3,
+      "Eskom": 8,
+      "ASX": 4,
+      "Indonesia": 5,
+      "Pakistan NEPRA": 7,
+      "Bangladesh BPDB": 3,
+      "Vietnam EVN": 5,
+      "Global Energy Monitor": 25
+    },
+    "by_country": {
+      "United States": 14,
+      "Vietnam": 6,
+      "International": 2,
+      "Africa": 1,
+      "India": 163,
+      "Laos": 1,
+      "Pakistan": 8,
+      "South Africa": 11,
+      "Australia": 4,
+      "Indonesia": 5,
+      "Bangladesh": 3,
+      "China": 2,
+      "Taiwan": 1,
+      "Japan": 2,
+      "South Korea": 3,
+      "Poland": 2,
+      "Germany": 2,
+      "Turkey": 2,
+      "Russia": 2
+    },
+    "by_fuel_type": {
+      "coal": 117,
+      "hydro": 1
+    }
+  },
+  "ppas": [
+    {
+      "source": "Illinois ICC",
+      "title": "Electric Choice",
+      "url": "https://plugin.illinois.gov/",
+      "state": "Illinois",
+      "country": "United States",
+      "document_type": "PUC Filing"
+    },
+    {
+      "source": "Illinois ICC",
+      "title": "Alternative Retail Electric Suppliers",
+      "url": "https://www.icc.illinois.gov/authority/alternative-retail-electric-suppliers",
+      "state": "Illinois",
+      "country": "United States",
+      "document_type": "PUC Filing"
+    },
+    {
+      "source": "Illinois ICC",
+      "title": "Electric Utility",
+      "url": "https://www.icc.illinois.gov/authority/electric-utility",
+      "state": "Illinois",
+      "country": "United States",
+      "document_type": "PUC Filing"
+    },
+    {
+      "source": "Illinois ICC",
+      "title": "Electric Vehicle Charging Station Installer",
+      "url": "https://www.icc.illinois.gov/authority/electric-vehicle-charging-station-installer",
+      "state": "Illinois",
+      "country": "United States",
+      "document_type": "PUC Filing"
+    },
+    {
+      "source": "Georgia GPSC",
+      "title": "Georgia Power Company's Rules and Regulations for Retail Electric Service",
+      "url": "https://www.georgiapower.com/content/dam/georgia-power/pdfs/residential-pdfs/tariffs/2024/rules-regs.pdf",
+      "state": "Georgia",
+      "country": "United States",
+      "document_type": "PUC Filing"
+    },
+    {
+      "source": "World Bank PPP",
+      "document_type": "PPA Template/Sample",
+      "url": "https://ppp.worldbank.org/sites/default/files/2021-08/2.1%20-%20Sample%201%20-%20Power%20Purchase%20Agreement%20(coal-fired%20plant).pdf",
+      "title": "Vietnam Coal-Fired Power Plant PPA (Sample 1)",
+      "country": "Vietnam",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "World Bank PPP",
+      "document_type": "PPA Template/Sample",
+      "url": "https://ppp.worldbank.org/sites/default/files/2024-08/energy%20ppa%205.pdf",
+      "title": "Annotated Power Purchase Agreement Template",
+      "country": "International"
+    },
+    {
+      "source": "World Bank PPP",
+      "document_type": "PPA Template/Sample",
+      "url": "https://ppp.worldbank.org/sites/default/files/2024-09/Africa_Understanding_Power_Purchase_Agreements_0.pdf",
+      "title": "Understanding PPAs - Africa Handbook",
+      "country": "Africa"
+    },
+    {
+      "source": "World Bank PPP",
+      "document_type": "PPA Template/Sample",
+      "url": "https://ppp.worldbank.org/sites/default/files/2024-09/energy%20ppa%203.pdf",
+      "title": "Power Purchase Agreement Example 3",
+      "country": "International"
+    },
+    {
+      "source": "IFC",
+      "document_type": "Project Finance Reference",
+      "title": "Tata Mundra UMPP (India)",
+      "capacity_mw": 4000,
+      "fuel_type": "coal",
+      "country": "India"
+    },
+    {
+      "source": "IFC",
+      "document_type": "Project Finance Reference",
+      "title": "Nam Theun 2 Hydropower (Laos)",
+      "capacity_mw": 1070,
+      "fuel_type": "hydro",
+      "country": "Laos"
+    },
+    {
+      "source": "ADB",
+      "document_type": "Project Reference",
+      "title": "Mundra UMPP Project Finance",
+      "capacity_mw": 4000,
+      "fuel_type": "coal",
+      "country": "India",
+      "url": "https://www.adb.org/projects/41946-014/main"
+    },
+    {
+      "source": "ADB",
+      "document_type": "Project Reference",
+      "title": "Jamshoro Power Generation",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "country": "Pakistan"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Rajiv Gandhi Combined Cycle Power Project, Kayamkulam Stage-I (359.58 MW) for ",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.281_2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 58.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Vindhyachal Super Thermal Power Station Stage III (1000 MW) for the period fro",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.260_09.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for revision of Normative Annual Plant Availability Factor in respect of NTPCs Power Statio",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petitio_No.189-2010_245_2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1600.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Badarpur Thermal Power Station (705 MW) for the period from 1.4.2009 to 31.3.2",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No._332_09.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 705.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of the order dated 10.5.2011 in Petition No.75/2010 regarding fixation of generation tariff o",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_Nos.14-15-18%20_19_RP_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for review of Order dated 28/04/2011 passed by the commission in Petition No. 150/2009 for ",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No._11_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1600.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for revision of fixed charges due to additional capital expenditure incurred during 2004-05",
+      "url": "https://cercind.gov.in/2011/ROP/rop_23_2007.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 586.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of revised fixed charges for the period 2004-09, after considering the impact of additional",
+      "url": "https://cercind.gov.in/2011/ROP/rop_149_2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of deferred elements tariff for the period from 1.4.2006 to 31.3.2009...Damodar Valley",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Petition_No._272_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Badarpur Thermal Power Station (705 MW) for the period from 1.4.2009 to 31.3.2",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No332_2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 705.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of tariff for Mejia Extension, Unit-IV during 1.4.2006 to 31.3.2009..Damo",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No279_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Rihand Super Thermal Power Station, Stage-I (1000MV) for the period from 1.4.2",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No261_2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Kahalgaon Super Thermal Power Station, Stage-II (1500MV) of NTPC, for the peri",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petiton_No282_2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff from Korba Super Thermal Power   Station, Stage-III (1 x 500 MW) for",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Petition_No247_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 500.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff for Feroze Gandhi Unchahar TPS, Stage-I (420 MW) for the period from 1.4.2009 to ",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_Petition_221_2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 420.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of Generation Tariff of Indira Sagar Power Station (8 X 125 MW) for the period 1.4.2009 to ",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No154_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 125.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Talcher Super Thermal Power Station, Stage-I (1000 MW) for the period from 1.4",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No228_2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff of Badarpur Thermal Power Station (705 MW) for the period from 1.4.2",
+      "url": "https://cercind.gov.in/2011/ROP/332_2009_11_10.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 705.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "1.Approval of tariff of Kahalgaon STPS, Stage-I (840 MW) for the period from 1.4.2009 to 31.3.2014.N",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No245_2009_189_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 840.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Kahalgaon Super Thermal Power Station, Stage-II (1500MV) of NTPC, for the peri",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No282_2009_new.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of tariff for Mejia Extension, Unit-IV during 1.4.2006 to 31.3.2009.Damod",
+      "url": "https://cercind.gov.in/2011/ROP/RoP in Petition_No.279-2010_along-withIA_18-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff of Badarpur Thermal Power Station (705 MW) for the period from 1.4.2",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.332-2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 705.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Rihand Super Thermal Power Station Stage-I (1000 MW) the period from 1.4.2004 ",
+      "url": "https://cercind.gov.in/2011/ROP/ROP_in_Petition_No._261-2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff for sale of power to the respondents for 425 MW from Korba STPS Stag",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._247-2010_DOH_25-08-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 425.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff of Singrauli Super Thermal Power Station (2000 MW) for the period fr",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._225-2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 2000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Talcher Super Thermal Power Station, Stage-I (1000 MW) for the period from 1.4",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_228-2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Signing of PPA by NTPC Ltd during the period October, 2010 to 5.1.2011 for supply of 37000 MW of ele",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._125-2011_DOH_07-07-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 37000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Badarpur Thermal Power Station (705 MW) for the period from 1.4.2009 to 31.3.2",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_332-2009_DOH_07-07-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 705.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Miscellaneous petition under Regulations 29 of the Central Electricity Regulatory Commission (Fees a",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_140-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Talcher Super Thermal Power Station, Stage-I (1000 MW) for the period from 1.4",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_RoP_in_Pet_No._228-2009_DOH_23-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff for Ramagundam STPS, Stage-III (500 MW) for the period from 1.4.2009 to 31.3.2014",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._256-2009_DOH_14-06-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 500.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff for Faridabad Gas Power Station (431.586 MW) for the period from 1.4.2009 to 31.3",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._280-2009_DOH_14-06-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 586.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff for Kawas Gas Power Station (656.20 MW) for the period from 1.4.2009 to 31.3.2014",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._285-2009_DOH_14-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 20.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Sipat STPS, Stage-II (1000 MW) for the period from 1.4.2004 to 31.3.2009.NTPC ",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_316-2009_DOH_14-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under section 62 and 79(1)(a) of the Electricity Act, 2003 read with Chapter-V of the Centr",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_257-2009_DOH_14-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Kahalgaon STPS, Stage-I (840 MW) for the period from 1.4.2004 to 31.3.2009.NTP",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_245-2009_HOH_14-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 840.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Badarpur Thermal Power Station (705 MW) for the period from 1.4.2009 to 31.3.2",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_332-2009_DOH_26-05-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 705.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff for Ramagundam Super Thermal Power Station, Stage-I & II (2100 MW) for the period",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._278-2009_DOH_21-04-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 2100.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Korba Super Thermal Power station (2100 MW) for the period from 1.4.2009 to 31",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_264-2009_DOH_24-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 2100.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of revised fixed charges on account of additional capital expenditure inc",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_181-2009_DOH_15-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 210.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for in-principle approval for procurement of generator at Rihand Super Thermal Power Statio",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_19-2010_10-02-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Revision of fixed charges due to additional capital expenditure incurred during the period 2004-09 a",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_193-2009_DOH_20-01.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 36.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff for power supplied from Talcher STPS, Stage-II (4 X 500 MW) for the ",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_179-2004_DOH_18-01-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 500.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff for National Capital Thermal Power Station, Stage-II (2 x 490 MW) for the period ",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_14-2010_DOH_11-01-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 490.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Anta Gas Power Station (419.33   MW) for the period from 01.04.2009 to 31.3.20",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No239.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 33.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff of Ratnagiri Gas & Power Private Limited pursuant to the judgment da",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._96-2007_DOH_12-07-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff of Ratnagiri Gas & Power Private Limited pursuant to Appellant Tribu",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_no_96-2007_DOH_12-05-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff for Assam Gas Based Power Project (291 MW) for the period 2009-14.No",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_295-2009_DOH_17-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 291.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Fixation of Tariff in respect of sale of power from Doyang Hydro Electric Project (3 x 25 MW) of Nor",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No._63_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 25.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Corrigendum to the \tRecord of Proceedings-Approval of Generation Tariff of Indira Sagar Power Statio",
+      "url": "https://cercind.gov.in/2011/ROP/Corigendum_RoP_in_Petition_No154_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 125.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of Generation Tariff of Indira Sagar Power Station (8 X 125 MW) U/C 79(1) of the CERC (Cond",
+      "url": "https://cercind.gov.in/2011/ROP/154.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 125.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of tariff for Mejia Extension, Unit-IV during 1.4.2006 to 31.3.2009Damoda",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_278-2010_doh_12-07-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of generation tariff for Chamera-I Hydroelectric project, (540 MW) for the period from 1.4.",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._84-2010-12-07-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 540.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of final generation tariff for Omkareshwar Hydro Electric Project (8 x 65 MW) for the perio",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_265-2009_DOH_15-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 65.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Re-determination of generation tariff for the period from 1.4.2008 to 31.3.2009 after considering th",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_207-2010_DOH_15-02-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 125.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Rangit Hydroelectric Project (3x 20 MW) for the period from 1.4.2009 to 31.3.2",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_121-2010_10-02-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 20.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Re-determination of generation tariff for the period from 1.4.2008 to 31.3.2009 after considering th",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_207-2010_DOH_11-01.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 125.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of tariff of Rangit Hydroelectric Project (3x 20 MW) for the period from 1.4.2009 to 31.3.2",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_121-2010_11-01-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 20.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of transmission tariff for transmission system associated with Farakka II",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.86_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for 400 kV D/C Gorakhpur \ufffd       Lucknow transmission line alon",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Petition_No._345_of_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Regulation 86 of the Central Electricity Regulatory Commission (Conduct of Business) ",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.56_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Regulation 86 of CERC (Conduct of Business) Regulations 1999 and CERC (Terms and Cond",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.30_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Regulation 86 of CERC (Conduct of Business) Regulations 1999 and CERC (Terms and Cond",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.136_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of the order dated 27.9.2011 in Petition No. 58/2011-\nApproval  of  transmission tariff   in ",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Review_Petition_No._23_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of transmission tariff of combined elements under Northern Region System ",
+      "url": "https://cercind.gov.in/2011/ROP/RoP%20in_Petition_No.19-201.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Regulation - 86 of CERC (Conduct of Business) Regulations 1999 and CERC (Terms and Co",
+      "url": "https://cercind.gov.in/2011/ROP/ROP_in_79_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under section 29 of the CERC (Fee and Charges or Regional Load Despatch Centre and other re",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Petition_No._140_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Regulation 86 of the Central Electricity Regulatory Commission (Conduct of Business) ",
+      "url": "https://cercind.gov.in/2011/ROP/ROP_in_305_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of order dated 5.5.52011 in Petition No. 193/2010 in respect of approval of transmission tari",
+      "url": "https://cercind.gov.in/2011/ROP/Draft_ROP_in_12_RP_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Regulation 86 of the CERC (Conduct of     Business) Regulations, 1999 and CERC (Terms",
+      "url": "https://cercind.gov.in/2011/ROP/Sirgned_order_in_ROP_in_174_TT_2011_transmission.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Regulation 86 of the CERC (Conduct of Business) Regulations, 1999 AND CERC (Terms and",
+      "url": "https://cercind.gov.in/2011/ROP/ROP_in_83_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Tariff of Western Regional System Strengthening Scheme \ufffd II (Project B & C) after concession period ",
+      "url": "https://cercind.gov.in/2011/ROP/176_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Regulation 86 of Central Electricity Regulatory Commission (Conduct of Business) Regu",
+      "url": "https://cercind.gov.in/2011/ROP/ROP_in_334_2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of order dated 28.4.2011 in Petition No.150/2009 for revision of fixed charges on account of ",
+      "url": "https://cercind.gov.in/2011/ROP/ROP_in_11-2011_in_150-2009.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 1600.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of Combined Transmission Tariff upto  the date of commercial operation  a",
+      "url": "https://cercind.gov.in/2011/ROP/RoP-in-petition-No-34-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Electricity Act, 2003  and  CERC (Terms and conditions of tariff) Regulations, 2009  ",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No29-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under regulation-86 of CERC (Conduct of Business) Regulations, 1999 and CERC (Terms and Con",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._347-2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of transmission tariff for 125 MVAR, 400 kV Bus Reactor at New Purnea sub",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._47-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under regulation-86 of CERC (Conduct of Business) Regulations, 1999 and CERC (Terms and Con",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._98-TT-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff from anticipated date of commercial operation to 31.3.2014 for ",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._132-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under regulation-86 of CERC (Conduct of Business) Regulations 1999 and CERC (Terms and Cond",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_100-TT-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under regulation-86 of CERC (Conduct of Business) Regulations, 1999 and CERC (Terms and Con",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_IN_99-TT-2011_04-08-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under regulation-86 of CERC (Conduct of Business) Regulations, 1999 and CERC (Terms and Con",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._144-2009_DOH_04-08-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for combined assets of 400 kV D/C Kanpur - Ballabhgarh transmis",
+      "url": "https://cercind.gov.in/2011/ROP/signed_order_in_ROP_17-2011_DOH_19-07-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for (i) 400/220 kV ICT-I at Wardha sub-station with associated ",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._335-2010_DOH_19-07-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of transmission tariff for the period 2009-14 for combined assets of Tirunelveli- Edamon 40",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._346-2010_DOH_19-07-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff from anticipated date of commercial operation to 31.3.2014 for ",
+      "url": "https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_15-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of transmission tariff for 400kV D/C Maithon RB-Maithon (PG) transmission",
+      "url": "https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_317-2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of transmission tariff for 220 kV D/C Vapi Khadoli transmission line alon",
+      "url": "https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_321-2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of transmission tariff for combined Asset-I (i) 400 kV D/C RAPP - Kankaro",
+      "url": "https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_340-2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of transmission tariff of combined assets of 765 kV S/C Bina-Gwalior line",
+      "url": "https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_349-2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of the order dated 8.3.2011 in Petition No. 123/2010 in respect of approval of transmission t",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_RoP_in_petition_No_04-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for determination of transmission tariff for the period 2009-14 for LILO of Vemagiri-Gajuwa",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_58-2011_DOH_28-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff from 1.4.2010 to 31.3.2014 for combined assets of 315 MVA 400/2",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_pet_No._269-2010_DOH_23-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for Pole-I of +/- 500 kV 2500 MW Baila- Bhiwandi HVDC Bi-pole i",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_pet_No._315_2010_DOH_23-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 2500.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of transmission tariff for 400 kV Korba Transmission System in Western Region for the perio",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._145-2009_01-07-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of final transmission tariff for the period 2009-14 and estimated additional capitalization",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._332_2010_DOH_07-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for 400 kV S/C Singurauli-Vindhyachal transmission line along w",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._286-2010_DOH_07-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 250.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of transmission tariff for transmission system associated with Kathalguri Gas based combine",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_313-2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for (a) Line reactors at Trichy and Madurai, (b) Bus reactors a",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_282-2010_DOH_19-05.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for 220/132 kV, 100 MVA ICT-II at Sitarganj along with associat",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_117-2010_DOH_19-05-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for 315 MVA 400/220 kV ICT-III at Ludhiana with associated bays",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_304-2010_DOH_05-05-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of transmission tariff for transmission associated with 400 kV Central Transmission Project",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_91-2009_DOH_15-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval for transmission tariff for transmission system associated with Vindhyachal Stage-I in West",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_275-2010_DOH_15-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of transmission tariff for 400 kV D/C Ramagudam-Bhadrawati (Chandrapur) Transmission system",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_271-2009_DOH_15-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for 400 kV D/C Kanpur-Ballabhgarh line along with its associate",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_329-2010_DOH_08-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for 400 kV 315 MVA Transformer at Bina under WRSS-VI Scheme in ",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_336-2010-DOH-08-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for combined asset of Ckt-I and Ckt-II of 400 kV, D/C Teesta (S",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_299-2010_DOH_24-02-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for 400 kV D/C Raigarh-Raipur transmission line along with bays",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_284-2010_DOH_22-02-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of transmission tariff for transmission system associated with NLC Stage-I transmission sys",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_90-2009_DOH_10-02-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section Electricity Act, 2003 and CERC (Terms and conditions of tariff) Regulations, ",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_278-2010_DOH_08-02-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for combined assets of (i) 765 kV S/C Bina-Gwalior transmission",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_291-2010_DOH_01-02-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of transmission tariff for 400 kV D/C Kaiga-Sirsi Transmission line in Southern Region for ",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_206-2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Determination of transmission tariff for combined assets of (i) 400/220 kV Damoh sub-station along w",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_217-2010_DOH_13-01.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of transmission tariff for (i) Ramagundam-Hyderabad 400 kV S/C line-2 in Southern Region an",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_178-2010_DOH_13-01-.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 500.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section 79(1)(c) and (f) of the Electricity Act,2003 read with CERC (Grant of Connect",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_122-2011_DOH_19-05-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section 79(1)(c) and (f) of the Electricity Act,2003 read with CERC (Grant of Connect",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._122-2011-5-05-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "1.Injection of power by LANCO Amarkantak Thermal Power Station into the regional grid as Unscheduled",
+      "url": "https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No_289-2010_290-2010_DOH_17-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Miscellaneous petition under Regulations 24 read with Regulation 111 of the Central Electricity Regu",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.199_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Conduct of NTPC Limited during October 2010 and 05.01.2011 in rushing to sign Power Purchase Agreeme",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.125_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 37000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Regulation 111 read with regulation 113 of the CERC (Conduct of Business) Regulations",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.212_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Relaxation of Heat Rate norms of Assam Gas Based Power Project and Agartala Gas Turbine Project unde",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.133_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Liquidation of arrears payments in installments in respect of provisional orders / final orders pass",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_177_2011_179_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under regulation 44 of the CERC (Terms and Conditions of Tariff) Regulations, 2009 read wit",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petiton_Nos_121_2011_etc.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Increase in operation and maintenance expenses on account of wage Revision from 1.1.2007 in respect ",
+      "url": "https://cercind.gov.in/2011/ROP/ROP_in_Petititon_No.201_2011_202_2011_and_203_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 210.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for remedies under Section 62 and 79 (1) (c) and (d) of the Electricity Act, 2003 read with",
+      "url": "https://cercind.gov.in/2011/ROP/Record_of_Proceedings_17_11.11-135-2011-ver-1_clean_.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Signing of PPA by NTPC Ltd during the period October, 2010 to 5.1.2011 for supply of 37000 MW of ele",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No125_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 37000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Miscellaneous petition under  Regulation 24 read with Regulation 111 of  the  Central Electricity Re",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_petition_No199_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Regulation 29 of the Central Electricity Regulatory Commission (Fee and Charges of Re",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_petition_No198_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Liquidation of arrears payments in installments in respect of provisional orders/final orders passed",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No177_179_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Regulation 12 & 13 of the CERC (Terms and Conditions of Tariff) Regulations, 2004 for",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_petition_No35_to_77_mp_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition    for remedies  under Section 62 and 79 (1) (c )  and (d)  of the Electricity Act, 2003 re",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_petition_No135_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Liquidation of arrears payments in installments in respect of provisional orders/final orders passed",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No._177_and_179_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Miscellaneous petition under Regulations 29 of the Central Electricity Regulatory Commission (Fees a",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_RoP_in_petition_No140_165.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Signing of PPA by NTPC during the period October, 2010 to 5.1.2011 for supply of 37000 MW of electri",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.125-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 37000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for remedies under Section 62 and 79 (1) (c ) and (d) of the Electricity Act, 2003 read wit",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._135-2011_DOH_08-09-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petitions under Section 62(6) read with Section 94 of the Electricity Act, 2003 and Regulation 22(ii",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._277_293--2010_DOH_09-08-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for remedies under Section 62 an d 79 (1) (c) and (d) of the Electricity Act, 2003 read wit",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._135-2011_DOH_26-07-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under section electricity Act, 2003 and CERC (Terms and conditions of tariff) Regulations, ",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._29-2011_DOH_02-08-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section 79 of Electricity Act 2003 praying for direction to Uttar Pradesh Power Corpo",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_248-2011_DOH_21-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval of revised fixed charges for the period 2004-09, due to additional capital expenditure incu",
+      "url": "https://cercind.gov.in/2011/ROP/signed_order_in_ROP_184-2009_DOH_09-06-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 460.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for Capital cost approval and determination of generation tariff of the 2 x 525 MW generati",
+      "url": "https://cercind.gov.in/2011/ROP/signed_order_in_ROP_274-2010_DOH_24-05-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 525.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Electricity Act, 2003 and CERC (Terms and conditions of tariff) Regulations, 2009 reg",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_29-2011_DOH_24-05-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Signing of PPA by NTPC Ltd during the period October, 2010 to 5.1.2011 for supply of 37000 MW of ele",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_no_125-2011_DOH_19-05-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 37000.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section 79 of the Electricity Act, 2003, seeking directions to M.P. Power generating ",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._45-2010_DOH_26-04-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Revision of norms for Target Availability in respect of Bhilai Expansion Power Project (2 x 250 MW) ",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._245-2010_DOH_21-04-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 250.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section Electricity Act, 2003 and CERC (Terms and conditions of tariff) Regulations, ",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_29-2011_DOH_21-04-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "1.Miscellaneous petition under Regulation 24 of the CERC (Conduct of Business) Regulations, 1999 for",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_21&22-2011_DOH_24-03-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section Electricity Act, 2003 and CERC (Terms and conditions of tariff) Regulations, ",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_29-2010_D.O.H._24.3.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Revision of norms for Target Availability in respect of Bhilai Expansion Power Project (2 x 250 MW) ",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_245-2010_DOH_22-02-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 250.0,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition for approval of tariff for Assam Gas Based Power Project (291 MW) for the period 2009-14.No",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_295-2009_22-02-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 291.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section 79 of the Electricity Act, 2003, seeking directions to M.P. Power generating ",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_45-2010_DOH_22-02.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section 62(6) read with Section 94 of the Electricity Act, 2003 and Regulation 22(iii",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_293-2010_DOH_08-02-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition under Section 62(6) read with Section 94 of the Electricity Act, 2003 and Regulation 22(iii",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_277-2010_08-02-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Petition Under Section 79 of Electricity Act 2003 Praying for Direction to U.P. Power Corporation Li",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_248-2010_DOH_20-01-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Miscellaneous Petition for issuing orders by the CERC to NTPC to submit the FERV computations for 07",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_RoP_in_Pet_No-249-2010.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "fuel_type": "coal"
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of order dated 5.5.2011 in Petition No. 193/2010 in respect of approval of transmission tarif",
+      "url": "https://cercind.gov.in/2011/ROP/RoP_in_review_Petition_No._12_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of the  order  of Hon`ble Commission dated 31.8.2010 in Petition No. 230/2009 pertaining to f",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No._6-2011_NLC.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 210.0
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of the  order  of Hon`ble Commission dated 27.6.2011 in Petition No. 231/2009 pertaining to f",
+      "url": "https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No17_2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of the order dated 8.3.2011 in Petition No. 123/2010 in respect of approval of transmission t",
+      "url": "https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._04-2011_DOH_18-08-2011.pdf",
+      "country": "India",
+      "document_type": "Tariff Order"
+    },
+    {
+      "source": "India CERC",
+      "title": "Review of order of Hon'ble Commission dated 31.8.2010 in Petition No. 230/2009 pertaining to fixatio",
+      "url": "https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_6-2011_doh_4-08-11.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "capacity_mw": 210.0
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Electricity",
+      "url": "https://www.nersa.org.zaelectricity",
+      "country": "South Africa",
+      "document_type": "Regulatory Decision"
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Electricity",
+      "url": "https://www.nersa.org.zaregulatory-reporting-manuals/electricity",
+      "country": "South Africa",
+      "document_type": "Regulatory Decision"
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Electricity Reporting Forms",
+      "url": "https://www.nersa.org.zaforms/electricity-reporting-forms",
+      "country": "South Africa",
+      "document_type": "Regulatory Decision"
+    },
+    {
+      "source": "Eskom",
+      "company": "Eskom",
+      "country": "South Africa",
+      "document_type": "Power Station Reference",
+      "title": "Medupi Power Station PPA",
+      "capacity_mw": 4764,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "Eskom",
+      "company": "Eskom",
+      "country": "South Africa",
+      "document_type": "Power Station Reference",
+      "title": "Kusile Power Station PPA",
+      "capacity_mw": 4800,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "Eskom",
+      "company": "Eskom",
+      "country": "South Africa",
+      "document_type": "Power Station Reference",
+      "title": "Kendal Power Station",
+      "capacity_mw": 4116,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "Eskom",
+      "company": "Eskom",
+      "country": "South Africa",
+      "document_type": "Power Station Reference",
+      "title": "Matimba Power Station",
+      "capacity_mw": 3990,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "Eskom",
+      "company": "Eskom",
+      "country": "South Africa",
+      "document_type": "Power Station Reference",
+      "title": "Lethabo Power Station",
+      "capacity_mw": 3708,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "Eskom",
+      "company": "Eskom",
+      "country": "South Africa",
+      "document_type": "Power Station Reference",
+      "title": "Tutuka Power Station",
+      "capacity_mw": 3654,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "Eskom",
+      "company": "Eskom",
+      "country": "South Africa",
+      "document_type": "Power Station Reference",
+      "title": "Duvha Power Station",
+      "capacity_mw": 3600,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "Eskom",
+      "company": "Eskom",
+      "country": "South Africa",
+      "document_type": "Power Station Reference",
+      "title": "Majuba Power Station",
+      "capacity_mw": 3843,
+      "fuel_type": "coal"
+    },
+    {
+      "source": "ASX",
+      "company": "AGL Energy",
+      "title": "AGL Energy - Power Purchase Agreements (ASX Disclosures)",
+      "url": "https://www.asx.com.au/asx/share-price-research/company/AGL",
+      "country": "Australia",
+      "document_type": "Corporate Disclosure Reference"
+    },
+    {
+      "source": "ASX",
+      "company": "Origin Energy",
+      "title": "Origin Energy - Power Purchase Agreements (ASX Disclosures)",
+      "url": "https://www.asx.com.au/asx/share-price-research/company/ORG",
+      "country": "Australia",
+      "document_type": "Corporate Disclosure Reference"
+    },
+    {
+      "source": "ASX",
+      "company": "Whitehaven Coal",
+      "title": "Whitehaven Coal - Power Purchase Agreements (ASX Disclosures)",
+      "url": "https://www.asx.com.au/asx/share-price-research/company/WHC",
+      "country": "Australia",
+      "document_type": "Corporate Disclosure Reference"
+    },
+    {
+      "source": "ASX",
+      "company": "Stanmore Resources",
+      "title": "Stanmore Resources - Power Purchase Agreements (ASX Disclosures)",
+      "url": "https://www.asx.com.au/asx/share-price-research/company/SMR",
+      "country": "Australia",
+      "document_type": "Corporate Disclosure Reference"
+    },
+    {
+      "source": "Indonesia",
+      "country": "Indonesia",
+      "document_type": "Power Plant Reference",
+      "title": "Suralaya PLTU (Java 9 & 10)",
+      "capacity_mw": 2000,
+      "fuel_type": "coal",
+      "company": "PLN"
+    },
+    {
+      "source": "Indonesia",
+      "country": "Indonesia",
+      "document_type": "Power Plant Reference",
+      "title": "Paiton PLTU Complex",
+      "capacity_mw": 4710,
+      "fuel_type": "coal",
+      "company": "PLN/IPP"
+    },
+    {
+      "source": "Indonesia",
+      "country": "Indonesia",
+      "document_type": "Power Plant Reference",
+      "title": "Tanjung Jati B PLTU",
+      "capacity_mw": 2640,
+      "fuel_type": "coal",
+      "company": "PLN"
+    },
+    {
+      "source": "Indonesia",
+      "country": "Indonesia",
+      "document_type": "Power Plant Reference",
+      "title": "Cirebon PLTU",
+      "capacity_mw": 1000,
+      "fuel_type": "coal",
+      "company": "Cirebon Electric"
+    },
+    {
+      "source": "Indonesia",
+      "country": "Indonesia",
+      "document_type": "Power Plant Reference",
+      "title": "Celukan Bawang PLTU",
+      "capacity_mw": 380,
+      "fuel_type": "coal",
+      "company": "PLN"
+    },
+    {
+      "source": "Pakistan NEPRA",
+      "country": "Pakistan",
+      "document_type": "IPP Reference",
+      "title": "Port Qasim Coal Power Project",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "Port Qasim Electric",
+      "term_years": 30
+    },
+    {
+      "source": "Pakistan NEPRA",
+      "country": "Pakistan",
+      "document_type": "IPP Reference",
+      "title": "Sahiwal Coal Power Project",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "Huaneng Shandong"
+    },
+    {
+      "source": "Pakistan NEPRA",
+      "country": "Pakistan",
+      "document_type": "IPP Reference",
+      "title": "Hub Power Company (HUBCO)",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "HUBCO"
+    },
+    {
+      "source": "Pakistan NEPRA",
+      "country": "Pakistan",
+      "document_type": "IPP Reference",
+      "title": "Engro Powergen Thar",
+      "capacity_mw": 660,
+      "fuel_type": "coal",
+      "company": "Engro Energy"
+    },
+    {
+      "source": "Pakistan NEPRA",
+      "country": "Pakistan",
+      "document_type": "IPP Reference",
+      "title": "Thar Coal Block II",
+      "capacity_mw": 660,
+      "fuel_type": "coal",
+      "company": "Sindh Engro"
+    },
+    {
+      "source": "Pakistan NEPRA",
+      "country": "Pakistan",
+      "document_type": "IPP Reference",
+      "title": "Lucky Electric Power",
+      "capacity_mw": 660,
+      "fuel_type": "coal",
+      "company": "Lucky Electric"
+    },
+    {
+      "source": "Pakistan NEPRA",
+      "country": "Pakistan",
+      "document_type": "IPP Reference",
+      "title": "China Power Hub Generation",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "CPHGC"
+    },
+    {
+      "source": "Bangladesh BPDB",
+      "country": "Bangladesh",
+      "document_type": "Power Plant Reference",
+      "title": "Payra Thermal Power Plant",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "BPDB"
+    },
+    {
+      "source": "Bangladesh BPDB",
+      "country": "Bangladesh",
+      "document_type": "Power Plant Reference",
+      "title": "Rampal Power Plant (Maitree)",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "BIFPCL"
+    },
+    {
+      "source": "Bangladesh BPDB",
+      "country": "Bangladesh",
+      "document_type": "Power Plant Reference",
+      "title": "Matarbari Ultra Super Critical",
+      "capacity_mw": 1200,
+      "fuel_type": "coal",
+      "company": "CPGCBL"
+    },
+    {
+      "source": "Vietnam EVN",
+      "country": "Vietnam",
+      "document_type": "Power Plant Reference",
+      "title": "Vinh Tan 4 Thermal Power",
+      "capacity_mw": 1200,
+      "fuel_type": "coal",
+      "company": "EVN"
+    },
+    {
+      "source": "Vietnam EVN",
+      "country": "Vietnam",
+      "document_type": "Power Plant Reference",
+      "title": "Duyen Hai 3 Thermal Power",
+      "capacity_mw": 1245,
+      "fuel_type": "coal",
+      "company": "EVN"
+    },
+    {
+      "source": "Vietnam EVN",
+      "country": "Vietnam",
+      "document_type": "Power Plant Reference",
+      "title": "Thai Binh 2 Thermal Power",
+      "capacity_mw": 1200,
+      "fuel_type": "coal",
+      "company": "EVN"
+    },
+    {
+      "source": "Vietnam EVN",
+      "country": "Vietnam",
+      "document_type": "Power Plant Reference",
+      "title": "Nghi Son 2 Thermal Power",
+      "capacity_mw": 1200,
+      "fuel_type": "coal",
+      "company": "Marubeni/KEPCO"
+    },
+    {
+      "source": "Vietnam EVN",
+      "country": "Vietnam",
+      "document_type": "Power Plant Reference",
+      "title": "Van Phong 1 Thermal Power",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "Sumitomo"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Waigaoqiao Power Station",
+      "capacity_mw": 5000,
+      "country": "China",
+      "company": "Shenergy"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Tuoketuo Power Station",
+      "capacity_mw": 6720,
+      "country": "China",
+      "company": "Datang"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Taichung Power Plant",
+      "capacity_mw": 5780,
+      "country": "Taiwan",
+      "company": "Taipower"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Hekinan Thermal Power Station",
+      "capacity_mw": 4100,
+      "country": "Japan",
+      "company": "Chubu Electric"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Hitachinaka Thermal Power Station",
+      "capacity_mw": 2000,
+      "country": "Japan",
+      "company": "TEPCO"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Dangjin Thermal Power",
+      "capacity_mw": 6040,
+      "country": "South Korea",
+      "company": "KEPCO"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Taean Thermal Power",
+      "capacity_mw": 6100,
+      "country": "South Korea",
+      "company": "KEPCO"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Samcheonpo Thermal Power",
+      "capacity_mw": 3240,
+      "country": "South Korea",
+      "company": "KOSPO"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Belchatow Power Station",
+      "capacity_mw": 5472,
+      "country": "Poland",
+      "company": "PGE"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Kozienice Power Station",
+      "capacity_mw": 4000,
+      "country": "Poland",
+      "company": "Enea"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Neurath Power Station",
+      "capacity_mw": 4400,
+      "country": "Germany",
+      "company": "RWE"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Niederaussem Power Station",
+      "capacity_mw": 3864,
+      "country": "Germany",
+      "company": "RWE"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Afsin-Elbistan Power Station",
+      "capacity_mw": 2795,
+      "country": "Turkey",
+      "company": "EUAS"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Soma Thermal Power Plant",
+      "capacity_mw": 1034,
+      "country": "Turkey",
+      "company": "EUAS"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Surgutskaya GRES-2",
+      "capacity_mw": 5597,
+      "country": "Russia",
+      "company": "OGK-4"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Reftinskaya GRES",
+      "capacity_mw": 3800,
+      "country": "Russia",
+      "company": "Enel Russia"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Gibson Generating Station",
+      "capacity_mw": 3340,
+      "country": "United States",
+      "state": "Indiana",
+      "company": "Duke Energy"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Miller Steam Plant",
+      "capacity_mw": 2822,
+      "country": "United States",
+      "state": "Alabama",
+      "company": "Alabama Power"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Scherer Power Plant",
+      "capacity_mw": 3520,
+      "country": "United States",
+      "state": "Georgia",
+      "company": "Georgia Power"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Bowen Power Plant",
+      "capacity_mw": 3160,
+      "country": "United States",
+      "state": "Georgia",
+      "company": "Georgia Power"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Monroe Power Plant",
+      "capacity_mw": 3280,
+      "country": "United States",
+      "state": "Michigan",
+      "company": "DTE Energy"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "W.A. Parish Generating Station",
+      "capacity_mw": 3653,
+      "country": "United States",
+      "state": "Texas",
+      "company": "NRG"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Martin Lake Steam Station",
+      "capacity_mw": 2380,
+      "country": "United States",
+      "state": "Texas",
+      "company": "Luminant"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Labadie Power Station",
+      "capacity_mw": 2389,
+      "country": "United States",
+      "state": "Missouri",
+      "company": "Ameren"
+    },
+    {
+      "source": "Global Energy Monitor",
+      "fuel_type": "coal",
+      "document_type": "Power Plant Reference",
+      "title": "Paradise Fossil Plant",
+      "capacity_mw": 2558,
+      "country": "United States",
+      "state": "Kentucky",
+      "company": "TVA"
+    }
+  ]
+}

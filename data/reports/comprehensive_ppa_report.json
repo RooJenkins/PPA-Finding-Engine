@@ -1,0 +1,144 @@
+{
+  "generated_at": "2026-01-09T15:18:20.844075",
+  "total_ppas": 14,
+  "statistics": {
+    "by_source": {
+      "SEC EDGAR": 3,
+      "World Bank/PPIAF": 4,
+      "South Africa NERSA": 7
+    },
+    "by_country": {
+      "United States": 3,
+      "Vietnam": 2,
+      "International": 2,
+      "South Africa": 7
+    },
+    "by_fuel_type": {
+      "nuclear": 1,
+      "coal": 1
+    },
+    "total_capacity_mw": 1002.0,
+    "average_term_years": 0
+  },
+  "ppas": [
+    {
+      "title": "Pacificorp Power Purchase Agreement (>1000kW)",
+      "url": "https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/dex1046b.htm",
+      "source": "SEC EDGAR",
+      "country": "United States",
+      "company": "Pacificorp",
+      "capacity_mw": null,
+      "term_years": null,
+      "fuel_type": "nuclear",
+      "state": "Michigan",
+      "price_per_mwh": null,
+      "parties": [],
+      "content_length": 460369,
+      "fetched": true,
+      "local_file": "data/raw/Pacificorp_Power_Purchase_Agreement___10.html"
+    },
+    {
+      "title": "AEP Power Supply Agreement",
+      "url": "https://www.sec.gov/Archives/edgar/data/49816/000119312510043155/dex102.htm",
+      "source": "SEC EDGAR",
+      "country": "United States",
+      "company": "AEP",
+      "capacity_mw": 1002.0,
+      "term_years": null,
+      "fuel_type": "coal",
+      "state": "Illinois",
+      "price_per_mwh": null,
+      "parties": [],
+      "content_length": 16462,
+      "fetched": true,
+      "local_file": "data/raw/AEP_Power_Supply_Agreement.html"
+    },
+    {
+      "title": "Master Power Purchase and Sale Agreement",
+      "url": "https://www.sec.gov/Archives/edgar/data/31978/000119312505099245/dex1003.htm",
+      "source": "SEC EDGAR",
+      "country": "United States",
+      "company": "Dominion",
+      "capacity_mw": null,
+      "term_years": null,
+      "fuel_type": null,
+      "state": "New York",
+      "price_per_mwh": null,
+      "parties": [],
+      "content_length": 194361,
+      "fetched": true,
+      "local_file": "data/raw/Master_Power_Purchase_and_Sale_Agreement.html"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "Power Purchase Agreement (PPA) (Example 1)",
+      "url": "https://ppp.worldbank.org/sites/default/files/2024-09/energy%20ppa%201_0.pdf",
+      "country": "Vietnam",
+      "document_type": "PPA Template",
+      "file_type": "pdf"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "Vietnam Coal-Fired Power Plant PPA",
+      "url": "https://ppp.worldbank.org/public-private-partnership/library/power-purchase-agreement-ppa-example-1",
+      "country": "Vietnam",
+      "description": "BOT Power Purchase Agreement for coal-fired power plant"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "Power Purchase Agreement Example (PPIAF)",
+      "url": "https://ppiaf.org/documents/1824",
+      "country": "International",
+      "description": "PPIAF sample PPA document"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "World Bank Energy PPAs Overview",
+      "url": "https://ppp.worldbank.org/sector/energy/energy-power-agreements/power-purchase-agreements",
+      "country": "International",
+      "description": "Collection of PPA resources"
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Electricity",
+      "url": "https://www.nersa.org.za/electricity",
+      "country": "South Africa"
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Invitation to comment - Consultation paper on the Redetermination of Eskom\u2019s Sixth Multi- Year Price",
+      "url": "https://www.nersa.org.za/file/8263",
+      "country": "South Africa"
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Invitation to submit written comments and attend a public hearing on Eskom\u2019s request for a temporary",
+      "url": "https://www.nersa.org.za/file/8259",
+      "country": "South Africa"
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Updated Media Statement - NERSA Approves the Appointment of Members of the Electricity Market Adviso",
+      "url": "https://www.nersa.org.za/file/8261",
+      "country": "South Africa"
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Electricity",
+      "url": "https://www.nersa.org.za/regulator-decisions/150",
+      "country": "South Africa"
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Electricity",
+      "url": "https://www.nersa.org.za/regulatory-reporting-manuals/electricity",
+      "country": "South Africa"
+    },
+    {
+      "source": "South Africa NERSA",
+      "title": "Electricity Reporting Forms",
+      "url": "https://www.nersa.org.za/forms/electricity-reporting-forms",
+      "country": "South Africa"
+    }
+  ]
+}

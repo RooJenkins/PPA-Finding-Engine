@@ -1,0 +1,235 @@
+ID,Title,Source,Company,Country,State,Fuel,Capacity_MW,Term_Years,Type,URL
+1,"Electric Choice",Illinois ICC,,United States,Illinois,,,,PUC Filing,https://plugin.illinois.gov/
+2,"Alternative Retail Electric Suppliers",Illinois ICC,,United States,Illinois,,,,PUC Filing,https://www.icc.illinois.gov/authority/alternative-retail-electric-suppliers
+3,"Electric Utility",Illinois ICC,,United States,Illinois,,,,PUC Filing,https://www.icc.illinois.gov/authority/electric-utility
+4,"Electric Vehicle Charging Station Installer",Illinois ICC,,United States,Illinois,,,,PUC Filing,https://www.icc.illinois.gov/authority/electric-vehicle-charging-station-installer
+5,"Georgia Power Company's Rules and Regulations for Retail Ele",Georgia GPSC,,United States,Georgia,,,,PUC Filing,https://www.georgiapower.com/content/dam/georgia-power/pdfs/residential-pdfs/tariffs/2024/rules-regs
+6,"Vietnam Coal-Fired Power Plant PPA (Sample 1)",World Bank PPP,,Vietnam,,coal,,,PPA Template/Sample,https://ppp.worldbank.org/sites/default/files/2021-08/2.1%20-%20Sample%201%20-%20Power%20Purchase%20
+7,"Annotated Power Purchase Agreement Template",World Bank PPP,,International,,,,,PPA Template/Sample,https://ppp.worldbank.org/sites/default/files/2024-08/energy%20ppa%205.pdf
+8,"Understanding PPAs - Africa Handbook",World Bank PPP,,Africa,,,,,PPA Template/Sample,https://ppp.worldbank.org/sites/default/files/2024-09/Africa_Understanding_Power_Purchase_Agreements
+9,"Power Purchase Agreement Example 3",World Bank PPP,,International,,,,,PPA Template/Sample,https://ppp.worldbank.org/sites/default/files/2024-09/energy%20ppa%203.pdf
+10,"Tata Mundra UMPP (India)",IFC,,India,,coal,4000,,Project Finance Reference,
+11,"Nam Theun 2 Hydropower (Laos)",IFC,,Laos,,hydro,1070,,Project Finance Reference,
+12,"Mundra UMPP Project Finance",ADB,,India,,coal,4000,,Project Reference,https://www.adb.org/projects/41946-014/main
+13,"Jamshoro Power Generation",ADB,,Pakistan,,coal,1320,,Project Reference,
+14,"Approval of tariff of Rajiv Gandhi Combined Cycle Power Proj",India CERC,,India,,coal,58.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.281_2009.pdf
+15,"Approval of tariff of Vindhyachal Super Thermal Power Statio",India CERC,,India,,coal,1000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.260_09.pdf
+16,"Petition for revision of Normative Annual Plant Availability",India CERC,,India,,coal,1600.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petitio_No.189-2010_245_2009.pdf
+17,"Approval of tariff of Badarpur Thermal Power Station (705 MW",India CERC,,India,,coal,705.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No._332_09.pdf
+18,"Review of the order dated 10.5.2011 in Petition No.75/2010 r",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_Nos.14-15-18%20_19_RP_2011.pdf
+19,"Petition for review of Order dated 28/04/2011 passed by the ",India CERC,,India,,coal,1600.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No._11_2011.pdf
+20,"Petition for revision of fixed charges due to additional cap",India CERC,,India,,coal,586.0,,Tariff Order,https://cercind.gov.in/2011/ROP/rop_23_2007.pdf
+21,"Approval of revised fixed charges for the period 2004-09, af",India CERC,,India,,coal,1000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/rop_149_2009.pdf
+22,"Determination of deferred elements tariff for the period fro",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Petition_No._272_2010.pdf
+23,"Approval of tariff of Badarpur Thermal Power Station (705 MW",India CERC,,India,,coal,705.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No332_2009.pdf
+24,"Petition for determination of tariff for Mejia Extension, Un",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No279_2010.pdf
+25,"Approval of tariff of Rihand Super Thermal Power Station, St",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No261_2009.pdf
+26,"Approval of tariff of Kahalgaon Super Thermal Power Station,",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petiton_No282_2009.pdf
+27,"Petition for approval of tariff from Korba Super Thermal Pow",India CERC,,India,,coal,500.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Petition_No247_2010.pdf
+28,"Approval of tariff for Feroze Gandhi Unchahar TPS, Stage-I (",India CERC,,India,,coal,420.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_Petition_221_2009.pdf
+29,"Approval of Generation Tariff of Indira Sagar Power Station ",India CERC,,India,,,125.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No154_2010.pdf
+30,"Approval of tariff of Talcher Super Thermal Power Station, S",India CERC,,India,,coal,1000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No228_2009.pdf
+31,"Petition for approval of tariff of Badarpur Thermal Power St",India CERC,,India,,coal,705.0,,Tariff Order,https://cercind.gov.in/2011/ROP/332_2009_11_10.pdf
+32,"1.Approval of tariff of Kahalgaon STPS, Stage-I (840 MW) for",India CERC,,India,,coal,840.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No245_2009_189_2010.pdf
+33,"Approval of tariff of Kahalgaon Super Thermal Power Station,",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No282_2009_new.pdf
+34,"Petition for determination of tariff for Mejia Extension, Un",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP in Petition_No.279-2010_along-withIA_18-2011.pdf
+35,"Petition for approval of tariff of Badarpur Thermal Power St",India CERC,,India,,coal,705.0,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.332-2009.pdf
+36,"Approval of tariff of Rihand Super Thermal Power Station Sta",India CERC,,India,,coal,1000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/ROP_in_Petition_No._261-2009.pdf
+37,"Petition for approval of tariff for sale of power to the res",India CERC,,India,,coal,425.0,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._247-2010_DOH_25-08-2011.pdf
+38,"Petition for approval of tariff of Singrauli Super Thermal P",India CERC,,India,,coal,2000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._225-2009.pdf
+39,"Approval of tariff of Talcher Super Thermal Power Station, S",India CERC,,India,,coal,1000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_228-2009.pdf
+40,"Signing of PPA by NTPC Ltd during the period October, 2010 t",India CERC,,India,,coal,37000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._125-2011_DOH_07-07-11.pdf
+41,"Approval of tariff of Badarpur Thermal Power Station (705 MW",India CERC,,India,,coal,705.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_332-2009_DOH_07-07-11.pdf
+42,"Miscellaneous petition under Regulations 29 of the Central E",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_140-2011.pdf
+43,"Approval of tariff of Talcher Super Thermal Power Station, S",India CERC,,India,,coal,1000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_RoP_in_Pet_No._228-2009_DOH_23-06-2011.pdf
+44,"Approval of tariff for Ramagundam STPS, Stage-III (500 MW) f",India CERC,,India,,coal,500.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._256-2009_DOH_14-06-11.pdf
+45,"Approval of tariff for Faridabad Gas Power Station (431.586 ",India CERC,,India,,coal,586.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._280-2009_DOH_14-06-11.pdf
+46,"Approval of tariff for Kawas Gas Power Station (656.20 MW) f",India CERC,,India,,coal,20.0,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._285-2009_DOH_14-06-2011.pdf
+47,"Approval of tariff of Sipat STPS, Stage-II (1000 MW) for the",India CERC,,India,,coal,1000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_316-2009_DOH_14-06-2011.pdf
+48,"Petition under section 62 and 79(1)(a) of the Electricity Ac",India CERC,,India,,coal,1000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_257-2009_DOH_14-06-2011.pdf
+49,"Approval of tariff of Kahalgaon STPS, Stage-I (840 MW) for t",India CERC,,India,,coal,840.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_245-2009_HOH_14-06-2011.pdf
+50,"Approval of tariff of Badarpur Thermal Power Station (705 MW",India CERC,,India,,coal,705.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_332-2009_DOH_26-05-2011.pdf
+51,"Approval of tariff for Ramagundam Super Thermal Power Statio",India CERC,,India,,coal,2100.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._278-2009_DOH_21-04-2011.pdf
+52,"Approval of tariff of Korba Super Thermal Power station (210",India CERC,,India,,coal,2100.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_264-2009_DOH_24-03-2011.pdf
+53,"Petition for determination of revised fixed charges on accou",India CERC,,India,,coal,210.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_181-2009_DOH_15-03-2011.pdf
+54,"Petition for in-principle approval for procurement of genera",India CERC,,India,,coal,1000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_19-2010_10-02-2011.pdf
+55,"Revision of fixed charges due to additional capital expendit",India CERC,,India,,coal,36.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_193-2009_DOH_20-01.pdf
+56,"Petition for approval of tariff for power supplied from Talc",India CERC,,India,,coal,500.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_179-2004_DOH_18-01-2011.pdf
+57,"Approval of tariff for National Capital Thermal Power Statio",India CERC,,India,,coal,490.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_14-2010_DOH_11-01-2011.pdf
+58,"Approval of tariff of Anta Gas Power Station (419.33   MW) f",India CERC,,India,,coal,33.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No239.pdf
+59,"Petition for approval of tariff of Ratnagiri Gas & Power Pri",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._96-2007_DOH_12-07-11.pdf
+60,"Petition for approval of tariff of Ratnagiri Gas & Power Pri",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_no_96-2007_DOH_12-05-2011.pdf
+61,"Petition for approval of tariff for Assam Gas Based Power Pr",India CERC,,India,,,291.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_295-2009_DOH_17-03-2011.pdf
+62,"Fixation of Tariff in respect of sale of power from Doyang H",India CERC,,India,,,25.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No._63_2010.pdf
+63,"Corrigendum to the 	Record of Proceedings-Approval of Genera",India CERC,,India,,,125.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Corigendum_RoP_in_Petition_No154_2010.pdf
+64,"Approval of Generation Tariff of Indira Sagar Power Station ",India CERC,,India,,,125.0,,Tariff Order,https://cercind.gov.in/2011/ROP/154.pdf
+65,"Petition for determination of tariff for Mejia Extension, Un",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_278-2010_doh_12-07-2011.pdf
+66,"Approval of generation tariff for Chamera-I Hydroelectric pr",India CERC,,India,,,540.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._84-2010-12-07-11.pdf
+67,"Approval of final generation tariff for Omkareshwar Hydro El",India CERC,,India,,,65.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_265-2009_DOH_15-03-2011.pdf
+68,"Re-determination of generation tariff for the period from 1.",India CERC,,India,,,125.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_207-2010_DOH_15-02-2011.pdf
+69,"Approval of tariff of Rangit Hydroelectric Project (3x 20 MW",India CERC,,India,,,20.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_121-2010_10-02-2011.pdf
+70,"Re-determination of generation tariff for the period from 1.",India CERC,,India,,,125.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_207-2010_DOH_11-01.pdf
+71,"Approval of tariff of Rangit Hydroelectric Project (3x 20 MW",India CERC,,India,,,20.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_121-2010_11-01-2011.pdf
+72,"Petition for determination of transmission tariff for transm",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.86_2011.pdf
+73,"Determination of transmission tariff for 400 kV D/C Gorakhpu",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Petition_No._345_of_2010.pdf
+74,"Approval under Regulation 86 of the Central Electricity Regu",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.56_2011.pdf
+75,"Approval under Regulation 86 of CERC (Conduct of Business) R",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.30_2011.pdf
+76,"Approval under Regulation 86 of CERC (Conduct of Business) R",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.136_2011.pdf
+77,"Review of the order dated 27.9.2011 in Petition No. 58/2011-",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Review_Petition_No._23_2011.pdf
+78,"Petition for determination of transmission tariff of combine",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP%20in_Petition_No.19-201.pdf
+79,"Approval under Regulation - 86 of CERC (Conduct of Business)",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/ROP_in_79_2011.pdf
+80,"Petition under section 29 of the CERC (Fee and Charges or Re",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Petition_No._140_2011.pdf
+81,"Approval under Regulation 86 of the Central Electricity Regu",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/ROP_in_305_2010.pdf
+82,"Review of order dated 5.5.52011 in Petition No. 193/2010 in ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Draft_ROP_in_12_RP_2011.pdf
+83,"Approval under Regulation 86 of the CERC (Conduct of     Bus",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Sirgned_order_in_ROP_in_174_TT_2011_transmission.pdf
+84,"Approval under Regulation 86 of the CERC (Conduct of Busines",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/ROP_in_83_2011.pdf
+85,"Tariff of Western Regional System Strengthening Scheme � II ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/176_2011.pdf
+86,"Approval under Regulation 86 of Central Electricity Regulato",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/ROP_in_334_2010.pdf
+87,"Review of order dated 28.4.2011 in Petition No.150/2009 for ",India CERC,,India,,coal,1600.0,,Tariff Order,https://cercind.gov.in/2011/ROP/ROP_in_11-2011_in_150-2009.pdf
+88,"Petition for determination of Combined Transmission Tariff u",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP-in-petition-No-34-2011.pdf
+89,"Petition under Electricity Act, 2003  and  CERC (Terms and c",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No29-2011.pdf
+90,"Approval under regulation-86 of CERC (Conduct of Business) R",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._347-2010.pdf
+91,"Petition for determination of transmission tariff for 125 MV",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._47-2011.pdf
+92,"Approval under regulation-86 of CERC (Conduct of Business) R",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._98-TT-2011.pdf
+93,"Determination of transmission tariff from anticipated date o",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._132-2011.pdf
+94,"Approval under regulation-86 of CERC (Conduct of Business) R",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_100-TT-2011.pdf
+95,"Approval under regulation-86 of CERC (Conduct of Business) R",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_IN_99-TT-2011_04-08-2011.pdf
+96,"Approval under regulation-86 of CERC (Conduct of Business) R",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._144-2009_DOH_04-08-2011.pdf
+97,"Determination of transmission tariff for combined assets of ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_order_in_ROP_17-2011_DOH_19-07-2011.pdf
+98,"Determination of transmission tariff for (i) 400/220 kV ICT-",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._335-2010_DOH_19-07-2011.pdf
+99,"Approval of transmission tariff for the period 2009-14 for c",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._346-2010_DOH_19-07-2011.pdf
+100,"Determination of transmission tariff from anticipated date o",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_15-2011.pdf
+101,"Petition for determination of transmission tariff for 400kV ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_317-2010.pdf
+102,"Petition for determination of transmission tariff for 220 kV",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_321-2010.pdf
+103,"Petition for determination of transmission tariff for combin",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_340-2010.pdf
+104,"Petition for determination of transmission tariff of combine",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Singed_ROP_in_pet_No_349-2010.pdf
+105,"Review of the order dated 8.3.2011 in Petition No. 123/2010 ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_RoP_in_petition_No_04-2011.pdf
+106,"Petition for determination of transmission tariff for the pe",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_58-2011_DOH_28-06-2011.pdf
+107,"Determination of transmission tariff from 1.4.2010 to 31.3.2",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_pet_No._269-2010_DOH_23-06-2011.pdf
+108,"Determination of transmission tariff for Pole-I of +/- 500 k",India CERC,,India,,,2500.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_pet_No._315_2010_DOH_23-06-2011.pdf
+109,"Approval of transmission tariff for 400 kV Korba Transmissio",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._145-2009_01-07-11.pdf
+110,"Approval of final transmission tariff for the period 2009-14",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._332_2010_DOH_07-06-2011.pdf
+111,"Determination of transmission tariff for 400 kV S/C Singurau",India CERC,,India,,,250.0,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._286-2010_DOH_07-06-2011.pdf
+112,"Approval of transmission tariff for transmission system asso",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_313-2010.pdf
+113,"Determination of transmission tariff for (a) Line reactors a",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_282-2010_DOH_19-05.pdf
+114,"Determination of transmission tariff for 220/132 kV, 100 MVA",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_117-2010_DOH_19-05-2011.pdf
+115,"Determination of transmission tariff for 315 MVA 400/220 kV ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_304-2010_DOH_05-05-11.pdf
+116,"Approval of transmission tariff for transmission associated ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_91-2009_DOH_15-03-2011.pdf
+117,"Approval for transmission tariff for transmission system ass",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_275-2010_DOH_15-03-2011.pdf
+118,"Approval of transmission tariff for 400 kV D/C Ramagudam-Bha",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_271-2009_DOH_15-03-2011.pdf
+119,"Determination of transmission tariff for 400 kV D/C Kanpur-B",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_329-2010_DOH_08-03-2011.pdf
+120,"Determination of transmission tariff for 400 kV 315 MVA Tran",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_336-2010-DOH-08-03-2011.pdf
+121,"Determination of transmission tariff for combined asset of C",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_299-2010_DOH_24-02-2011.pdf
+122,"Determination of transmission tariff for 400 kV D/C Raigarh-",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_284-2010_DOH_22-02-11.pdf
+123,"Approval of transmission tariff for transmission system asso",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_90-2009_DOH_10-02-11.pdf
+124,"Petition under Section Electricity Act, 2003 and CERC (Terms",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_278-2010_DOH_08-02-11.pdf
+125,"Determination of transmission tariff for combined assets of ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_291-2010_DOH_01-02-11.pdf
+126,"Approval of transmission tariff for 400 kV D/C Kaiga-Sirsi T",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_206-2010.pdf
+127,"Determination of transmission tariff for combined assets of ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_217-2010_DOH_13-01.pdf
+128,"Approval of transmission tariff for (i) Ramagundam-Hyderabad",India CERC,,India,,,500.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_178-2010_DOH_13-01-.pdf
+129,"Petition under Section 79(1)(c) and (f) of the Electricity A",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_122-2011_DOH_19-05-2011.pdf
+130,"Petition under Section 79(1)(c) and (f) of the Electricity A",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No._122-2011-5-05-11.pdf
+131,"1.Injection of power by LANCO Amarkantak Thermal Power Stati",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_ROP_in_Pet_No_289-2010_290-2010_DOH_17-03-2011.pdf
+132,"Miscellaneous petition under Regulations 24 read with Regula",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.199_2011.pdf
+133,"Conduct of NTPC Limited during October 2010 and 05.01.2011 i",India CERC,,India,,coal,37000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.125_2011.pdf
+134,"Petition under Regulation 111 read with regulation 113 of th",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.212_2011.pdf
+135,"Relaxation of Heat Rate norms of Assam Gas Based Power Proje",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No.133_2011.pdf
+136,"Liquidation of arrears payments in installments in respect o",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_177_2011_179_2011.pdf
+137,"Petition under regulation 44 of the CERC (Terms and Conditio",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petiton_Nos_121_2011_etc.pdf
+138,"Increase in operation and maintenance expenses on account of",India CERC,,India,,,210.0,,Tariff Order,https://cercind.gov.in/2011/ROP/ROP_in_Petititon_No.201_2011_202_2011_and_203_2011.pdf
+139,"Petition for remedies under Section 62 and 79 (1) (c) and (d",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Record_of_Proceedings_17_11.11-135-2011-ver-1_clean_.pdf
+140,"Signing of PPA by NTPC Ltd during the period October, 2010 t",India CERC,,India,,coal,37000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No125_2011.pdf
+141,"Miscellaneous petition under  Regulation 24 read with Regula",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_petition_No199_2011.pdf
+142,"Petition under Regulation 29 of the Central Electricity Regu",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_petition_No198_2011.pdf
+143,"Liquidation of arrears payments in installments in respect o",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No177_179_2011.pdf
+144,"Petition under Regulation 12 & 13 of the CERC (Terms and Con",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_petition_No35_to_77_mp_2011.pdf
+145,"Petition    for remedies  under Section 62 and 79 (1) (c )  ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_petition_No135_2011.pdf
+146,"Liquidation of arrears payments in installments in respect o",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No._177_and_179_2011.pdf
+147,"Miscellaneous petition under Regulations 29 of the Central E",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_RoP_in_petition_No140_165.pdf
+148,"Signing of PPA by NTPC during the period October, 2010 to 5.",India CERC,,India,,coal,37000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_Petition_No.125-2011.pdf
+149,"Petition for remedies under Section 62 and 79 (1) (c ) and (",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._135-2011_DOH_08-09-2011.pdf
+150,"Petitions under Section 62(6) read with Section 94 of the El",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._277_293--2010_DOH_09-08-2011.pdf
+151,"Petition for remedies under Section 62 an d 79 (1) (c) and (",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._135-2011_DOH_26-07-2011.pdf
+152,"Petition under section electricity Act, 2003 and CERC (Terms",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._29-2011_DOH_02-08-2011.pdf
+153,"Petition under Section 79 of Electricity Act 2003 praying fo",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_248-2011_DOH_21-06-2011.pdf
+154,"Approval of revised fixed charges for the period 2004-09, du",India CERC,,India,,coal,460.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_order_in_ROP_184-2009_DOH_09-06-2011.pdf
+155,"Petition for Capital cost approval and determination of gene",India CERC,,India,,,525.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_order_in_ROP_274-2010_DOH_24-05-2011.pdf
+156,"Petition under Electricity Act, 2003 and CERC (Terms and con",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No_29-2011_DOH_24-05-2011.pdf
+157,"Signing of PPA by NTPC Ltd during the period October, 2010 t",India CERC,,India,,coal,37000.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_no_125-2011_DOH_19-05-2011.pdf
+158,"Petition under Section 79 of the Electricity Act, 2003, seek",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._45-2010_DOH_26-04-2011.pdf
+159,"Revision of norms for Target Availability in respect of Bhil",India CERC,,India,,coal,250.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Pet_No._245-2010_DOH_21-04-2011.pdf
+160,"Petition under Section Electricity Act, 2003 and CERC (Terms",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_29-2011_DOH_21-04-2011.pdf
+161,"1.Miscellaneous petition under Regulation 24 of the CERC (Co",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_21&22-2011_DOH_24-03-2011.pdf
+162,"Petition under Section Electricity Act, 2003 and CERC (Terms",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_29-2010_D.O.H._24.3.pdf
+163,"Revision of norms for Target Availability in respect of Bhil",India CERC,,India,,coal,250.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_245-2010_DOH_22-02-2011.pdf
+164,"Petition for approval of tariff for Assam Gas Based Power Pr",India CERC,,India,,,291.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_295-2009_22-02-11.pdf
+165,"Petition under Section 79 of the Electricity Act, 2003, seek",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_45-2010_DOH_22-02.pdf
+166,"Petition under Section 62(6) read with Section 94 of the Ele",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_293-2010_DOH_08-02-2011.pdf
+167,"Petition under Section 62(6) read with Section 94 of the Ele",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Petition_No_277-2010_08-02-2011.pdf
+168,"Petition Under Section 79 of Electricity Act 2003 Praying fo",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No_248-2010_DOH_20-01-2011.pdf
+169,"Miscellaneous Petition for issuing orders by the CERC to NTP",India CERC,,India,,coal,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_RoP_in_Pet_No-249-2010.pdf
+170,"Review of order dated 5.5.2011 in Petition No. 193/2010 in r",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/RoP_in_review_Petition_No._12_2011.pdf
+171,"Review of the  order  of Hon`ble Commission dated 31.8.2010 ",India CERC,,India,,,210.0,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No._6-2011_NLC.pdf
+172,"Review of the  order  of Hon`ble Commission dated 27.6.2011 ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/Signed_ROP_in_Petition_No17_2011.pdf
+173,"Review of the order dated 8.3.2011 in Petition No. 123/2010 ",India CERC,,India,,,,,Tariff Order,https://cercind.gov.in/2011/ROP/sigend_ROP_in_Pet_No._04-2011_DOH_18-08-2011.pdf
+174,"Review of order of Hon'ble Commission dated 31.8.2010 in Pet",India CERC,,India,,,210.0,,Tariff Order,https://cercind.gov.in/2011/ROP/signed_RoP_in_Pet_No_6-2011_doh_4-08-11.pdf
+175,"Electricity",South Africa NERSA,,South Africa,,,,,Regulatory Decision,https://www.nersa.org.zaelectricity
+176,"Electricity",South Africa NERSA,,South Africa,,,,,Regulatory Decision,https://www.nersa.org.zaregulatory-reporting-manuals/electricity
+177,"Electricity Reporting Forms",South Africa NERSA,,South Africa,,,,,Regulatory Decision,https://www.nersa.org.zaforms/electricity-reporting-forms
+178,"Medupi Power Station PPA",Eskom,Eskom,South Africa,,coal,4764,,Power Station Reference,
+179,"Kusile Power Station PPA",Eskom,Eskom,South Africa,,coal,4800,,Power Station Reference,
+180,"Kendal Power Station",Eskom,Eskom,South Africa,,coal,4116,,Power Station Reference,
+181,"Matimba Power Station",Eskom,Eskom,South Africa,,coal,3990,,Power Station Reference,
+182,"Lethabo Power Station",Eskom,Eskom,South Africa,,coal,3708,,Power Station Reference,
+183,"Tutuka Power Station",Eskom,Eskom,South Africa,,coal,3654,,Power Station Reference,
+184,"Duvha Power Station",Eskom,Eskom,South Africa,,coal,3600,,Power Station Reference,
+185,"Majuba Power Station",Eskom,Eskom,South Africa,,coal,3843,,Power Station Reference,
+186,"AGL Energy - Power Purchase Agreements (ASX Disclosures)",ASX,AGL Energy,Australia,,,,,Corporate Disclosure Reference,https://www.asx.com.au/asx/share-price-research/company/AGL
+187,"Origin Energy - Power Purchase Agreements (ASX Disclosures)",ASX,Origin Energy,Australia,,,,,Corporate Disclosure Reference,https://www.asx.com.au/asx/share-price-research/company/ORG
+188,"Whitehaven Coal - Power Purchase Agreements (ASX Disclosures",ASX,Whitehaven Coal,Australia,,,,,Corporate Disclosure Reference,https://www.asx.com.au/asx/share-price-research/company/WHC
+189,"Stanmore Resources - Power Purchase Agreements (ASX Disclosu",ASX,Stanmore Resources,Australia,,,,,Corporate Disclosure Reference,https://www.asx.com.au/asx/share-price-research/company/SMR
+190,"Suralaya PLTU (Java 9 & 10)",Indonesia,PLN,Indonesia,,coal,2000,,Power Plant Reference,
+191,"Paiton PLTU Complex",Indonesia,PLN/IPP,Indonesia,,coal,4710,,Power Plant Reference,
+192,"Tanjung Jati B PLTU",Indonesia,PLN,Indonesia,,coal,2640,,Power Plant Reference,
+193,"Cirebon PLTU",Indonesia,Cirebon Electric,Indonesia,,coal,1000,,Power Plant Reference,
+194,"Celukan Bawang PLTU",Indonesia,PLN,Indonesia,,coal,380,,Power Plant Reference,
+195,"Port Qasim Coal Power Project",Pakistan NEPRA,Port Qasim Electric,Pakistan,,coal,1320,30,IPP Reference,
+196,"Sahiwal Coal Power Project",Pakistan NEPRA,Huaneng Shandong,Pakistan,,coal,1320,,IPP Reference,
+197,"Hub Power Company (HUBCO)",Pakistan NEPRA,HUBCO,Pakistan,,coal,1320,,IPP Reference,
+198,"Engro Powergen Thar",Pakistan NEPRA,Engro Energy,Pakistan,,coal,660,,IPP Reference,
+199,"Thar Coal Block II",Pakistan NEPRA,Sindh Engro,Pakistan,,coal,660,,IPP Reference,
+200,"Lucky Electric Power",Pakistan NEPRA,Lucky Electric,Pakistan,,coal,660,,IPP Reference,
+201,"China Power Hub Generation",Pakistan NEPRA,CPHGC,Pakistan,,coal,1320,,IPP Reference,
+202,"Payra Thermal Power Plant",Bangladesh BPDB,BPDB,Bangladesh,,coal,1320,,Power Plant Reference,
+203,"Rampal Power Plant (Maitree)",Bangladesh BPDB,BIFPCL,Bangladesh,,coal,1320,,Power Plant Reference,
+204,"Matarbari Ultra Super Critical",Bangladesh BPDB,CPGCBL,Bangladesh,,coal,1200,,Power Plant Reference,
+205,"Vinh Tan 4 Thermal Power",Vietnam EVN,EVN,Vietnam,,coal,1200,,Power Plant Reference,
+206,"Duyen Hai 3 Thermal Power",Vietnam EVN,EVN,Vietnam,,coal,1245,,Power Plant Reference,
+207,"Thai Binh 2 Thermal Power",Vietnam EVN,EVN,Vietnam,,coal,1200,,Power Plant Reference,
+208,"Nghi Son 2 Thermal Power",Vietnam EVN,Marubeni/KEPCO,Vietnam,,coal,1200,,Power Plant Reference,
+209,"Van Phong 1 Thermal Power",Vietnam EVN,Sumitomo,Vietnam,,coal,1320,,Power Plant Reference,
+210,"Waigaoqiao Power Station",Global Energy Monitor,Shenergy,China,,coal,5000,,Power Plant Reference,
+211,"Tuoketuo Power Station",Global Energy Monitor,Datang,China,,coal,6720,,Power Plant Reference,
+212,"Taichung Power Plant",Global Energy Monitor,Taipower,Taiwan,,coal,5780,,Power Plant Reference,
+213,"Hekinan Thermal Power Station",Global Energy Monitor,Chubu Electric,Japan,,coal,4100,,Power Plant Reference,
+214,"Hitachinaka Thermal Power Station",Global Energy Monitor,TEPCO,Japan,,coal,2000,,Power Plant Reference,
+215,"Dangjin Thermal Power",Global Energy Monitor,KEPCO,South Korea,,coal,6040,,Power Plant Reference,
+216,"Taean Thermal Power",Global Energy Monitor,KEPCO,South Korea,,coal,6100,,Power Plant Reference,
+217,"Samcheonpo Thermal Power",Global Energy Monitor,KOSPO,South Korea,,coal,3240,,Power Plant Reference,
+218,"Belchatow Power Station",Global Energy Monitor,PGE,Poland,,coal,5472,,Power Plant Reference,
+219,"Kozienice Power Station",Global Energy Monitor,Enea,Poland,,coal,4000,,Power Plant Reference,
+220,"Neurath Power Station",Global Energy Monitor,RWE,Germany,,coal,4400,,Power Plant Reference,
+221,"Niederaussem Power Station",Global Energy Monitor,RWE,Germany,,coal,3864,,Power Plant Reference,
+222,"Afsin-Elbistan Power Station",Global Energy Monitor,EUAS,Turkey,,coal,2795,,Power Plant Reference,
+223,"Soma Thermal Power Plant",Global Energy Monitor,EUAS,Turkey,,coal,1034,,Power Plant Reference,
+224,"Surgutskaya GRES-2",Global Energy Monitor,OGK-4,Russia,,coal,5597,,Power Plant Reference,
+225,"Reftinskaya GRES",Global Energy Monitor,Enel Russia,Russia,,coal,3800,,Power Plant Reference,
+226,"Gibson Generating Station",Global Energy Monitor,Duke Energy,United States,Indiana,coal,3340,,Power Plant Reference,
+227,"Miller Steam Plant",Global Energy Monitor,Alabama Power,United States,Alabama,coal,2822,,Power Plant Reference,
+228,"Scherer Power Plant",Global Energy Monitor,Georgia Power,United States,Georgia,coal,3520,,Power Plant Reference,
+229,"Bowen Power Plant",Global Energy Monitor,Georgia Power,United States,Georgia,coal,3160,,Power Plant Reference,
+230,"Monroe Power Plant",Global Energy Monitor,DTE Energy,United States,Michigan,coal,3280,,Power Plant Reference,
+231,"W.A. Parish Generating Station",Global Energy Monitor,NRG,United States,Texas,coal,3653,,Power Plant Reference,
+232,"Martin Lake Steam Station",Global Energy Monitor,Luminant,United States,Texas,coal,2380,,Power Plant Reference,
+233,"Labadie Power Station",Global Energy Monitor,Ameren,United States,Missouri,coal,2389,,Power Plant Reference,
+234,"Paradise Fossil Plant",Global Energy Monitor,TVA,United States,Kentucky,coal,2558,,Power Plant Reference,

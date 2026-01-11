@@ -1,0 +1,59 @@
+# PPA Finding Engine - Python Dependencies
+
+# Web Scraping
+requests>=2.31.0
+httpx>=0.27.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+selenium>=4.18.0
+playwright>=1.41.0
+scrapy>=2.11.0
+
+# Rate Limiting & Caching
+ratelimit>=2.2.1
+diskcache>=5.6.0
+requests-cache>=1.2.0
+
+# PDF Processing
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+pypdf>=4.0.0
+
+# OCR
+pytesseract>=0.3.10
+pdf2image>=1.17.0
+Pillow>=10.2.0
+
+# NLP & Text Processing
+spacy>=3.7.0
+langdetect>=1.0.9
+
+# Data Storage
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9
+elasticsearch>=8.12.0
+
+# Data Processing
+pandas>=2.2.0
+openpyxl>=3.1.0
+pyyaml>=6.0.1
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+rich>=13.7.0
+click>=8.1.0
+tenacity>=8.2.0
+
+# Hashing & Deduplication
+xxhash>=3.4.0
+
+# Async Support
+aiohttp>=3.9.0
+aiofiles>=23.2.0
+
+# Development
+pytest>=8.0.0
+black>=24.1.0
+ruff>=0.2.0
+mypy>=1.8.0

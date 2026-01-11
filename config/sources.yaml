@@ -1,0 +1,467 @@
+# PPA Finding Engine - Data Source Configuration
+# Each source has search parameters, rate limits, and parsing rules
+
+sources:
+  # ===========================================
+  # UNITED STATES - FEDERAL
+  # ===========================================
+
+  ferc_elibrary:
+    name: "FERC eLibrary"
+    base_url: "https://elibrary.ferc.gov"
+    search_url: "https://elibrary.ferc.gov/eLibrary/search"
+    type: "regulatory_filing"
+    country: "US"
+    priority: 1
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      keywords:
+        - "power purchase agreement coal"
+        - "PPA thermal generation"
+        - "coal-fired generation agreement"
+      docket_types:
+        - "ER"  # Electric Rate
+        - "EL"  # Electric
+      document_types:
+        - "Rate Schedule"
+        - "Contract"
+        - "Agreement"
+      date_range:
+        start: "1990-01-01"
+        end: "2025-12-31"
+    parsing:
+      document_formats: ["pdf", "doc", "docx"]
+      requires_ocr: false
+    expected_yield: "500-2000 documents"
+
+  sec_edgar:
+    name: "SEC EDGAR"
+    base_url: "https://www.sec.gov"
+    search_url: "https://efts.sec.gov/LATEST/search-index"
+    type: "securities_filing"
+    country: "US"
+    priority: 1
+    rate_limit:
+      requests_per_second: 0.5  # SEC is strict
+      delay_between_pages: 3
+    search_params:
+      keywords:
+        - '"power purchase agreement" AND coal'
+        - '"PPA" AND "thermal power"'
+        - '"generation agreement" AND "coal-fired"'
+      form_types:
+        - "10-K"
+        - "10-Q"
+        - "8-K"
+        - "S-1"
+      sic_codes:  # Utility sector
+        - "4911"  # Electric services
+        - "4931"  # Electric and other services combined
+        - "4932"  # Gas and other services combined
+      exhibit_types:
+        - "EX-10"  # Material contracts
+    target_companies:
+      - name: "Duke Energy"
+        cik: "0001326160"
+      - name: "Southern Company"
+        cik: "0000092122"
+      - name: "American Electric Power"
+        cik: "0000004904"
+      - name: "Xcel Energy"
+        cik: "0000072903"
+      - name: "Dominion Energy"
+        cik: "0000715957"
+      - name: "Entergy"
+        cik: "0000065984"
+      - name: "FirstEnergy"
+        cik: "0001031296"
+      - name: "Vistra"
+        cik: "0001692819"
+      - name: "NRG Energy"
+        cik: "0001013871"
+      - name: "Talen Energy"
+        cik: "0001622536"
+    parsing:
+      document_formats: ["pdf", "htm", "txt"]
+      requires_ocr: false
+    expected_yield: "200-500 documents"
+
+  # ===========================================
+  # INDIA
+  # ===========================================
+
+  cerc_india:
+    name: "Central Electricity Regulatory Commission (India)"
+    base_url: "https://cercind.gov.in"
+    search_url: "https://cercind.gov.in/recent_orders.html"
+    thermal_url: "https://cercind.gov.in/Rop11.html"
+    type: "regulatory_filing"
+    country: "IN"
+    priority: 1
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      categories:
+        - "Thermal (Coal)"
+        - "Tariff Orders"
+        - "Generation"
+      plant_operators:
+        - "NTPC"
+        - "DVC"
+        - "NHPC"
+      keywords:
+        - "power purchase agreement"
+        - "PPA"
+        - "tariff determination"
+        - "generation agreement"
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: true  # Many scanned documents
+      languages: ["en", "hi"]
+    expected_yield: "200-400 documents"
+
+  merc_maharashtra:
+    name: "Maharashtra ERC"
+    base_url: "https://www.merc.gov.in"
+    type: "regulatory_filing"
+    country: "IN"
+    state: "Maharashtra"
+    priority: 2
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      keywords:
+        - "power purchase agreement"
+        - "thermal generation"
+        - "Chandrapur"
+        - "Koradi"
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: true
+    expected_yield: "50-100 documents"
+
+  gerc_gujarat:
+    name: "Gujarat ERC"
+    base_url: "https://www.gercin.org"
+    type: "regulatory_filing"
+    country: "IN"
+    state: "Gujarat"
+    priority: 2
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      keywords:
+        - "power purchase agreement"
+        - "Mundra"
+        - "Sikka"
+        - "thermal"
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: true
+    expected_yield: "40-80 documents"
+
+  # ===========================================
+  # INTERNATIONAL DEVELOPMENT BANKS
+  # ===========================================
+
+  world_bank_ppp:
+    name: "World Bank PPP Library"
+    base_url: "https://ppp.worldbank.org"
+    search_url: "https://ppp.worldbank.org/public-private-partnership/library"
+    type: "development_bank"
+    country: "INTL"
+    priority: 1
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      sectors:
+        - "Energy"
+        - "Power"
+      document_types:
+        - "Power Purchase Agreement"
+        - "Sample Contract"
+        - "Template"
+      keywords:
+        - "coal"
+        - "thermal"
+        - "power purchase agreement"
+    parsing:
+      document_formats: ["pdf", "doc"]
+      requires_ocr: false
+    expected_yield: "50-100 documents"
+
+  ifc_disclosure:
+    name: "IFC Disclosure Portal"
+    base_url: "https://disclosures.ifc.org"
+    type: "development_bank"
+    country: "INTL"
+    priority: 1
+    rate_limit:
+      requests_per_second: 0.5
+      delay_between_pages: 3
+    search_params:
+      sectors:
+        - "Power"
+        - "Infrastructure"
+      keywords:
+        - "power purchase"
+        - "thermal"
+        - "generation"
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: false
+    expected_yield: "30-60 documents"
+
+  adb_projects:
+    name: "Asian Development Bank Projects"
+    base_url: "https://www.adb.org"
+    search_url: "https://www.adb.org/projects/documents"
+    type: "development_bank"
+    country: "INTL"
+    priority: 2
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      sectors:
+        - "Energy"
+      keywords:
+        - "coal"
+        - "thermal power"
+        - "power purchase agreement"
+      document_types:
+        - "Project Completion Report"
+        - "XARR"
+        - "Loan Agreement"
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: false
+    expected_yield: "30-80 documents"
+
+  # ===========================================
+  # SOUTH AFRICA
+  # ===========================================
+
+  nersa_south_africa:
+    name: "NERSA (South Africa)"
+    base_url: "https://www.nersa.org.za"
+    type: "regulatory_filing"
+    country: "ZA"
+    priority: 2
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      categories:
+        - "Electricity"
+        - "Licensing"
+        - "IPP"
+      keywords:
+        - "power purchase agreement"
+        - "Eskom"
+        - "coal IPP"
+        - "baseload"
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: false
+    expected_yield: "50-100 documents"
+
+  # ===========================================
+  # SOUTHEAST ASIA
+  # ===========================================
+
+  erc_philippines:
+    name: "Energy Regulatory Commission (Philippines)"
+    base_url: "https://www.erc.gov.ph"
+    type: "regulatory_filing"
+    country: "PH"
+    priority: 2
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      keywords:
+        - "power purchase agreement"
+        - "coal"
+        - "generation"
+        - "PSA"  # Power Supply Agreement
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: true
+    expected_yield: "40-100 documents"
+
+  nepra_pakistan:
+    name: "NEPRA (Pakistan)"
+    base_url: "https://nepra.org.pk"
+    type: "regulatory_filing"
+    country: "PK"
+    priority: 2
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      keywords:
+        - "power purchase agreement"
+        - "coal"
+        - "CPEC"
+        - "generation licence"
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: true
+    expected_yield: "30-80 documents"
+
+  # ===========================================
+  # AUSTRALIA
+  # ===========================================
+
+  aer_australia:
+    name: "Australian Energy Regulator"
+    base_url: "https://www.aer.gov.au"
+    type: "regulatory_filing"
+    country: "AU"
+    priority: 3
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    search_params:
+      keywords:
+        - "power purchase agreement"
+        - "coal"
+        - "generation"
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: false
+    expected_yield: "30-60 documents"
+
+  asx_filings:
+    name: "ASX Company Filings"
+    base_url: "https://www.asx.com.au"
+    type: "securities_filing"
+    country: "AU"
+    priority: 3
+    rate_limit:
+      requests_per_second: 0.5
+      delay_between_pages: 3
+    target_companies:
+      - name: "AGL Energy"
+        ticker: "AGL"
+      - name: "Origin Energy"
+        ticker: "ORG"
+    parsing:
+      document_formats: ["pdf"]
+      requires_ocr: false
+    expected_yield: "20-50 documents"
+
+  # ===========================================
+  # REFERENCE DATABASES
+  # ===========================================
+
+  global_energy_monitor:
+    name: "Global Energy Monitor - Coal Plant Tracker"
+    base_url: "https://globalenergymonitor.org"
+    data_url: "https://globalenergymonitor.org/projects/global-coal-plant-tracker/download-data/"
+    type: "reference_database"
+    country: "INTL"
+    priority: 1
+    description: "Use as reference to identify coal plants, then search for their PPAs"
+    data_format: "xlsx"
+    fields:
+      - "Plant Name"
+      - "Country"
+      - "State/Province"
+      - "Capacity (MW)"
+      - "Status"
+      - "Owner"
+      - "Parent Company"
+
+  resource_contracts:
+    name: "ResourceContracts.org"
+    base_url: "https://resourcecontracts.org"
+    type: "contract_database"
+    country: "INTL"
+    priority: 3
+    description: "Extractive industry focus, some energy overlap"
+    rate_limit:
+      requests_per_second: 1
+      delay_between_pages: 2
+    expected_yield: "10-30 documents"
+
+# ===========================================
+# US STATE PUBLIC UTILITY COMMISSIONS
+# ===========================================
+
+state_pucs:
+  - state: "California"
+    name: "CPUC"
+    url: "https://www.cpuc.ca.gov"
+    docket_search: "https://apps.cpuc.ca.gov/apex/f?p=401:1"
+    priority: 2
+
+  - state: "Texas"
+    name: "PUCT"
+    url: "https://www.puc.texas.gov"
+    docket_search: "https://interchange.puc.texas.gov/search/filings/"
+    priority: 2
+
+  - state: "New York"
+    name: "NYPSC"
+    url: "https://www.dps.ny.gov"
+    docket_search: "https://documents.dps.ny.gov/"
+    priority: 2
+
+  - state: "Illinois"
+    name: "ICC"
+    url: "https://www.icc.illinois.gov"
+    priority: 2
+
+  - state: "Pennsylvania"
+    name: "PaPUC"
+    url: "https://www.puc.pa.gov"
+    priority: 2
+
+  - state: "Ohio"
+    name: "PUCO"
+    url: "https://www.puco.ohio.gov"
+    docket_search: "https://dis.puc.state.oh.us/"
+    priority: 2
+
+  - state: "Florida"
+    name: "FPSC"
+    url: "https://www.floridapsc.com"
+    priority: 2
+
+  - state: "Georgia"
+    name: "GPSC"
+    url: "https://psc.ga.gov"
+    priority: 2
+
+  - state: "North Carolina"
+    name: "NCUC"
+    url: "https://www.ncuc.gov"
+    priority: 2
+
+  - state: "Michigan"
+    name: "MPSC"
+    url: "https://www.michigan.gov/mpsc"
+    priority: 3
+
+  - state: "Indiana"
+    name: "IURC"
+    url: "https://www.in.gov/iurc"
+    priority: 3
+
+  - state: "Kentucky"
+    name: "KPSC"
+    url: "https://psc.ky.gov"
+    priority: 3
+
+  - state: "West Virginia"
+    name: "WVPSC"
+    url: "https://www.psc.state.wv.us"
+    priority: 3

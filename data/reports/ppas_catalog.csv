@@ -1,0 +1,11 @@
+ID,Title,Source,Company,Country,State,Fuel_Type,Capacity_MW,Term_Years,Price_MWh,Document_Type,URL
+1,"Pacificorp Power Purchase Agreement for Large Scal",SEC EDGAR,Pacificorp,United States,Arizona,natural_gas,45.0,,,PPA,https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/dex1046b.htm
+2,"Electric Energy Inc (EEI) Power Supply Agreement -",SEC EDGAR,Electric Energy Inc,United States,Illinois,coal,1002.0,,,PPA,https://www.sec.gov/Archives/edgar/data/49816/000119312510043155/dex102.htm
+3,"Dominion Master Power Purchase and Sale Agreement",SEC EDGAR,Dominion Energy,United States,Colorado,,,,,PPA,https://www.sec.gov/Archives/edgar/data/31978/000119312505099245/dex1003.htm
+4,"PPIAF Power Purchase Agreement Example 2",World Bank/PPIAF,,International,,,,,,PPA Template,https://ppiaf.org/documents/1825
+5,"Approval under Section 62 read with Section 79(1)(",India CERC,,India,,,,,,Tariff Order,https://cercind.gov.in/2026/Orders/516-TT-2025.pdf
+6,"Approval under Section 62 read with Section 79 (1)",India CERC,,India,,,,,,Tariff Order,https://cercind.gov.in/2026/Orders/197-TT-2025.pdf
+7,"Approval under Section 62 read with Section 79(1)(",India CERC,,India,,,,,,Tariff Order,https://cercind.gov.in/2026/Orders/635-TT-2025.pdf
+8,"Approval under Section 62 read with Section 79(1)(",India CERC,,India,,,,,,Tariff Order,https://cercind.gov.in/2026/Orders/456-TT-2024.pdf
+9,"Approval under Section 62 read with Section 79(1)(",India CERC,,India,,,,,,Tariff Order,https://cercind.gov.in/2026/Orders/497-TT-2025.pdf
+10,"Mundra Ultra Mega Power Project (India)",ADB,,India,,coal,4000,,,Project,https://www.adb.org/projects/41946-014/main

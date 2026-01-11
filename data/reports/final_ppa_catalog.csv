@@ -1,0 +1,15 @@
+ID,Title,Source,Company,Country,Fuel_Type,Capacity_MW,Term_Years,Document_Type,URL
+1,"Vietnam Coal-Fired Power Plant PPA (Sample 1)",World Bank/PPIAF,,Vietnam,coal,,,PPA,https://ppp.worldbank.org/sites/default/files/2021-08/2.1%20-%20Sample%201%20-%20Power%20Purchase%20
+2,"Annotated Power Purchase Agreement Template",World Bank/PPIAF,,International,,,,PPA Template,https://ppp.worldbank.org/sites/default/files/2024-08/energy%20ppa%205.pdf
+3,"Understanding Power Purchase Agreements (Africa Handbook)",World Bank/PPIAF,,Africa,,,,PPA,https://ppp.worldbank.org/sites/default/files/2024-09/Africa_Understanding_Power_Purchase_Agreements
+4,"World Bank PPA Template (English)",World Bank/PPIAF,,International,,,,PPA Template,https://ppp.worldbank.org/public-private-partnership/sites/ppp.worldbank.org/files/documents/power_p
+5,"Pacificorp Power Purchase Agreement (Large Scale)",SEC EDGAR,Pacificorp,United States,nuclear,45.0,,PPA,https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/dex1046b.htm
+6,"Electric Energy Inc Power Supply Agreement - Joppa Coal Stat",SEC EDGAR,Electric Energy Inc,United States,coal,1002.0,,PPA,https://www.sec.gov/Archives/edgar/data/49816/000119312510043155/dex102.htm
+7,"Dominion Master Power Purchase and Sale Agreement",SEC EDGAR,Dominion Energy,United States,,,,PPA,https://www.sec.gov/Archives/edgar/data/31978/000119312505099245/dex1003.htm
+8,"Mundra Ultra Mega Power Project PPA",ADB/IFC,Tata Power,India,coal,4000,,Project Reference,https://www.adb.org/projects/41946-014/main
+9,"Sasan Ultra Mega Power Project",Reference,Reliance Power,India,coal,3960,,Project Reference,https://powermin.gov.in/en/content/ultra-mega-power-projects
+10,"Java 9 & 10 Coal Power Project (Indonesia)",Reference,PLN,Indonesia,coal,2000,,Project Reference,https://www.gem.wiki/Suralaya_power_station
+11,"Medupi Power Station PPA",Reference,Eskom,South Africa,coal,4764,,Project Reference,https://www.eskom.co.za/eskom-divisions/gx/medupi-power-station/
+12,"Kusile Power Station",Reference,Eskom,South Africa,coal,4800,,Project Reference,https://www.eskom.co.za/eskom-divisions/gx/kusile-power-station/
+13,"HUBCO Pakistan Coal Power PPA",Reference,Hub Power Company,Pakistan,coal,1320,,Project Reference,
+14,"Port Qasim Coal Power Project",Reference,Port Qasim Electric,Pakistan,coal,1320,30,Project Reference,

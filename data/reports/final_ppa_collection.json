@@ -1,0 +1,372 @@
+{
+  "generated_at": "2026-01-09T15:26:30.467764",
+  "summary": {
+    "total_documents": 14,
+    "coal_related": 9,
+    "total_capacity_mw": 23211.0,
+    "by_source": {
+      "World Bank/PPIAF": 4,
+      "SEC EDGAR": 3,
+      "ADB/IFC": 1,
+      "Reference": 6
+    },
+    "by_country": {
+      "Vietnam": 1,
+      "International": 2,
+      "Africa": 1,
+      "United States": 3,
+      "India": 2,
+      "Indonesia": 1,
+      "South Africa": 2,
+      "Pakistan": 2
+    },
+    "by_fuel_type": {
+      "coal": 9,
+      "nuclear": 1
+    }
+  },
+  "actual_ppas": [
+    {
+      "source": "World Bank/PPIAF",
+      "title": "Vietnam Coal-Fired Power Plant PPA (Sample 1)",
+      "url": "https://ppp.worldbank.org/sites/default/files/2021-08/2.1%20-%20Sample%201%20-%20Power%20Purchase%20Agreement%20(coal-fired%20plant).pdf",
+      "country": "Vietnam",
+      "fuel_type": "coal",
+      "description": "Complete BOT PPA for coal-fired power plant with EVN",
+      "document_type": "PPA",
+      "file_type": "pdf",
+      "content_size_kb": 1390,
+      "local_file": "data/raw/final/wb_Vietnam_Coal_Fired_Power_Plant_PPA__Samp.pdf"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "Annotated Power Purchase Agreement Template",
+      "url": "https://ppp.worldbank.org/sites/default/files/2024-08/energy%20ppa%205.pdf",
+      "country": "International",
+      "fuel_type": null,
+      "description": "Annotated PPA template with explanatory notes",
+      "document_type": "PPA Template",
+      "file_type": "pdf",
+      "content_size_kb": 903,
+      "local_file": "data/raw/final/wb_Annotated_Power_Purchase_Agreement_Templ.pdf"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "Understanding Power Purchase Agreements (Africa Handbook)",
+      "url": "https://ppp.worldbank.org/sites/default/files/2024-09/Africa_Understanding_Power_Purchase_Agreements_0.pdf",
+      "country": "Africa",
+      "fuel_type": null,
+      "description": "Comprehensive handbook on PPAs for African markets",
+      "document_type": "PPA",
+      "file_type": "pdf",
+      "content_size_kb": 9537,
+      "local_file": "data/raw/final/wb_Understanding_Power_Purchase_Agreements_.pdf"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "World Bank PPA Template (English)",
+      "url": "https://ppp.worldbank.org/public-private-partnership/sites/ppp.worldbank.org/files/documents/power_purchase_agreement_template_EN.doc",
+      "country": "International",
+      "fuel_type": null,
+      "description": "",
+      "document_type": "PPA Template",
+      "file_type": "doc",
+      "content_size_kb": 330,
+      "local_file": "data/raw/final/wb_World_Bank_PPA_Template__English_.doc"
+    },
+    {
+      "source": "SEC EDGAR",
+      "title": "Pacificorp Power Purchase Agreement (Large Scale)",
+      "url": "https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/dex1046b.htm",
+      "company": "Pacificorp",
+      "country": "United States",
+      "state": null,
+      "fuel_type": "nuclear",
+      "capacity_mw": 45.0,
+      "term_years": null,
+      "document_type": "PPA",
+      "file_type": "htm",
+      "content_size_kb": 449,
+      "local_file": "data/raw/final/sec_Pacificorp_Power_Purchase_Agreement__Lar.html"
+    },
+    {
+      "source": "SEC EDGAR",
+      "title": "Electric Energy Inc Power Supply Agreement - Joppa Coal Station",
+      "url": "https://www.sec.gov/Archives/edgar/data/49816/000119312510043155/dex102.htm",
+      "company": "Electric Energy Inc",
+      "country": "United States",
+      "state": null,
+      "fuel_type": "coal",
+      "capacity_mw": 1002.0,
+      "term_years": null,
+      "document_type": "PPA",
+      "file_type": "htm",
+      "content_size_kb": 15,
+      "local_file": "data/raw/final/sec_Electric_Energy_Inc_Power_Supply_Agreeme.html"
+    },
+    {
+      "source": "SEC EDGAR",
+      "title": "Dominion Master Power Purchase and Sale Agreement",
+      "url": "https://www.sec.gov/Archives/edgar/data/31978/000119312505099245/dex1003.htm",
+      "company": "Dominion Energy",
+      "country": "United States",
+      "state": null,
+      "fuel_type": null,
+      "capacity_mw": null,
+      "term_years": null,
+      "document_type": "PPA",
+      "file_type": "htm",
+      "content_size_kb": 189,
+      "local_file": "data/raw/final/sec_Dominion_Master_Power_Purchase_and_Sale_.html"
+    }
+  ],
+  "project_references": [
+    {
+      "source": "ADB/IFC",
+      "title": "Mundra Ultra Mega Power Project PPA",
+      "url": "https://www.adb.org/projects/41946-014/main",
+      "country": "India",
+      "capacity_mw": 4000,
+      "fuel_type": "coal",
+      "company": "Tata Power",
+      "description": "4,000 MW supercritical coal plant in Gujarat",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Sasan Ultra Mega Power Project",
+      "url": "https://powermin.gov.in/en/content/ultra-mega-power-projects",
+      "country": "India",
+      "capacity_mw": 3960,
+      "fuel_type": "coal",
+      "company": "Reliance Power",
+      "description": "3,960 MW coal plant in Madhya Pradesh",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Java 9 & 10 Coal Power Project (Indonesia)",
+      "url": "https://www.gem.wiki/Suralaya_power_station",
+      "country": "Indonesia",
+      "capacity_mw": 2000,
+      "fuel_type": "coal",
+      "company": "PLN",
+      "description": "2,000 MW expansion at Suralaya",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Medupi Power Station PPA",
+      "url": "https://www.eskom.co.za/eskom-divisions/gx/medupi-power-station/",
+      "country": "South Africa",
+      "capacity_mw": 4764,
+      "fuel_type": "coal",
+      "company": "Eskom",
+      "description": "4,764 MW coal plant, largest dry-cooled in world",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Kusile Power Station",
+      "url": "https://www.eskom.co.za/eskom-divisions/gx/kusile-power-station/",
+      "country": "South Africa",
+      "capacity_mw": 4800,
+      "fuel_type": "coal",
+      "company": "Eskom",
+      "description": "4,800 MW coal plant under construction",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "HUBCO Pakistan Coal Power PPA",
+      "country": "Pakistan",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "Hub Power Company",
+      "description": "CPEC coal project",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Port Qasim Coal Power Project",
+      "country": "Pakistan",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "Port Qasim Electric",
+      "description": "CPEC coal project with 30-year PPA",
+      "term_years": 30,
+      "document_type": "Project Reference"
+    }
+  ],
+  "all_items": [
+    {
+      "source": "World Bank/PPIAF",
+      "title": "Vietnam Coal-Fired Power Plant PPA (Sample 1)",
+      "url": "https://ppp.worldbank.org/sites/default/files/2021-08/2.1%20-%20Sample%201%20-%20Power%20Purchase%20Agreement%20(coal-fired%20plant).pdf",
+      "country": "Vietnam",
+      "fuel_type": "coal",
+      "description": "Complete BOT PPA for coal-fired power plant with EVN",
+      "document_type": "PPA",
+      "file_type": "pdf",
+      "content_size_kb": 1390,
+      "local_file": "data/raw/final/wb_Vietnam_Coal_Fired_Power_Plant_PPA__Samp.pdf"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "Annotated Power Purchase Agreement Template",
+      "url": "https://ppp.worldbank.org/sites/default/files/2024-08/energy%20ppa%205.pdf",
+      "country": "International",
+      "fuel_type": null,
+      "description": "Annotated PPA template with explanatory notes",
+      "document_type": "PPA Template",
+      "file_type": "pdf",
+      "content_size_kb": 903,
+      "local_file": "data/raw/final/wb_Annotated_Power_Purchase_Agreement_Templ.pdf"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "Understanding Power Purchase Agreements (Africa Handbook)",
+      "url": "https://ppp.worldbank.org/sites/default/files/2024-09/Africa_Understanding_Power_Purchase_Agreements_0.pdf",
+      "country": "Africa",
+      "fuel_type": null,
+      "description": "Comprehensive handbook on PPAs for African markets",
+      "document_type": "PPA",
+      "file_type": "pdf",
+      "content_size_kb": 9537,
+      "local_file": "data/raw/final/wb_Understanding_Power_Purchase_Agreements_.pdf"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "World Bank PPA Template (English)",
+      "url": "https://ppp.worldbank.org/public-private-partnership/sites/ppp.worldbank.org/files/documents/power_purchase_agreement_template_EN.doc",
+      "country": "International",
+      "fuel_type": null,
+      "description": "",
+      "document_type": "PPA Template",
+      "file_type": "doc",
+      "content_size_kb": 330,
+      "local_file": "data/raw/final/wb_World_Bank_PPA_Template__English_.doc"
+    },
+    {
+      "source": "SEC EDGAR",
+      "title": "Pacificorp Power Purchase Agreement (Large Scale)",
+      "url": "https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/dex1046b.htm",
+      "company": "Pacificorp",
+      "country": "United States",
+      "state": null,
+      "fuel_type": "nuclear",
+      "capacity_mw": 45.0,
+      "term_years": null,
+      "document_type": "PPA",
+      "file_type": "htm",
+      "content_size_kb": 449,
+      "local_file": "data/raw/final/sec_Pacificorp_Power_Purchase_Agreement__Lar.html"
+    },
+    {
+      "source": "SEC EDGAR",
+      "title": "Electric Energy Inc Power Supply Agreement - Joppa Coal Station",
+      "url": "https://www.sec.gov/Archives/edgar/data/49816/000119312510043155/dex102.htm",
+      "company": "Electric Energy Inc",
+      "country": "United States",
+      "state": null,
+      "fuel_type": "coal",
+      "capacity_mw": 1002.0,
+      "term_years": null,
+      "document_type": "PPA",
+      "file_type": "htm",
+      "content_size_kb": 15,
+      "local_file": "data/raw/final/sec_Electric_Energy_Inc_Power_Supply_Agreeme.html"
+    },
+    {
+      "source": "SEC EDGAR",
+      "title": "Dominion Master Power Purchase and Sale Agreement",
+      "url": "https://www.sec.gov/Archives/edgar/data/31978/000119312505099245/dex1003.htm",
+      "company": "Dominion Energy",
+      "country": "United States",
+      "state": null,
+      "fuel_type": null,
+      "capacity_mw": null,
+      "term_years": null,
+      "document_type": "PPA",
+      "file_type": "htm",
+      "content_size_kb": 189,
+      "local_file": "data/raw/final/sec_Dominion_Master_Power_Purchase_and_Sale_.html"
+    },
+    {
+      "source": "ADB/IFC",
+      "title": "Mundra Ultra Mega Power Project PPA",
+      "url": "https://www.adb.org/projects/41946-014/main",
+      "country": "India",
+      "capacity_mw": 4000,
+      "fuel_type": "coal",
+      "company": "Tata Power",
+      "description": "4,000 MW supercritical coal plant in Gujarat",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Sasan Ultra Mega Power Project",
+      "url": "https://powermin.gov.in/en/content/ultra-mega-power-projects",
+      "country": "India",
+      "capacity_mw": 3960,
+      "fuel_type": "coal",
+      "company": "Reliance Power",
+      "description": "3,960 MW coal plant in Madhya Pradesh",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Java 9 & 10 Coal Power Project (Indonesia)",
+      "url": "https://www.gem.wiki/Suralaya_power_station",
+      "country": "Indonesia",
+      "capacity_mw": 2000,
+      "fuel_type": "coal",
+      "company": "PLN",
+      "description": "2,000 MW expansion at Suralaya",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Medupi Power Station PPA",
+      "url": "https://www.eskom.co.za/eskom-divisions/gx/medupi-power-station/",
+      "country": "South Africa",
+      "capacity_mw": 4764,
+      "fuel_type": "coal",
+      "company": "Eskom",
+      "description": "4,764 MW coal plant, largest dry-cooled in world",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Kusile Power Station",
+      "url": "https://www.eskom.co.za/eskom-divisions/gx/kusile-power-station/",
+      "country": "South Africa",
+      "capacity_mw": 4800,
+      "fuel_type": "coal",
+      "company": "Eskom",
+      "description": "4,800 MW coal plant under construction",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "HUBCO Pakistan Coal Power PPA",
+      "country": "Pakistan",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "Hub Power Company",
+      "description": "CPEC coal project",
+      "document_type": "Project Reference"
+    },
+    {
+      "source": "Reference",
+      "title": "Port Qasim Coal Power Project",
+      "country": "Pakistan",
+      "capacity_mw": 1320,
+      "fuel_type": "coal",
+      "company": "Port Qasim Electric",
+      "description": "CPEC coal project with 30-year PPA",
+      "term_years": 30,
+      "document_type": "Project Reference"
+    }
+  ]
+}

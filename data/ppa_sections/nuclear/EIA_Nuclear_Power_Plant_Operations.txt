@@ -1,0 +1,15 @@
+Nuclear PPA Reference
+=====================
+
+Nuclear PPAs are typically confidential bilateral contracts.
+Public information available at:
+- NRC: https://www.nrc.gov/reactors/operating.html
+- EIA: https://www.eia.gov/nuclear/
+- FERC: https://elibrary.ferc.gov (search 'nuclear power purchase')
+
+Key nuclear operators:
+- Exelon (largest US nuclear fleet)
+- Entergy
+- Duke Energy
+- Southern Company (Vogtle)
+- Dominion Energy

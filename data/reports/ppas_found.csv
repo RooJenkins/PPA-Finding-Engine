@@ -1,0 +1,3 @@
+ID,Title,Source,Company,Country,State,Fuel Type,Capacity (MW),Term (Years),URL
+1,"Pacificorp Power Purchase Agreement (>1000kW)",SEC EDGAR,Pacificorp,United States,Michigan,nuclear,None,None,https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/dex1046b.htm
+2,"AEP Power Supply Agreement",SEC EDGAR,AEP,United States,Illinois,coal,1002.0,None,https://www.sec.gov/Archives/edgar/data/49816/000119312510043155/dex102.htm

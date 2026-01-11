@@ -1,0 +1,18 @@
+{
+  "id": 1,
+  "source": "World Bank PPP",
+  "title": "Power Purchase Agreement (PPA) (Example 1)",
+  "url": "https://ppp.worldbank.org/public-private-partnership/library/power-purchase-agreement-ppa-example-1",
+  "document_type": "PPA",
+  "country": "International",
+  "state": null,
+  "company": null,
+  "filing_date": null,
+  "capacity_mw": null,
+  "term_years": null,
+  "fuel_type": "hydro",
+  "parties": [],
+  "tariff_cents_kwh": null,
+  "contract_value_usd": null,
+  "content_length_bytes": 99244
+}

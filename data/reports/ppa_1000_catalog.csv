@@ -1,0 +1,1008 @@
+id,title,source,source_type,document_type,owner,seller,buyer,country,state_province,region,plant_name,capacity_mw,fuel_type,term_years,plant_status,url
+1,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Inner Mongolia,Tuoketuo Power Station,6720,coal,,operating,
+2,,Global Energy Monitor,reference,Power Plant Reference,Shenergy,,,China,,Shanghai,Waigaoqiao Power Station,5000,coal,,operating,
+3,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Zhejiang,Beilun Power Station,5000,coal,,operating,
+4,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Shandong,Zouxian Power Station,4540,coal,,operating,
+5,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Zhejiang,Guodian Beilun,4400,coal,,operating,
+6,,Global Energy Monitor,reference,Power Plant Reference,Zhejiang Energy,,,China,,Zhejiang,Jiaxing Power Station,4000,coal,,operating,
+7,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Shanxi,Yangcheng Power Station,3720,coal,,operating,
+8,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Inner Mongolia,Datang Tuoketuo,6720,coal,,operating,
+9,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Zhejiang,Huaneng Yuhuan,4000,coal,,operating,
+10,,Global Energy Monitor,reference,Power Plant Reference,CLP,,,China,,Guangdong,Shajiao C Power Station,1980,coal,,operating,
+11,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Ningxia,Huadian Ningxia,3800,coal,,operating,
+12,,Global Energy Monitor,reference,Power Plant Reference,Shenhua,,,China,,Guangdong,Guohua Taishan,5000,coal,,operating,
+13,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Liaoning,Huaneng Dalian,2800,coal,,operating,
+14,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Fujian,Datang Ningde,3600,coal,,operating,
+15,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Madhya Pradesh,Vindhyachal Super Thermal,4760,coal,,operating,
+16,,Global Energy Monitor,reference,Power Plant Reference,Tata Power,,Multiple states,India,,Gujarat,Mundra Ultra Mega,4620,coal,25,operating,
+17,,Global Energy Monitor,reference,Power Plant Reference,Reliance Power,,Multiple states,India,,Madhya Pradesh,Sasan Ultra Mega,3960,coal,25,operating,
+18,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Odisha,Talcher Super Thermal,3000,coal,,operating,
+19,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Chhattisgarh,Korba Super Thermal,2600,coal,,operating,
+20,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Uttar Pradesh,Rihand Super Thermal,3000,coal,,operating,
+21,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Chhattisgarh,Sipat Super Thermal,2980,coal,,operating,
+22,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Uttar Pradesh,Singrauli Super Thermal,2000,coal,,operating,
+23,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Telangana,Ramagundam Super Thermal,2600,coal,,operating,
+24,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Bihar,Kahalgaon Super Thermal,2340,coal,,operating,
+25,,Global Energy Monitor,reference,Power Plant Reference,Adani Power,,,India,,Maharashtra,Tirora Thermal Power,3300,coal,,operating,
+26,,Global Energy Monitor,reference,Power Plant Reference,Vedanta,,,India,,Odisha,Jharsuguda Thermal,3600,coal,,operating,
+27,,Global Energy Monitor,reference,Power Plant Reference,Tata Power,,,India,,Gujarat,Coastal Gujarat Power,4620,coal,,operating,
+28,,Global Energy Monitor,reference,Power Plant Reference,Adani Power,,BPDB Bangladesh,India,,Jharkhand,Adani Godda Power,1600,coal,,under_construction,
+29,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Maharashtra,Mauda Super Thermal,2520,coal,,operating,
+30,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Bihar,Barh Super Thermal,3300,coal,,operating,
+31,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Karnataka,Kudgi Super Thermal,2400,coal,,operating,
+32,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Odisha,Darlipali Super Thermal,1600,coal,,operating,
+33,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Chhattisgarh,Lara Super Thermal,1600,coal,,operating,
+34,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Banten,Suralaya Power Station,4025,coal,,operating,
+35,,Global Energy Monitor,reference,Power Plant Reference,Paiton Energy,,PLN,Indonesia,,East Java,Paiton Power Complex,4710,coal,30,operating,
+36,,Global Energy Monitor,reference,Power Plant Reference,Sumitomo,,PLN,Indonesia,,Central Java,Tanjung Jati B,2640,coal,25,operating,
+37,,Global Energy Monitor,reference,Power Plant Reference,Cirebon Electric,,PLN,Indonesia,,West Java,Cirebon Power Station,1000,coal,30,operating,
+38,,Global Energy Monitor,reference,Power Plant Reference,Shenhua/PLN,,PLN,Indonesia,,Banten,Java 7 PLTU,2000,coal,,operating,
+39,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Central Java,Cilacap PLTU,2000,coal,,operating,
+40,,Global Energy Monitor,reference,Power Plant Reference,Sumber Segara,,PLN,Indonesia,,Central Java,Adipala PLTU,660,coal,,operating,
+41,,Global Energy Monitor,reference,Power Plant Reference,J-Power/Adaro,,PLN,Indonesia,,Central Java,Batang Power Station,2000,coal,,under_construction,
+42,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Banten,Lontar Power Station,945,coal,,operating,
+43,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Central Java,Rembang Power Station,600,coal,,operating,
+44,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Limpopo,Medupi Power Station,4764,coal,,operating,
+45,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Kusile Power Station,4800,coal,,operating,
+46,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Kendal Power Station,4116,coal,,operating,
+47,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Limpopo,Matimba Power Station,3990,coal,,operating,
+48,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Free State,Lethabo Power Station,3708,coal,,operating,
+49,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Tutuka Power Station,3654,coal,,operating,
+50,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Duvha Power Station,3600,coal,,operating,
+51,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Majuba Power Station,4110,coal,,operating,
+52,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Arnot Power Station,2352,coal,,operating,
+53,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Kriel Power Station,3000,coal,,operating,
+54,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Matla Power Station,3600,coal,,operating,
+55,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Hendrina Power Station,2000,coal,,operating,
+56,,Global Energy Monitor,reference,Power Plant Reference,Chubu Electric,,,Japan,,Aichi,Hekinan Thermal,4100,coal,,operating,
+57,,Global Energy Monitor,reference,Power Plant Reference,TEPCO,,,Japan,,Ibaraki,Hitachinaka Thermal,2000,coal,,operating,
+58,,Global Energy Monitor,reference,Power Plant Reference,J-Power,,,Japan,,Kanagawa,Isogo Thermal,1200,coal,,operating,
+59,,Global Energy Monitor,reference,Power Plant Reference,Kansai Electric,,,Japan,,Kyoto,Maizuru Thermal,1800,coal,,operating,
+60,,Global Energy Monitor,reference,Power Plant Reference,Kyushu Electric,,,Japan,,Nagasaki,Matsuura Thermal,2000,coal,,operating,
+61,,Global Energy Monitor,reference,Power Plant Reference,Shikoku Electric,,,Japan,,Tokushima,Tachibana-wan Thermal,2100,coal,,operating,
+62,,Global Energy Monitor,reference,Power Plant Reference,Tohoku Electric,,,Japan,,Fukushima,Haramachi Thermal,2000,coal,,operating,
+63,,Global Energy Monitor,reference,Power Plant Reference,Tohoku Electric,,,Japan,,Akita,Noshiro Thermal,1200,coal,,operating,
+64,,Global Energy Monitor,reference,Power Plant Reference,Hokkaido Electric,,,Japan,,Hokkaido,Tomato-Atsuma Thermal,1650,coal,,operating,
+65,,Global Energy Monitor,reference,Power Plant Reference,KEPCO,,,South Korea,,South Chungcheong,Dangjin Thermal,6040,coal,,operating,
+66,,Global Energy Monitor,reference,Power Plant Reference,KEPCO/KOSEP,,,South Korea,,South Chungcheong,Taean Thermal,6100,coal,,operating,
+67,,Global Energy Monitor,reference,Power Plant Reference,KOSPO,,,South Korea,,South Gyeongsang,Samcheonpo Thermal,3240,coal,,operating,
+68,,Global Energy Monitor,reference,Power Plant Reference,KOSPO,,,South Korea,,South Gyeongsang,Hadong Thermal,4000,coal,,operating,
+69,,Global Energy Monitor,reference,Power Plant Reference,KOMIPO,,,South Korea,,South Chungcheong,Boryeong Thermal,4000,coal,,operating,
+70,,Global Energy Monitor,reference,Power Plant Reference,KOSEP,,,South Korea,,Incheon,Yeongheung Thermal,5080,coal,,operating,
+71,,Global Energy Monitor,reference,Power Plant Reference,KOMIPO,,,South Korea,,South Jeolla,Honam Thermal,500,coal,,operating,
+72,,Global Energy Monitor,reference,Power Plant Reference,POSCO,,,South Korea,,Gangwon,Samcheok Thermal,2100,coal,,operating,
+73,,Global Energy Monitor,reference,Power Plant Reference,Taipower,,,Taiwan,,Taichung,Taichung Power Plant,5788,coal,,operating,
+74,,Global Energy Monitor,reference,Power Plant Reference,Taipower,,,Taiwan,,Kaohsiung,Hsinta Power Plant,5000,coal,,operating,
+75,,Global Energy Monitor,reference,Power Plant Reference,Taipower,,,Taiwan,,New Taipei,Linkou Power Plant,2400,coal,,operating,
+76,,Global Energy Monitor,reference,Power Plant Reference,Taipower,,,Taiwan,,Kaohsiung,Talin Power Plant,2500,coal,,operating,
+77,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Binh Thuan,Vinh Tan 4 Thermal,1200,coal,,operating,
+78,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Binh Thuan,Vinh Tan 4 Extension,600,coal,,operating,
+79,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Tra Vinh,Duyen Hai 3 Thermal,1245,coal,,operating,
+80,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Thai Binh,Thai Binh 2 Thermal,1200,coal,,operating,
+81,,Global Energy Monitor,reference,Power Plant Reference,Marubeni/KEPCO,,EVN,Vietnam,,Thanh Hoa,Nghi Son 2 Thermal,1200,coal,25,operating,
+82,,Global Energy Monitor,reference,Power Plant Reference,Sumitomo,,EVN,Vietnam,,Khanh Hoa,Van Phong 1 Thermal,1320,coal,25,under_construction,
+83,,Global Energy Monitor,reference,Power Plant Reference,AES,,EVN,Vietnam,,Quang Ninh,Mong Duong 2 Thermal,1200,coal,25,operating,
+84,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Hai Phong,Hai Phong 3 Thermal,1200,coal,,operating,
+85,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Quang Ninh,Quang Ninh 1&2 Thermal,1200,coal,,operating,
+86,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Quang Ninh,Uong Bi Thermal,630,coal,,operating,
+87,,Global Energy Monitor,reference,Power Plant Reference,Port Qasim Electric,,CPPA-G,Pakistan,,Sindh,Port Qasim Coal Power,1320,coal,30,operating,
+88,,Global Energy Monitor,reference,Power Plant Reference,Huaneng Shandong,,CPPA-G,Pakistan,,Punjab,Sahiwal Coal Power,1320,coal,30,operating,
+89,,Global Energy Monitor,reference,Power Plant Reference,HUBCO,,WAPDA,Pakistan,,Balochistan,Hub Power (HUBCO),1320,coal,30,operating,
+90,,Global Energy Monitor,reference,Power Plant Reference,Engro Energy,,CPPA-G,Pakistan,,Sindh,Engro Thar Coal,660,coal,30,operating,
+91,,Global Energy Monitor,reference,Power Plant Reference,Sindh Engro,,CPPA-G,Pakistan,,Sindh,Thar Coal Block II,660,coal,30,operating,
+92,,Global Energy Monitor,reference,Power Plant Reference,Lucky Electric,,CPPA-G,Pakistan,,Sindh,Lucky Electric Power,660,coal,30,operating,
+93,,Global Energy Monitor,reference,Power Plant Reference,CPHGC,,CPPA-G,Pakistan,,Balochistan,China Power Hub Generation,1320,coal,30,operating,
+94,,Global Energy Monitor,reference,Power Plant Reference,GENCO-I,,CPPA-G,Pakistan,,Sindh,Jamshoro Power Plant,1320,coal,,operating,
+95,,Global Energy Monitor,reference,Power Plant Reference,TEL,,CPPA-G,Pakistan,,Sindh,Thar Energy Limited,330,coal,30,operating,
+96,,Global Energy Monitor,reference,Power Plant Reference,ThalNova,,CPPA-G,Pakistan,,Sindh,ThalNova Power Thar,330,coal,30,operating,
+97,,Global Energy Monitor,reference,Power Plant Reference,CPGCBL,,BPDB,Bangladesh,,Patuakhali,Payra Thermal Power,1320,coal,25,operating,
+98,,Global Energy Monitor,reference,Power Plant Reference,BIFPCL,,BPDB,Bangladesh,,Khulna,Rampal Power Plant,1320,coal,25,operating,
+99,,Global Energy Monitor,reference,Power Plant Reference,CPGCBL,,BPDB,Bangladesh,,Chittagong,Matarbari Ultra Super Critical,1200,coal,25,under_construction,
+100,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Dinajpur,Barapukuria Coal Mine Power,525,coal,,operating,
+101,,Global Energy Monitor,reference,Power Plant Reference,S. Alam Group,,BPDB,Bangladesh,,Chittagong,S. Alam Chattogram,1224,coal,,operating,
+102,,Global Energy Monitor,reference,Power Plant Reference,PGE,,,Poland,,Lodz,Belchatow Power Station,5472,coal,,operating,
+103,,Global Energy Monitor,reference,Power Plant Reference,Enea,,,Poland,,Masovia,Kozienice Power Station,4000,coal,,operating,
+104,,Global Energy Monitor,reference,Power Plant Reference,PGE,,,Poland,,Opole,Opole Power Station,3532,coal,,operating,
+105,,Global Energy Monitor,reference,Power Plant Reference,PGE,,,Poland,,Silesia,Rybnik Power Station,1775,coal,,operating,
+106,,Global Energy Monitor,reference,Power Plant Reference,ZE PAK,,,Poland,,Greater Poland,Patnow Power Station,1200,coal,,operating,
+107,,Global Energy Monitor,reference,Power Plant Reference,PGE,,,Poland,,Lower Silesia,Turow Power Station,2106,coal,,operating,
+108,,Global Energy Monitor,reference,Power Plant Reference,Tauron,,,Poland,,Silesia,Jaworzno III Power Station,1345,coal,,operating,
+109,,Global Energy Monitor,reference,Power Plant Reference,Tauron,,,Poland,,Silesia,Laziska Power Station,1155,coal,,operating,
+110,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,North Rhine-Westphalia,Neurath Power Station,4400,coal,,operating,
+111,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,North Rhine-Westphalia,Niederaussem Power Station,3864,coal,,operating,
+112,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,North Rhine-Westphalia,Weisweiler Power Station,2100,coal,,operating,
+113,,Global Energy Monitor,reference,Power Plant Reference,LEAG,,,Germany,,Brandenburg,Janschwalde Power Station,3000,coal,,operating,
+114,,Global Energy Monitor,reference,Power Plant Reference,LEAG,,,Germany,,Saxony,Boxberg Power Station,2575,coal,,operating,
+115,,Global Energy Monitor,reference,Power Plant Reference,LEAG,,,Germany,,Brandenburg,Schwarze Pumpe Power Station,1600,coal,,operating,
+116,,Global Energy Monitor,reference,Power Plant Reference,LEAG,,,Germany,,Saxony,Lippendorf Power Station,1866,coal,,operating,
+117,,Global Energy Monitor,reference,Power Plant Reference,GKM,,,Germany,,Baden-Wurttemberg,Mannheim Power Station,2146,coal,,operating,
+118,,Global Energy Monitor,reference,Power Plant Reference,EUAS,,,Turkey,,Kahramanmaras,Afsin-Elbistan A&B,2795,coal,,operating,
+119,,Global Energy Monitor,reference,Power Plant Reference,EUAS,,,Turkey,,Manisa,Soma Thermal Power,1034,coal,,operating,
+120,,Global Energy Monitor,reference,Power Plant Reference,IC Holding,,,Turkey,,Mugla,Yeniköy Thermal,420,coal,,operating,
+121,,Global Energy Monitor,reference,Power Plant Reference,IC Holding,,,Turkey,,Mugla,Kemerkoy Thermal,630,coal,,operating,
+122,,Global Energy Monitor,reference,Power Plant Reference,Hattat,,,Turkey,,Zonguldak,Catalagzi Thermal,300,coal,,operating,
+123,,Global Energy Monitor,reference,Power Plant Reference,EUAS,,,Turkey,,Bursa,Orhaneli Thermal,210,coal,,operating,
+124,,Global Energy Monitor,reference,Power Plant Reference,EUAS,,,Turkey,,Kutahya,Seyitomer Thermal,600,coal,,operating,
+125,,Global Energy Monitor,reference,Power Plant Reference,EUAS,,,Turkey,,Kutahya,Tunçbilek Thermal,365,coal,,operating,
+126,,Global Energy Monitor,reference,Power Plant Reference,Unipro,,,Russia,,Khanty-Mansi,Surgutskaya GRES-2,5597,coal,,operating,
+127,,Global Energy Monitor,reference,Power Plant Reference,Enel Russia,,,Russia,,Sverdlovsk,Reftinskaya GRES,3800,coal,,operating,
+128,,Global Energy Monitor,reference,Power Plant Reference,Inter RAO,,,Russia,,Kostroma,Kostromskaya GRES,3600,coal,,operating,
+129,,Global Energy Monitor,reference,Power Plant Reference,OGK-6,,,Russia,,Ryazan,Ryazanskaya GRES,3130,coal,,operating,
+130,,Global Energy Monitor,reference,Power Plant Reference,OGK-2,,,Russia,,Chelyabinsk,Troitskaya GRES,2059,coal,,operating,
+131,,Global Energy Monitor,reference,Power Plant Reference,Unipro,,,Russia,,Krasnoyarsk,Berezovskaya GRES,2400,coal,,operating,
+132,,Global Energy Monitor,reference,Power Plant Reference,Inter RAO,,,Russia,,Tula,Cherepetskaya GRES,1735,coal,,operating,
+133,,Global Energy Monitor,reference,Power Plant Reference,OGK-2,,,Russia,,Rostov,Novocherkasskaya GRES,2112,coal,,operating,
+134,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,Indiana,Midwest,Gibson Generating Station,3340,coal,,operating,
+135,,Global Energy Monitor,reference,Power Plant Reference,Alabama Power,,,United States,Alabama,Southeast,Miller Steam Plant,2822,coal,,operating,
+136,,Global Energy Monitor,reference,Power Plant Reference,Georgia Power,,,United States,Georgia,Southeast,Scherer Power Plant,3520,coal,,operating,
+137,,Global Energy Monitor,reference,Power Plant Reference,Georgia Power,,,United States,Georgia,Southeast,Bowen Power Plant,3160,coal,,operating,
+138,,Global Energy Monitor,reference,Power Plant Reference,DTE Energy,,,United States,Michigan,Midwest,Monroe Power Plant,3280,coal,,operating,
+139,,Global Energy Monitor,reference,Power Plant Reference,NRG Energy,,,United States,Texas,Southwest,W.A. Parish Generating Station,3653,coal,,operating,
+140,,Global Energy Monitor,reference,Power Plant Reference,Vistra,,,United States,Texas,Southwest,Martin Lake Steam Station,2380,coal,,operating,
+141,,Global Energy Monitor,reference,Power Plant Reference,Ameren,,,United States,Missouri,Midwest,Labadie Power Station,2389,coal,,operating,
+142,,Global Energy Monitor,reference,Power Plant Reference,TVA,,,United States,Kentucky,Southeast,Paradise Fossil Plant,2558,coal,,operating,
+143,,Global Energy Monitor,reference,Power Plant Reference,PacifiCorp,,,United States,Wyoming,West,Jim Bridger Power Plant,2120,coal,,operating,
+144,,Global Energy Monitor,reference,Power Plant Reference,SRP,,,United States,Arizona,Southwest,Navajo Generating Station,2250,coal,,retired,
+145,,Global Energy Monitor,reference,Power Plant Reference,APS,,,United States,New Mexico,Southwest,Four Corners Generating Station,1540,coal,,operating,
+146,,Global Energy Monitor,reference,Power Plant Reference,PNM,,,United States,New Mexico,Southwest,San Juan Generating Station,847,coal,,retired,
+147,,Global Energy Monitor,reference,Power Plant Reference,IPA,,,United States,Utah,West,Intermountain Power Station,1800,coal,,operating,
+148,,Global Energy Monitor,reference,Power Plant Reference,PacifiCorp,,,United States,Utah,West,Hunter Power Plant,1320,coal,,operating,
+149,,Global Energy Monitor,reference,Power Plant Reference,PacifiCorp,,,United States,Utah,West,Huntington Power Plant,996,coal,,operating,
+150,,Global Energy Monitor,reference,Power Plant Reference,Talen/NorthWestern,,,United States,Montana,West,Colstrip Power Plant,2094,coal,,operating,
+151,,Global Energy Monitor,reference,Power Plant Reference,Xcel Energy,,,United States,Colorado,West,Comanche Generating Station,1410,coal,,operating,
+152,,Global Energy Monitor,reference,Power Plant Reference,Tri-State,,,United States,Colorado,West,Craig Generating Station,1284,coal,,operating,
+153,,Global Energy Monitor,reference,Power Plant Reference,Xcel Energy,,,United States,Colorado,West,Pawnee Generating Station,505,coal,,operating,
+154,,Global Energy Monitor,reference,Power Plant Reference,SRP,,,United States,Arizona,Southwest,Coronado Generating Station,762,coal,,operating,
+155,,Global Energy Monitor,reference,Power Plant Reference,APS,,,United States,Arizona,Southwest,Cholla Power Plant,995,coal,,operating,
+156,,Global Energy Monitor,reference,Power Plant Reference,TEP,,,United States,Arizona,Southwest,Springerville Generating Station,1560,coal,,operating,
+157,,Global Energy Monitor,reference,Power Plant Reference,Vistra,,,United States,Texas,Southwest,Oak Grove Generating Station,1675,coal,,operating,
+158,,Global Energy Monitor,reference,Power Plant Reference,NRG Energy,,,United States,Texas,Southwest,Limestone Generating Station,1680,coal,,operating,
+159,,Global Energy Monitor,reference,Power Plant Reference,Vistra,,,United States,Texas,Southwest,Monticello Steam Electric Station,1880,coal,,operating,
+160,,Global Energy Monitor,reference,Power Plant Reference,Vistra,,,United States,Texas,Southwest,Big Brown Generating Station,1150,coal,,retired,
+161,,Global Energy Monitor,reference,Power Plant Reference,Xcel Energy,,,United States,Texas,Southwest,Harrington Generating Station,1080,coal,,operating,
+162,,Global Energy Monitor,reference,Power Plant Reference,AEP,,,United States,Texas,Southwest,Welsh Power Plant,1584,coal,,operating,
+163,,Global Energy Monitor,reference,Power Plant Reference,AEP,,,United States,Texas,Southwest,Pirkey Power Plant,721,coal,,operating,
+164,,Global Energy Monitor,reference,Power Plant Reference,Vistra,,,United States,Texas,Southwest,Sandow Power Plant,545,coal,,retired,
+165,,Global Energy Monitor,reference,Power Plant Reference,Entergy,,,United States,Arkansas,Southeast,Independence Steam Electric Station,1700,coal,,operating,
+166,,Global Energy Monitor,reference,Power Plant Reference,Entergy,,,United States,Arkansas,Southeast,White Bluff Steam Electric Station,1700,coal,,operating,
+167,,Global Energy Monitor,reference,Power Plant Reference,AEP,,,United States,Arkansas,Southeast,Flint Creek Power Plant,528,coal,,operating,
+168,,Global Energy Monitor,reference,Power Plant Reference,TVA,,,United States,Tennessee,Southeast,Bull Run Steam Plant,881,coal,,operating,
+169,,Global Energy Monitor,reference,Power Plant Reference,TVA,,,United States,Tennessee,Southeast,Kingston Fossil Plant,1398,coal,,operating,
+170,,Global Energy Monitor,reference,Power Plant Reference,TVA,,,United States,Tennessee,Southeast,Cumberland Fossil Plant,2470,coal,,operating,
+171,,Global Energy Monitor,reference,Power Plant Reference,TVA,,,United States,Tennessee,Southeast,Gallatin Fossil Plant,1255,coal,,operating,
+172,,Global Energy Monitor,reference,Power Plant Reference,TVA,,,United States,Kentucky,Southeast,Shawnee Fossil Plant,1206,coal,,operating,
+173,,Global Energy Monitor,reference,Power Plant Reference,Kentucky Utilities,,,United States,Kentucky,Southeast,Ghent Generating Station,2227,coal,,operating,
+174,,Global Energy Monitor,reference,Power Plant Reference,LG&E,,,United States,Kentucky,Southeast,Mill Creek Generating Station,1472,coal,,operating,
+175,,Global Energy Monitor,reference,Power Plant Reference,LG&E,,,United States,Kentucky,Southeast,Trimble County Generating Station,1066,coal,,operating,
+176,,Global Energy Monitor,reference,Power Plant Reference,Gavin Power,,,United States,Ohio,Midwest,Gavin Power Plant,2600,coal,,operating,
+177,,Global Energy Monitor,reference,Power Plant Reference,AEP,,,United States,Ohio,Midwest,Cardinal Power Plant,1830,coal,,operating,
+178,,Global Energy Monitor,reference,Power Plant Reference,OVEC,,,United States,Ohio,Midwest,Kyger Creek Power Plant,1086,coal,,operating,
+179,,Global Energy Monitor,reference,Power Plant Reference,OVEC,,,United States,Indiana,Midwest,Clifty Creek Power Plant,1304,coal,,operating,
+180,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,Indiana,Midwest,Petersburg Generating Station,1694,coal,,operating,
+181,,Global Energy Monitor,reference,Power Plant Reference,AEP,,,United States,Indiana,Midwest,Rockport Power Plant,2600,coal,,operating,
+182,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,Indiana,Midwest,Cayuga Generating Station,1060,coal,,operating,
+183,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,Indiana,Midwest,Wabash River Generating Station,753,coal,,operating,
+184,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,Indiana,Midwest,Edwardsport IGCC,618,coal,,operating,
+185,,Global Energy Monitor,reference,Power Plant Reference,Hoosier Energy,,,United States,Indiana,Midwest,Merom Generating Station,1070,coal,,operating,
+186,,Global Energy Monitor,reference,Power Plant Reference,Vectren,,,United States,Indiana,Midwest,A.B. Brown Generating Station,500,coal,,operating,
+187,,Global Energy Monitor,reference,Power Plant Reference,WPS,,,United States,Wisconsin,Midwest,Weston Power Plant,1099,coal,,operating,
+188,,Global Energy Monitor,reference,Power Plant Reference,Alliant Energy,,,United States,Wisconsin,Midwest,Columbia Energy Center,1132,coal,,operating,
+189,,Global Energy Monitor,reference,Power Plant Reference,WE Energies,,,United States,Wisconsin,Midwest,Pleasant Prairie Power Plant,1210,coal,,operating,
+190,,Global Energy Monitor,reference,Power Plant Reference,WE Energies,,,United States,Wisconsin,Midwest,Oak Creek Power Plant,1135,coal,,operating,
+191,,Global Energy Monitor,reference,Power Plant Reference,WE Energies,,,United States,Wisconsin,Midwest,Elm Road Generating Station,1230,coal,,operating,
+192,,Global Energy Monitor,reference,Power Plant Reference,DTE Energy,,,United States,Michigan,Midwest,St. Clair Power Plant,1514,coal,,operating,
+193,,Global Energy Monitor,reference,Power Plant Reference,DTE Energy,,,United States,Michigan,Midwest,Belle River Power Plant,1270,coal,,operating,
+194,,Global Energy Monitor,reference,Power Plant Reference,DTE Energy,,,United States,Michigan,Midwest,Trenton Channel Power Plant,540,coal,,operating,
+195,,Global Energy Monitor,reference,Power Plant Reference,Consumers Energy,,,United States,Michigan,Midwest,B.C. Cobb Generating Station,312,coal,,retired,
+196,,Global Energy Monitor,reference,Power Plant Reference,Consumers Energy,,,United States,Michigan,Midwest,J.H. Campbell Generating Complex,1454,coal,,operating,
+197,,Global Energy Monitor,reference,Power Plant Reference,Consumers Energy,,,United States,Michigan,Midwest,Karn Generating Complex,1540,coal,,operating,
+198,,Global Energy Monitor,reference,Power Plant Reference,Ameren,,,United States,Missouri,Midwest,Rush Island Power Plant,1178,coal,,operating,
+199,,Global Energy Monitor,reference,Power Plant Reference,Ameren,,,United States,Missouri,Midwest,Sioux Power Plant,1007,coal,,operating,
+200,,Global Energy Monitor,reference,Power Plant Reference,Evergy,,,United States,Missouri,Midwest,Iatan Generating Station,1457,coal,,operating,
+201,,Global Energy Monitor,reference,Power Plant Reference,Evergy,,,United States,Kansas,Midwest,La Cygne Generating Station,1414,coal,,operating,
+202,,Global Energy Monitor,reference,Power Plant Reference,Evergy,,,United States,Kansas,Midwest,Jeffrey Energy Center,1857,coal,,operating,
+203,,Global Energy Monitor,reference,Power Plant Reference,Sunflower Electric,,,United States,Kansas,Midwest,Holcomb Station,344,coal,,operating,
+204,,Global Energy Monitor,reference,Power Plant Reference,Xcel Energy,,,United States,Minnesota,Midwest,Sherburne County Generating Station,2200,coal,,operating,
+205,,Global Energy Monitor,reference,Power Plant Reference,Xcel Energy,,,United States,Minnesota,Midwest,Allen S. King Generating Station,560,coal,,operating,
+206,,Global Energy Monitor,reference,Power Plant Reference,Minnesota Power,,,United States,Minnesota,Midwest,Boswell Energy Center,916,coal,,operating,
+207,,Global Energy Monitor,reference,Power Plant Reference,Minnesota Power,,,United States,Minnesota,Midwest,Taconite Harbor Energy Center,225,coal,,operating,
+208,,Global Energy Monitor,reference,Power Plant Reference,Rainbow Energy,,,United States,North Dakota,Midwest,Coal Creek Station,1151,coal,,operating,
+209,,Global Energy Monitor,reference,Power Plant Reference,Basin Electric,,,United States,North Dakota,Midwest,Leland Olds Station,656,coal,,operating,
+210,,Global Energy Monitor,reference,Power Plant Reference,Basin Electric,,,United States,North Dakota,Midwest,Antelope Valley Station,900,coal,,operating,
+211,,Global Energy Monitor,reference,Power Plant Reference,Otter Tail Power,,,United States,North Dakota,Midwest,Coyote Station,427,coal,,operating,
+212,,Global Energy Monitor,reference,Power Plant Reference,Otter Tail Power,,,United States,South Dakota,Midwest,Big Stone Power Plant,475,coal,,operating,
+213,,Global Energy Monitor,reference,Power Plant Reference,Basin Electric,,,United States,Wyoming,West,Dry Fork Station,385,coal,,operating,
+214,,Global Energy Monitor,reference,Power Plant Reference,Basin Electric,,,United States,Wyoming,West,Laramie River Station,1710,coal,,operating,
+215,,Global Energy Monitor,reference,Power Plant Reference,PacifiCorp,,,United States,Wyoming,West,Naughton Power Plant,707,coal,,operating,
+216,,Global Energy Monitor,reference,Power Plant Reference,PacifiCorp,,,United States,Wyoming,West,Dave Johnston Power Plant,762,coal,,operating,
+217,,Global Energy Monitor,reference,Power Plant Reference,Black Hills Energy,,,United States,Wyoming,West,Wyodak Power Plant,362,coal,,operating,
+218,,Global Energy Monitor,reference,Power Plant Reference,Santee Cooper,,,United States,South Carolina,Southeast,Cross Generating Station,1176,coal,,operating,
+219,,Global Energy Monitor,reference,Power Plant Reference,Santee Cooper,,,United States,South Carolina,Southeast,Winyah Generating Station,1150,coal,,operating,
+220,,Global Energy Monitor,reference,Power Plant Reference,Santee Cooper,,,United States,South Carolina,Southeast,Williams Generating Station,632,coal,,operating,
+221,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,South Carolina,Southeast,Wateree Station,684,coal,,operating,
+222,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,South Carolina,Southeast,W.S. Lee Steam Station,355,coal,,operating,
+223,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,Southeast,Belews Creek Steam Station,2240,coal,,operating,
+224,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,Southeast,Marshall Steam Station,2090,coal,,operating,
+225,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,Southeast,Roxboro Steam Plant,2462,coal,,operating,
+226,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,Southeast,Mayo Generating Plant,727,coal,,operating,
+227,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,Southeast,Asheville Plant,376,coal,,operating,
+228,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,Southeast,Cliffside Steam Station,847,coal,,operating,
+229,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,Southeast,G.G. Allen Steam Station,1140,coal,,operating,
+230,,Global Energy Monitor,reference,Power Plant Reference,Dominion Energy,,,United States,Virginia,Southeast,Chesterfield Power Station,1630,coal,,operating,
+231,,Global Energy Monitor,reference,Power Plant Reference,Dominion Energy,,,United States,Virginia,Southeast,Clover Power Station,850,coal,,operating,
+232,,Global Energy Monitor,reference,Power Plant Reference,Dominion Energy,,,United States,Virginia,Southeast,Virginia City Hybrid Energy Center,585,coal,,operating,
+233,,Global Energy Monitor,reference,Power Plant Reference,Dominion Energy,,,United States,West Virginia,Southeast,Mt. Storm Power Station,1629,coal,,operating,
+234,,Global Energy Monitor,reference,Power Plant Reference,AEP,,,United States,West Virginia,Southeast,John E. Amos Power Plant,2932,coal,,operating,
+235,,Global Energy Monitor,reference,Power Plant Reference,AEP,,,United States,West Virginia,Southeast,Mountaineer Power Plant,1300,coal,,operating,
+236,,Global Energy Monitor,reference,Power Plant Reference,FirstEnergy,,,United States,West Virginia,Southeast,Mitchell Power Station,1560,coal,,operating,
+237,,Global Energy Monitor,reference,Power Plant Reference,FirstEnergy,,,United States,West Virginia,Southeast,Pleasants Power Station,1300,coal,,operating,
+238,,Global Energy Monitor,reference,Power Plant Reference,FirstEnergy,,,United States,West Virginia,Southeast,Harrison Power Station,1984,coal,,operating,
+239,,Global Energy Monitor,reference,Power Plant Reference,FirstEnergy,,,United States,West Virginia,Southeast,Fort Martin Power Station,1152,coal,,operating,
+240,,Global Energy Monitor,reference,Power Plant Reference,Longview Power,,,United States,West Virginia,Southeast,Longview Power Plant,700,coal,,operating,
+241,,Global Energy Monitor,reference,Power Plant Reference,Edison Mission,,,United States,West Virginia,Southeast,Grant Town Power Plant,80,coal,,operating,
+242,,Global Energy Monitor,reference,Power Plant Reference,Homer City Generation,,,United States,Pennsylvania,Northeast,Homer City Generating Station,1884,coal,,operating,
+243,,Global Energy Monitor,reference,Power Plant Reference,GenOn,,,United States,Pennsylvania,Northeast,Keystone Generating Station,1872,coal,,operating,
+244,,Global Energy Monitor,reference,Power Plant Reference,GenOn,,,United States,Pennsylvania,Northeast,Conemaugh Generating Station,1711,coal,,operating,
+245,,Global Energy Monitor,reference,Power Plant Reference,PPL,,,United States,Pennsylvania,Northeast,Montour Steam Electric Station,1505,coal,,operating,
+246,,Global Energy Monitor,reference,Power Plant Reference,PPL,,,United States,Pennsylvania,Northeast,Brunner Island Steam Electric Station,1411,coal,,operating,
+247,,Global Energy Monitor,reference,Power Plant Reference,GenOn,,,United States,Pennsylvania,Northeast,Cheswick Power Plant,565,coal,,operating,
+248,,Global Energy Monitor,reference,Power Plant Reference,FirstEnergy,,,United States,Pennsylvania,Northeast,Bruce Mansfield Power Plant,2490,coal,,operating,
+249,,Global Energy Monitor,reference,Power Plant Reference,Alabama Power,,,United States,Alabama,Southeast,Barry Steam Plant,2077,coal,,operating,
+250,,Global Energy Monitor,reference,Power Plant Reference,Alabama Power,,,United States,Alabama,Southeast,Gorgas Steam Plant,1254,coal,,operating,
+251,,Global Energy Monitor,reference,Power Plant Reference,Alabama Power,,,United States,Alabama,Southeast,Gaston Steam Plant,1901,coal,,operating,
+252,,Global Energy Monitor,reference,Power Plant Reference,Alabama Power,,,United States,Alabama,Southeast,Greene County Steam Plant,968,coal,,operating,
+253,,Global Energy Monitor,reference,Power Plant Reference,Georgia Power,,,United States,Georgia,Southeast,Hammond Plant,800,coal,,operating,
+254,,Global Energy Monitor,reference,Power Plant Reference,Georgia Power,,,United States,Georgia,Southeast,Wansley Plant,1904,coal,,operating,
+255,,Global Energy Monitor,reference,Power Plant Reference,Georgia Power,,,United States,Georgia,Southeast,Harllee Branch Plant,1612,coal,,operating,
+256,,Global Energy Monitor,reference,Power Plant Reference,Georgia Power,,,United States,Georgia,Southeast,Yates Plant,1487,coal,,operating,
+257,,Global Energy Monitor,reference,Power Plant Reference,Georgia Power,,,United States,Georgia,Southeast,Kraft Power Plant,214,coal,,operating,
+258,,Global Energy Monitor,reference,Power Plant Reference,Georgia Power,,,United States,Georgia,Southeast,McIntosh Power Plant,163,coal,,operating,
+259,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,Florida,Southeast,Crystal River Power Plant,1267,coal,,operating,
+260,,Global Energy Monitor,reference,Power Plant Reference,Tampa Electric,,,United States,Florida,Southeast,Big Bend Power Station,1717,coal,,operating,
+261,,Global Energy Monitor,reference,Power Plant Reference,Gulf Power,,,United States,Florida,Southeast,Crist Generating Plant,970,coal,,operating,
+262,,Global Energy Monitor,reference,Power Plant Reference,Mississippi Power,,,United States,Mississippi,Southeast,Daniel Electric Generating Plant,1000,coal,,operating,
+263,,Global Energy Monitor,reference,Power Plant Reference,Mississippi Power,,,United States,Mississippi,Southeast,Watson Electric Generating Plant,800,coal,,operating,
+264,,Global Energy Monitor,reference,Power Plant Reference,Mississippi Power,,,United States,Mississippi,Southeast,Kemper County IGCC,582,coal,,operating,
+265,,Global Energy Monitor,reference,Power Plant Reference,Cleco Power,,,United States,Louisiana,Southeast,Dolet Hills Power Station,721,coal,,operating,
+266,,Global Energy Monitor,reference,Power Plant Reference,Cleco Power,,,United States,Louisiana,Southeast,Rodemacher Power Station,530,coal,,operating,
+267,,Global Energy Monitor,reference,Power Plant Reference,NRG Energy,,,United States,Louisiana,Southeast,Big Cajun 2 Power Station,1650,coal,,operating,
+268,,Global Energy Monitor,reference,Power Plant Reference,NISCO,,,United States,Louisiana,Southeast,Nelson Industrial Steam Company,375,coal,,operating,
+269,,Global Energy Monitor,reference,Power Plant Reference,Drax Group,,,United Kingdom,,Yorkshire,Drax Power Station,3960,coal,,operating,
+270,,Global Energy Monitor,reference,Power Plant Reference,Uniper,,,United Kingdom,,East Midlands,Ratcliffe-on-Soar Power Station,2000,coal,,operating,
+271,,Global Energy Monitor,reference,Power Plant Reference,EDF Energy,,,United Kingdom,,East Midlands,West Burton Power Station,2000,coal,,operating,
+272,,Global Energy Monitor,reference,Power Plant Reference,EDF Energy,,,United Kingdom,,East Midlands,Cottam Power Station,2000,coal,,retired,
+273,,Global Energy Monitor,reference,Power Plant Reference,SSE,,,United Kingdom,,North West,Fiddlers Ferry Power Station,1995,coal,,retired,
+274,,Global Energy Monitor,reference,Power Plant Reference,SSE,,,United Kingdom,,Yorkshire,Ferrybridge Power Station,1965,coal,,retired,
+275,,Global Energy Monitor,reference,Power Plant Reference,EPL,,,United Kingdom,,Yorkshire,Eggborough Power Station,1960,coal,,retired,
+276,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,United Kingdom,,Wales,Aberthaw Power Station,1586,coal,,retired,
+277,,Global Energy Monitor,reference,Power Plant Reference,ScottishPower,,,United Kingdom,,Scotland,Longannet Power Station,2400,coal,,retired,
+278,,Global Energy Monitor,reference,Power Plant Reference,ENGIE,,,United Kingdom,,West Midlands,Rugeley Power Station,1006,coal,,retired,
+279,,Global Energy Monitor,reference,Power Plant Reference,AGL Energy,,,Australia,,Victoria,Loy Yang A Power Station,2210,coal,,operating,
+280,,Global Energy Monitor,reference,Power Plant Reference,Alinta Energy,,,Australia,,Victoria,Loy Yang B Power Station,1000,coal,,operating,
+281,,Global Energy Monitor,reference,Power Plant Reference,EnergyAustralia,,,Australia,,Victoria,Yallourn Power Station,1480,coal,,operating,
+282,,Global Energy Monitor,reference,Power Plant Reference,ENGIE,,,Australia,,Victoria,Hazelwood Power Station,1600,coal,,retired,
+283,,Global Energy Monitor,reference,Power Plant Reference,AGL Energy,,,Australia,,New South Wales,Bayswater Power Station,2640,coal,,operating,
+284,,Global Energy Monitor,reference,Power Plant Reference,Origin Energy,,,Australia,,New South Wales,Eraring Power Station,2880,coal,,operating,
+285,,Global Energy Monitor,reference,Power Plant Reference,EnergyAustralia,,,Australia,,New South Wales,Mount Piper Power Station,1400,coal,,operating,
+286,,Global Energy Monitor,reference,Power Plant Reference,Delta Electricity,,,Australia,,New South Wales,Vales Point Power Station,1320,coal,,operating,
+287,,Global Energy Monitor,reference,Power Plant Reference,AGL Energy,,,Australia,,New South Wales,Liddell Power Station,2000,coal,,retired,
+288,,Global Energy Monitor,reference,Power Plant Reference,Stanwell Corp,,,Australia,,Queensland,Stanwell Power Station,1460,coal,,operating,
+289,,Global Energy Monitor,reference,Power Plant Reference,Stanwell Corp,,,Australia,,Queensland,Tarong Power Station,1400,coal,,operating,
+290,,Global Energy Monitor,reference,Power Plant Reference,NRG Energy,,,Australia,,Queensland,Gladstone Power Station,1680,coal,,operating,
+291,,Global Energy Monitor,reference,Power Plant Reference,CS Energy,,,Australia,,Queensland,Callide Power Station,1500,coal,,operating,
+292,,Global Energy Monitor,reference,Power Plant Reference,CS Energy,,,Australia,,Queensland,Kogan Creek Power Station,750,coal,,operating,
+293,,Global Energy Monitor,reference,Power Plant Reference,InterGen,,,Australia,,Queensland,Millmerran Power Station,852,coal,,operating,
+294,,Global Energy Monitor,reference,Power Plant Reference,Synergy,,,Australia,,Western Australia,Collie Power Station,340,coal,,operating,
+295,,Global Energy Monitor,reference,Power Plant Reference,Synergy,,,Australia,,Western Australia,Muja Power Station,854,coal,,operating,
+296,,Global Energy Monitor,reference,Power Plant Reference,Sumitomo,,,Australia,,Western Australia,Bluewaters Power Station,416,coal,,operating,
+297,,Global Energy Monitor,reference,Power Plant Reference,Team Energy,,MERALCO,Philippines,,Luzon,Sual Power Station,1218,coal,25,operating,
+298,,Global Energy Monitor,reference,Power Plant Reference,Team Energy,,MERALCO,Philippines,,Luzon,Pagbilao Power Station,735,coal,,operating,
+299,,Global Energy Monitor,reference,Power Plant Reference,SMC Global Power,,MERALCO,Philippines,,Luzon,Masinloc Power Station,630,coal,,operating,
+300,,Global Energy Monitor,reference,Power Plant Reference,Quezon Power,,MERALCO,Philippines,,Luzon,Quezon Power Plant,460,coal,,operating,
+301,,Global Energy Monitor,reference,Power Plant Reference,DMCI,,MERALCO,Philippines,,Luzon,Calaca Power Plant,600,coal,,operating,
+302,,Global Energy Monitor,reference,Power Plant Reference,GNPower,,Various,Philippines,,Mindanao,GNPower Kauswagan,552,coal,,operating,
+303,,Global Energy Monitor,reference,Power Plant Reference,Aboitiz Power,,Davao Light,Philippines,,Mindanao,Therma South Inc,300,coal,,operating,
+304,,Global Energy Monitor,reference,Power Plant Reference,AboitizPower,,VECO,Philippines,,Visayas,CEBU Energy Development Corporation,246,coal,,operating,
+305,,Global Energy Monitor,reference,Power Plant Reference,AboitizPower,,VECO,Philippines,,Visayas,Toledo Power Plant,164,coal,,operating,
+306,,Global Energy Monitor,reference,Power Plant Reference,TNB,,TNB,Malaysia,,Perak,Manjung Power Station,3100,coal,,operating,
+307,,Global Energy Monitor,reference,Power Plant Reference,Malakoff,,TNB,Malaysia,,Johor,Tanjung Bin Power Station,2100,coal,25,operating,
+308,,Global Energy Monitor,reference,Power Plant Reference,Jimah Energy,,TNB,Malaysia,,Negeri Sembilan,Jimah Power Station,1400,coal,25,operating,
+309,,Global Energy Monitor,reference,Power Plant Reference,TNB,,TNB,Malaysia,,Selangor,Kapar Power Station,2420,coal,,operating,
+310,,Global Energy Monitor,reference,Power Plant Reference,SESB,,SESB,Malaysia,,Sabah,Sabah Coal Plant,300,coal,,operating,
+311,,Global Energy Monitor,reference,Power Plant Reference,EGAT,,EGAT,Thailand,,Lampang,Mae Moh Power Plant,2400,coal,,operating,
+312,,Global Energy Monitor,reference,Power Plant Reference,BLCP,,EGAT,Thailand,,Rayong,BLCP Power Station,1434,coal,25,operating,
+313,,Global Energy Monitor,reference,Power Plant Reference,GHECO-One,,EGAT,Thailand,,Rayong,Gheco-One Power Plant,660,coal,25,operating,
+314,,Global Energy Monitor,reference,Power Plant Reference,CEZ,,,Czech Republic,,Usti nad Labem,Prunerov Power Station,1490,coal,,operating,
+315,,Global Energy Monitor,reference,Power Plant Reference,CEZ,,,Czech Republic,,Usti nad Labem,Tusimice Power Station,800,coal,,operating,
+316,,Global Energy Monitor,reference,Power Plant Reference,CEZ,,,Czech Republic,,Usti nad Labem,Pocerady Power Station,1000,coal,,operating,
+317,,Global Energy Monitor,reference,Power Plant Reference,CEZ,,,Czech Republic,,Usti nad Labem,Ledvice Power Station,660,coal,,operating,
+318,,Global Energy Monitor,reference,Power Plant Reference,CEZ,,,Czech Republic,,Moravia-Silesia,Detmarovice Power Station,800,coal,,operating,
+319,,Global Energy Monitor,reference,Power Plant Reference,EPS,,,Serbia,,Belgrade,Nikola Tesla A Power Plant,1650,coal,,operating,
+320,,Global Energy Monitor,reference,Power Plant Reference,EPS,,,Serbia,,Belgrade,Nikola Tesla B Power Plant,1240,coal,,operating,
+321,,Global Energy Monitor,reference,Power Plant Reference,EPS,,,Serbia,,Branicevo,Kostolac B Power Plant,700,coal,,operating,
+322,,Global Energy Monitor,reference,Power Plant Reference,EPS,,,Serbia,,Pomoravlje,Morava Power Plant,125,coal,,operating,
+323,,Global Energy Monitor,reference,Power Plant Reference,ContourGlobal,,,Bulgaria,,Stara Zagora,Maritsa East 2 Power Plant,1620,coal,,operating,
+324,,Global Energy Monitor,reference,Power Plant Reference,ContourGlobal,,,Bulgaria,,Stara Zagora,Maritsa East 3 Power Plant,908,coal,,operating,
+325,,Global Energy Monitor,reference,Power Plant Reference,AES,,,Bulgaria,,Stara Zagora,AES Galabovo Power Plant,670,coal,,operating,
+326,,Global Energy Monitor,reference,Power Plant Reference,NPP,,,Bulgaria,,Kyustendil,Bobov Dol Power Plant,630,coal,,operating,
+327,,Global Energy Monitor,reference,Power Plant Reference,CE Oltenia,,,Romania,,Gorj,Turceni Power Station,1650,coal,,operating,
+328,,Global Energy Monitor,reference,Power Plant Reference,CE Oltenia,,,Romania,,Gorj,Rovinari Power Station,1320,coal,,operating,
+329,,Global Energy Monitor,reference,Power Plant Reference,CE Oltenia,,,Romania,,Dolj,Isalnita Power Station,630,coal,,operating,
+330,,Global Energy Monitor,reference,Power Plant Reference,CE Oltenia,,,Romania,,Dolj,Craiova II Power Station,300,coal,,operating,
+331,,Global Energy Monitor,reference,Power Plant Reference,PPC,,,Greece,,Western Macedonia,Agios Dimitrios Power Station,1595,coal,,operating,
+332,,Global Energy Monitor,reference,Power Plant Reference,PPC,,,Greece,,Western Macedonia,Kardia Power Station,1250,coal,,operating,
+333,,Global Energy Monitor,reference,Power Plant Reference,PPC,,,Greece,,Western Macedonia,Amyntaio Power Station,600,coal,,operating,
+334,,Global Energy Monitor,reference,Power Plant Reference,PPC,,,Greece,,Western Macedonia,Ptolemaida Power Station,620,coal,,operating,
+335,,Global Energy Monitor,reference,Power Plant Reference,PPC,,,Greece,,Western Macedonia,Meliti Power Station,330,coal,,operating,
+336,,Global Energy Monitor,reference,Power Plant Reference,PPC,,,Greece,,Peloponnese,Megalopolis Power Station,850,coal,,operating,
+337,,Global Energy Monitor,reference,Power Plant Reference,JLEC,,ONEE,Morocco,,El Jadida,Jorf Lasfar Power Station,2056,coal,30,operating,
+338,,Global Energy Monitor,reference,Power Plant Reference,Safi Energy,,ONEE,Morocco,,Safi,Safi Power Station,1386,coal,30,operating,
+339,,Global Energy Monitor,reference,Power Plant Reference,BPC,,,Botswana,,Central,Morupule B Power Station,600,coal,,operating,
+340,,Global Energy Monitor,reference,Power Plant Reference,ZESA,,,Zimbabwe,,Matabeleland North,Hwange Power Station,920,coal,,operating,
+341,,Global Energy Monitor,reference,Power Plant Reference,Maamba Collieries,,ZESCO,Zambia,,Southern,Maamba Collieries Power Plant,300,coal,20,operating,
+342,,Global Energy Monitor,reference,Power Plant Reference,MIGA,,SENELEC,Senegal,,Dakar,Sendou Power Station,125,coal,,operating,
+343,,Global Energy Monitor,reference,Power Plant Reference,CIPREL,,CIE,Ivory Coast,,Abidjan,CIPREL Power Station,556,coal,,operating,
+344,,Global Energy Monitor,reference,Power Plant Reference,EEHC,,,Egypt,,Red Sea,Ain Sokhna Power Plant,1300,coal,,operating,
+345,,Global Energy Monitor,reference,Power Plant Reference,AES Gener,,,Chile,,Atacama,Guacolda Power Station,760,coal,,operating,
+346,,Global Energy Monitor,reference,Power Plant Reference,AES Gener,,,Chile,,Valparaiso,Ventanas Power Station,468,coal,,operating,
+347,,Global Energy Monitor,reference,Power Plant Reference,Enel,,,Chile,,Biobio,Bocamina Power Station,478,coal,,retired,
+348,,Global Energy Monitor,reference,Power Plant Reference,AES Gener,,,Chile,,Antofagasta,Tocopilla Power Station,851,coal,,operating,
+349,,Global Energy Monitor,reference,Power Plant Reference,AES Gener,,,Chile,,Antofagasta,Mejillones Power Station,594,coal,,operating,
+350,,Global Energy Monitor,reference,Power Plant Reference,AES Gener,,,Chile,,Antofagasta,Angamos Power Station,545,coal,,operating,
+351,,Global Energy Monitor,reference,Power Plant Reference,Colbun,,,Chile,,Biobio,Santa Maria Power Station,342,coal,,operating,
+352,,Global Energy Monitor,reference,Power Plant Reference,CFE,,,Mexico,,Coahuila,Carbon II Power Station,1400,coal,,operating,
+353,,Global Energy Monitor,reference,Power Plant Reference,CFE,,,Mexico,,Coahuila,Jose Lopez Portillo Power Station,1200,coal,,operating,
+354,,Global Energy Monitor,reference,Power Plant Reference,CFE,,,Mexico,,Guerrero,Petacalco Power Station,2778,coal,,operating,
+355,,Global Energy Monitor,reference,Power Plant Reference,MPX Energia,,,Brazil,,Ceara,Porto do Pecem I,720,coal,,operating,
+356,,Global Energy Monitor,reference,Power Plant Reference,EDP,,,Brazil,,Ceara,Porto do Pecem II,360,coal,,operating,
+357,,Global Energy Monitor,reference,Power Plant Reference,Eneva,,,Brazil,,Maranhao,Itaqui Power Station,360,coal,,operating,
+358,,Global Energy Monitor,reference,Power Plant Reference,Engie,,,Brazil,,Santa Catarina,Jorge Lacerda Complex,857,coal,,operating,
+359,,Global Energy Monitor,reference,Power Plant Reference,CGTEE,,,Brazil,,Rio Grande do Sul,Presidente Medici Power Station,796,coal,,operating,
+360,,Global Energy Monitor,reference,Power Plant Reference,CGTEE,,,Brazil,,Rio Grande do Sul,Sao Jeronimo Power Station,20,coal,,operating,
+361,,Global Energy Monitor,reference,Power Plant Reference,Gensa,,,Colombia,,Boyaca,Termopaipa Power Station,321,coal,,operating,
+362,,Global Energy Monitor,reference,Power Plant Reference,Emgesa,,,Colombia,,Cundinamarca,Termozipa Power Station,235,coal,,operating,
+363,,Global Energy Monitor,reference,Power Plant Reference,Gecelca,,,Colombia,,La Guajira,Termoguajira Power Station,290,coal,,operating,
+364,APPALACHIAN POWER COMPANY 8-K SERIES U $300M,SEC EDGAR,corporate,PPA Exhibit,Appalachian Power,Appalachian Power,,United States,,,,,,,,https://www.sec.gov/Archives/edgar/data/6879/000000490414000066/apco8k05082014.htm
+365,"AEP, APCO, I&M, OPCO TERMINATION OF INTERCONNECTION AGREEMENT",SEC EDGAR,corporate,PPA Exhibit,Appalachian Power,Appalachian Power,,United States,,,,,,,,https://www.sec.gov/Archives/edgar/data/4904/000000490414000009/aep8k010114.htm
+366,APPALACHIAN POWER COMPANY 8-K SERIES D $275M,SEC EDGAR,corporate,PPA Exhibit,Appalachian Power,Appalachian Power,,United States,,,,,,,,https://www.sec.gov/Archives/edgar/data/6879/000000490412000064/apco8k081612.htm
+367,APPALACHIAN POWER COMPANY 8-K MATERIAL IMPAIRMENT,SEC EDGAR,corporate,PPA Exhibit,Appalachian Power,Appalachian Power,,United States,,,,,,,,https://www.sec.gov/Archives/edgar/data/6879/000000490411000153/apco8k12022011.htm
+368,APPALACHIAN POWER COMPANY 2Q2011 10-Q,SEC EDGAR,corporate,PPA Exhibit,Appalachian Power,Appalachian Power,,United States,,,,,,,,https://www.sec.gov/Archives/edgar/data/6879/000000490411000109/q211aep10q.htm
+369,APPALACHIAN POWER COMPANY 1Q2011 10-Q,SEC EDGAR,corporate,PPA Exhibit,Appalachian Power,Appalachian Power,,United States,,,,,,,,https://www.sec.gov/Archives/edgar/data/6879/000000490411000076/q111aep10q.htm
+370,APPALACHIAN POWER COMPANY 8-K 4-14-2011,SEC EDGAR,corporate,PPA Exhibit,Appalachian Power,Appalachian Power,,United States,,,,,,,,https://www.sec.gov/Archives/edgar/data/6879/000000490411000056/apco8k04142011.htm
+371,APPALACHIAN POWER COMPANY 8-K SERIES T $350M,SEC EDGAR,corporate,PPA Exhibit,Appalachian Power,Appalachian Power,,United States,,,,,,,,https://www.sec.gov/Archives/edgar/data/6879/000000490411000048/apco8k032511.htm
+372,8-K GILA TOLLING AGREEMENT,SEC EDGAR,corporate,PPA Exhibit,Tucson Electric Power,Tucson Electric Power,,United States,,,,,,,,https://www.sec.gov/Archives/edgar/data/100122/000010012217000016/tep8-kgilarivertollingppa.htm
+373,Determination of tariff for Farraka Super Thermal Power Station Stage-III (500 MW) for the period 2014-19.NTPC.,India CERC,regulatory,Tariff Order,,,,India,,,Determination of tariff for Farraka Super Thermal Power Station,500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP280.pdf
+374,Determination of tariff for Bhilai Expansion Power Plant (2X250 MW) for the period 2014-19.NTPC.,India CERC,regulatory,Tariff Order,,,,India,,,,250.0,coal,,,https://cercind.gov.in/2015/ROP/ROP257N.pdf
+375,Determination of tariff for Anta Gas Power Station (419.33 MW) for the period 2014-19.NTPC.,India CERC,regulatory,Tariff Order,,,,India,,,Determination of tariff for Anta Gas Power Station,33.0,coal,,,https://cercind.gov.in/2015/ROP/ROP287.pdf
+376,Approval of tariff for Faridabad Gas Power Station (431.586 MW) for the period 2014-19.NTPC.,India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff for Faridabad Gas Power Station,586.0,coal,,,https://cercind.gov.in/2015/ROP/ROP286N.pdf
+377,Approval of tariff for Auraiya Gas Power Station (663.36 MW) for the period 2014-19.NTPC.,India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff for Auraiya Gas Power Station,36.0,coal,,,https://cercind.gov.in/2015/ROP/ROP285.pdf
+378,"Approval of tariff of Kahalgaon Super Thermal Power Station, Stage-II (1500 MW) for the period 1.4.2014 to 31.3.2019.NTPC.",India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Kahalgaon Super Thermal Power Station,1500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP283N.pdf
+379,"Approval of tariff of Kahalgaon Super Thermal Power Station, Stage-II (1500 MW) for the period 1.4.2014 to 31.3.2019.NTPC limited.",India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Kahalgaon Super Thermal Power Station,1500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP_283.pdf
+380,"Determination of tariff for generating and transmission systems of Bhakra-Beas Management Board.Bhakhra-Beas Management Board, Chandigarh.",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP251N.pdf
+381,"Determination of tariff for generating and transmission systems of Bhakra-Beas Management Board.Bhakhra-Beas Management Board, Chandigarh.",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_251.pdf
+382,Revision of tariff of Bhilai Expansion Power Plant (2 x 250 MW) for the period from 21.10.2009 to 31.3.2014-Truing up of tariff determined by Commissi,India CERC,regulatory,Tariff Order,,,,India,,,,250.0,coal,,,https://cercind.gov.in/2015/ROP/ROP220N.pdf
+383,Approval of tariff of NTPL Thermal Power Station (2 x 500 MW) for the period from the COD of Unit-I and Unit-II to 31.3.2019.Neyveli Lignite Corporati,India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of NTPL Thermal Power Station,500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP135.pdf
+384,Revision of tariff of Bhilai Expansion Power Plant (2 x 250 MW) for the period from 21.10.2009 to 31.3.2014-Truing up of tariff determined by Commissi,India CERC,regulatory,Tariff Order,,,,India,,,,250.0,coal,,,https://cercind.gov.in/2015/ROP/ROP_132.pdf
+385,Revision of tariff of Bhilai Expansion Power Plant (2 x 250 MW) for the period from 21.10.2009 to 31.3.2014 after truing-up exercise-Truing up of tari,India CERC,regulatory,Tariff Order,,,,India,,,,250.0,coal,,,https://cercind.gov.in/2015/ROP/ROP_220.pdf
+386,Approval of tariff of Simhadri Super Thermal Power Station Stage-I (2 x 500 MW) for the period from 1.4.2014 to 31.3.2019.NTPC limited .,India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Simhadri Super Thermal Power Station,500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP_294.pdf
+387,Approval of tariff of Kahalgaon Super Thermal Power Station (3 X 500 MW) for the period 1.4.2014 to 31.3.2019.NTPC.,India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Kahalgaon Super Thermal Power Station,500.0,coal,,,https://cercind.gov.in/2015/orders/SO283.pdf
+388,Revision of tariff of Simhadri Super Thermal Power Station Stage-I (1000 MW) from 01.04.2009 to 31.03.2014  Truing-up of tariff determined by Commissi,India CERC,regulatory,Tariff Order,,,,India,,,Revision of tariff of Simhadri Super Thermal Power Station,1000.0,coal,,,https://cercind.gov.in/2015/ROP/ROP304.pdf
+389,Revision of Tariff of Simhadri Super Thermal Power Station Stage-II (2X500 MW) from 16.09.2011 to 31.03.2014  Truing up of tariff determined by order ,India CERC,regulatory,Tariff Order,,,,India,,,Revision of Tariff of Simhadri Super Thermal Power Station,500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP303.pdf
+390,Approval of tariff of Simhadri Super Thermal Power Station Stage-II (2 x 500 MW) for the period from 1.4.2014 to 31.3.2019.NTPC Limited.,India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Simhadri Super Thermal Power Station,500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP294.pdf
+391,Approval of tariff of Simhadri Super Thermal Power Station Stage-I (2 x 500 MW) for the period from 1.4.2014 to 31.3.2019.NTPC Limited.,India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Simhadri Super Thermal Power Station,500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP270.pdf
+392,Approval of tariff of Singrauli Super Thermal Power Station (2000 MW) for the period from 1.4.2014 to 31.3.2019.NTPC Limited.,India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Singrauli Super Thermal Power Station,2000.0,coal,,,https://cercind.gov.in/2015/ROP/ROP290.pdf
+393,Revision of tariff of Singrauli Super Thermal Power Station (2000 MW) for the period from 1.4.2009 to 31.3.2014-Truing up of tariff determined by orde,India CERC,regulatory,Tariff Order,,,,India,,,Revision of tariff of Singrauli Super Thermal Power Station,2000.0,coal,,,https://cercind.gov.in/2015/ROP/ROP315.pdf
+394,Revision of tariff of Bhilai Expansion Power Plant (2 x 250 MW) for the period from 21.10.2009 to 31.3.2014-Truing up of tariff determined by Commissi,India CERC,regulatory,Tariff Order,,,,India,,,,250.0,coal,,,https://cercind.gov.in/2015/ROP/ROP220.pdf
+395,Revision of tariff of Ratnagiri Power Station (1967.08MW) for the period from 1.4.2009 to 31.3.2014.Ratnagiri Gas and Power Private Limited.,India CERC,regulatory,Tariff Order,,,,India,,,Revision of tariff of Ratnagiri Power Station,8.0,,,,https://cercind.gov.in/2015/ROP/ROP258.pdf
+396,"Approval of tariff of Mauda STPS, Stage-I (2 x 500 MW) for the period from COD of Unit-I and II to 31.3.2014.NTPC Limited.",India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Mauda STPS,500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP69_2901.pdf
+397,Approval of tariff of Vindhyachal Super Thermal Power Station Stage  IV (1000 MW) from the date of commercial operation upto 31.3.2014..NTPC Limited.,India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Vindhyachal Super Thermal Power Station,1000.0,coal,,,https://cercind.gov.in/2015/ROP/ROP70_2901.pdf
+398,Approval of tariff of UNOSUGEN (382.5 MW) Power Plant for the period from COD to 31.3.2014..Torrent Power Limited,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP121_2901.pdf
+399,"Revision of tariff of Kahalgaon Super Thermal Power Station, Stage-II (1500 MW) for the period from 1.4.2009 to 31.3.2014, after truing-up exercise.Po",India CERC,regulatory,Tariff Order,,,,India,,,Revision of tariff of Kahalgaon Super Thermal Power Station,1500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP206GT_2901.pdf
+400,Determination of tariff for Raghunathpur Power Station Unit I (600 MW) for the period 2014-19.Damodar Valley Corporation.,India CERC,regulatory,Tariff Order,,,,India,,,Determination of tariff for Raghunathpur Power Station,600.0,,,,https://cercind.gov.in/2015/ROP/ROP224.pdf
+401,Revision of tariff of Ratnagiri Power Station (1967.08MW) for the period from 1.4.2009 to 31.3.2014 after truing-up exercise.Ratnagiri Gas and Power P,India CERC,regulatory,Tariff Order,,,,India,,,Revision of tariff of Ratnagiri Power Station,8.0,,,,https://cercind.gov.in/2015/ROP/ROP_258.pdf
+402,Petition for determination of tariff of Palatana Combined Cycle Gas Based Power Project 726.6 (2x363.3) MW for the period from 1.4.2014 to 31.3.2019.O,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP129.pdf
+403,Revision of tariff for the period 2009-14 with respect to capital expenditure including additional capital expenditure incurred during the financial y,India CERC,regulatory,Tariff Order,,,,India,,,,25.0,,,,https://cercind.gov.in/2015/ROP/ROP455.pdf
+404,Revision of tariff for the period 2009-14 with respect to capital expenditure including additional capital expenditure incurred during the financial y,India CERC,regulatory,Tariff Order,,,,India,,,,25.0,,,,https://cercind.gov.in/2015/ROP/ROP454.pdf
+405,Approval of generation tariff of Nimoo Bazgo HE Project (3 x15 MW) for the period from 10.10.2013 to 31.3.2014.NHPC Limited.,India CERC,regulatory,Tariff Order,,,,India,,,,15.0,,,,https://cercind.gov.in/2015/ROP/ROP89.pdf
+406,Revision of tariff of Nathpa Jhakri Hydroelectric power station (6 x 250MW) of SJVN Limited for the period 1.4.2009 to 31.3.2014-Truing up of tariff d,India CERC,regulatory,Tariff Order,,,,India,,,Revision of tariff of Nathpa Jhakri Hydroelectric power station,250.0,,,,https://cercind.gov.in/2015/ROP/ROP262.pdf
+407,Revision of tariff after truing-up for the period 2009-14 and determination of tariff for Teesta-V Power Station for the period 2014-19.NHPC .,India CERC,regulatory,Tariff Order,,,,India,,,V Power Station,,,,,https://cercind.gov.in/2015/ROP/ROP234.pdf
+408,Revision of tariff for the period 2009-14 after truing up and determination of tariff for 2014-19 in respect of Dulhasti Power Station. .NHPC limited ,India CERC,regulatory,Tariff Order,,,,India,,,19 in respect of Dulhasti Power Station,,,,,https://cercind.gov.in/2015/ROP/ROP231.pdf
+409,Revision of tariff after truing-up of the capital expenditure for the period 2009-14 and determination of tariff for Uri-I HEP for the period 2014-19.,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP238.pdf
+410,"Petition for determination of tariff of tariff of Omkareshwar H.E. Project for the period 1.4.2009 to 31.3.2014.Shri S. Sanyal, NHDC .",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP460.pdf
+411,Approval of tariff of Jaypee Karcham Wangtoo Hydroelectric Project for the period 2014-19.Jaiprakash Power Ventures Limited.,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP434N.pdf
+412,Revision of tariff of Rangit Power Station (60 MW) for the period 2009-14 (Truing up) and determination of tariff for the period 2014-19.NHPC Ltd.,India CERC,regulatory,Tariff Order,,,,India,,,Revision of tariff of Rangit Power Station,60.0,,,,https://cercind.gov.in/2015/ROP/ROP232.pdf
+413,Revision of tariff of Dhauliganga Power Station (180 MW) for the period 2009-14 (Truing up) and determination of tariff for the period 2014-19.NHPC Lt,India CERC,regulatory,Tariff Order,,,,India,,,Revision of tariff of Dhauliganga Power Station,180.0,,,,https://cercind.gov.in/2015/ROP/ROP230.pdf
+414,Revision of tariff of Tanakpur Hydro Electric Project (94.2 MW) of NHPC for the period 2009-14 (Truing Up) and approval of tariff for the period 2014-,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP226.pdf
+415,Determination of tariff for generating and transmission activities undertaken by Bhakra-Beas Management Board 2009-14.Bhakhra-Beas Management Board (B,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP251.pdf
+416,Approval of tariff of Jaypee Karcham Wangtoo Hydroelectric Project for the period 2014-19.Jaiprakash Power Ventures Limited.,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP434.pdf
+417,Revision of tariff of Bhilai Expansion Power Plant (2 x 250 MW) for the period from 21.10.2009 to 31.3.2014 after truing-up exercise-Truing up of tari,India CERC,regulatory,Tariff Order,,,,India,,,,250.0,coal,,,https://cercind.gov.in/2015/ROP/ROP132.pdf
+418,Petition for determination of tariff for generation and transmission activities undertaken by Bhakra Beas Management Board for 2009-14.Bhakra Beas Man,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/orders/SO251.pdf
+419,Revision of tariff of SUGEN Mega Power Project (1147.5 MW) from COD to 31.03.2014 – Truing up of tariff determined by Commission's Order dated 1.10.20,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP523.pdf
+420,Approval of tariff of SUGEN Mega Power Project (1147.5 MW) from 1.4.2014 to 31.03.2019.Torrent Power Limited.,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP186.pdf
+421,Approval of generation tariff of Uri-II Hydroelectric Project (4 x 60 MW) of NHPC from 11.10.2013 to 31.3.2014NHPC Limited.,India CERC,regulatory,Tariff Order,,,,India,,,,60.0,,,,https://cercind.gov.in/2015/ROP/RoP_156-GT-2013.pdf
+422,"Determination of transmission tariff for 3X80 MVAR, 765 kV Line Reactor along with associated bays at Gwalior Sub-station only (to be used as Bus Reac",India CERC,regulatory,Tariff Order,,,,India,,,,1000.0,,,,https://cercind.gov.in/2015/ROP/192.pdf
+423,Truing up of transmission tariff for 2009-14 tariff period and determination of transmission tariff for 2014-19 tariff period for transmission assets ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/533.pdf
+424,Truing up tariff for 2009-14 tariff block and determination of tariff for 2014-19 tariff block for the for Vindhyachal Stage-I Additional Transmission,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/397.pdf
+425,Truing up transmission tariff for 2009-2014 tariff block and determination of tariff for 2014-19 tariff block for (i) 400 kV D/C Dulhasti-Kishenpur Tr,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/366.pdf
+426,Truing up transmission tariff for 2009-14 tariff block and and determination of transmission tariff for 2014-19 tariff block for combined asset of (i),India CERC,regulatory,Tariff Order,,,,India,,,,500.0,,,,https://cercind.gov.in/2015/ROP/173.pdf
+427,Truing up transmission tariff of 2009-14 tariff block and determination tariff of 2014-19 tariff block for Transmission System associated with Neyveli,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/32.pdf
+428,Truing up of transmission tariff for 2009-14 and transmission tariff for 2014-19 for tariff period for Kishenpur-Moga transmission system in Northern ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/363.pdf
+429,Truing up of transmission tariff for 2009-14 tariff period and approval of transmission tariff for 2014-19 tariff period for LILO of VemagiriGajuwaka ,India CERC,regulatory,Tariff Order,,,,India,,,II TPS,,coal,,,https://cercind.gov.in/2015/ROP/444.pdf
+430,Approval of transmission tariff for 2009-14 tariff block tariff from COD to 31.3.2014 for 2 Nos. 80 MVAR line reactor for 400 kV D/C Wardha-Aurangabad,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/101.pdf
+431,Truing up tariff for 2009-14 tariff block and determination of tariff of 2014-19 tariff block for the Combined Asset: (i) 400 kV S/C Jalandhar-Amritsa,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/496.pdf
+432,Truing up of transmission tariff for 2009-14 and transmission tariff for 2014-19 for tariff period for combined elements of Asset-I: 315 MVA ICT-IV al,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/275.pdf
+433,Determination of truing up of transmission tariff for 2009-14 and transmission tariff for 2014-19 for tariff period for combined elements of Asset-I: ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP275.pdf
+434,Truing up of transmission tariff for 2009-14 and determination of transmission tariff for 2014-19 for tariff period for Kishenpur Moga transmission sy,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP363.pdf
+435,"Review under Regulation 103 (1) of Central Electricity Regulatory Commission (Conduct of Business) Regulations, 1999 of order dated 13.8.2015 in Petit",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP300.pdf
+436,"Determination of transmission tariff from anticipated COD to 31.3.2019 for ""Essar Gujarat TPS-Bachau 400 kV D/C (triple) line and extension of Bachau ",India CERC,regulatory,Tariff Order,,,,India,,,Essar Gujarat TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP64N.pdf
+437,Truing up of charges for the tariff period 2009-14 and determination of fees and charges for the tariff period 2014-19 for Unified Load Dispatch & Com,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP545.pdf
+438,Truing up of transmission tariff for 2009-14 tariff period and transmission tariff for 2014-19 tariff period for transmission system associated with N,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_539.pdf
+439,Truing up of transmission tariff for 2009-14 tariff period and determination of transmission tariff for 2014-19 tariff period for Madurai-Trivandrum 4,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_407.pdf
+440,Truing up of transmission tariff for 2009-14 tariff period and transmission tariff for 2014-19 tariff period for Neelamangala - Mysore 400kV DIC Trans,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_216.pdf
+441,Truing up of transmission tariff for 2009-14 tariff period and determination of transmission tariff for 2014-19 tariff period for  combined elements o,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_212.pdf
+442,Truing up of transmission tariff for 2009-14 tariff block and transmission tariff for 2014-19 tariff period for LILO of 400 kV D/C Siliguri-Rangit Lin,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP486.pdf
+443,Truing up transmission tariff for 2009-14 tariff block and transmission tariff for 2014-19 tariff block for ASSET-I: (a) 50 MVAR Reactor at Narendra S,India CERC,regulatory,Tariff Order,,,,India,,,,235.0,,,,https://cercind.gov.in/2015/ROP/ROP205.pdf
+444,Truing up of transmission tariff for 2009-14 and transmission tariff for 2014-19 for tariff period for 400 KV S/C Meramundali-Jeypore Transmission lin,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP507.pdf
+445,Truing up of transmission tariff for 2009-14 and determination of transmission tariff for 2014-19 for tariff period for a) Combined elements of Talche,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP499.pdf
+446,Truing up of transmission tariff for 2009-14 tariff period and determination of transmission tariff for 2014-19 tariff period for (i) Ramagundam-Hyder,India CERC,regulatory,Tariff Order,,,,India,,,,500.0,,,,https://cercind.gov.in/2015/ROP/ROP493.pdf
+447,Truing up of transmission tariff for tariff period 2009-14 and determination of transmission tariff for tariff period 2014-19 for the transmission sys,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP204N.pdf
+448,Truing up of transmission tariff for 2009-14 tariff period and transmission tariff for 2014-19 tariff period for up-gradation of transfer capacity of ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP74N.pdf
+449,Truing up of transmission tariff for 2009-14 and transmission tariff for 2014-19 for tariff period for 400 kV Transmission System associated with Fara,India CERC,regulatory,Tariff Order,,,,India,,,STPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP12.pdf
+450,Determination of transmission tariff from anticipated COD to 31.3.2019 for Asset-1: 400 kV D/C Pallatana-Silchar Twin Moose Conductor Transmission Lin,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP213.pdf
+451,"Determination of transmission tariff from anticipated COD to 31.3.2019 for ""Essar Gujrat TPS-Bachau 400 kV D/C (triple) line and extension of Bachau S",India CERC,regulatory,Tariff Order,,,,India,,,Essar Gujrat TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP23.pdf
+452,Truing up transmission tariff for 2009-14 tariff block and transmission tariff for 2014-19 tariff block for Transmission System associated with TALA H,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP38N.pdf
+453,"Truing up transmission tariff for 2009-14 tariff block and transmission tariff for 2014-19 tariff block for Kahalgaon St-II, Ph - I transmission syste",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP560.pdf
+454,Truing up transmission tariff for 2009-14 tariff block and transmission tariff for 2014-19 tariff block for (a) 400kV Ramagundam-Hyderabad D/C transmi,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP488.pdf
+455,Truing up transmission tariff for 2009-14 tariff block and transmission tariff for 2014-19 tariff block for combined asset of System Strengthening Sch,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP485.pdf
+456,Determination of transmission tariff from COD to 31.3.2019 for Vijayawada-Nellore 400 kV D/C line along with the extension of 400/220 kV Sub-station a,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP405.pdf
+457,Truing up transmission tariff for 2009-14 tariff block and transmission tariff for 2014-19 tariff block for 400 kV D/C Dhauliganga HEP Bareilly (UPPCL,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP364.pdf
+458,Determination of transmission tariff from COD to 31.3.2019 for 125 MVAR Bus Reactor at Gorakhpur Extn. under “Immediate Evacuation System Associated w,India CERC,regulatory,Tariff Order,,,,India,,,II TPS,1320.0,coal,,,https://cercind.gov.in/2015/ROP/ROP241N.pdf
+459,Approval under the Regulation 4 (3(ii)) of Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations 2014 and Regulation ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP100.pdf
+460,Truing up transmission tariff for 2009-14 tariff block and transmission tariff for 2014-19 tariff block for Transmission System associated with Ramagu,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP35N.pdf
+461,"Determination of transmission tariff from COD to 31.3.2019 for (A) LILO of N`Sagar- Gooty 400kV S/c line at Kurnool (New) substation, (B) Kurnool (New",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP27.pdf
+462,Determination transmission tariff for (a) Kurnool- Raichur 2nd 765 kV S/C line (b) Extension of Kurnool 765/400 kV substation and (c) Extension of Rai,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP161.pdf
+463,Truing up of transmission tariff for the tariff period 2009-14 and determination of transmission tariff for the tariff period 2014-19 for 2nd 400 kV D,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP433.pdf
+464,"Determination of transmission tariff for tariff period 2014-19, i.e., from COD, 1.4.2014 to 31.3.2019, for LILO of 1st ckt of 400 kV D/C Parbati-II-Ko",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP411.pdf
+465,Determination of transmission tariff for 2014-19 tariff period for LILO of existing Kolar-Sriperumbudur 400 kV S/C line at Thiruvalam along with assoc,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP102.pdf
+466,Determination of transmission tariff from COD to 31.3.2019 for (A) 80 MVAR line reactor of Barh-I (charged as bus reactor) at Gorakhpur Extn. (Asset-I,India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP78N.pdf
+467,Truing up transmission tariff for 2009-14 tariff block and (ii) determination of transmission tariff for 2014-19 tariff block for combined assets unde,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP368.pdf
+468,Determination of transmission tariff for 2009-14 block for Asset-1:400 kV D/C (Quad) Ranchi (New) – Ranchi (Old) – I transmission line and associated ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP106N.pdf
+469,Truing up of transmission tariff for the tariff block 2009-14 and determination of transmission tariff for the tariff block 2014-19 for: (A) Stage-I C,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP446.pdf
+470,Determination of transmission tariff for (a) Asset I: Balance portion of 400 kV D/C Jamshedpur-Bariprada transmission line and associated bays at Jams,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP34.pdf
+471,Truing up transmission tariff for 2009-14 tariff block and transmission tariff for 2014-19 tariff block for 400 KV D/C Ramagundam-Bhadrawati (Chandrap,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP375.pdf
+472,"Determination of transmission tariff from COD to 31.3.2014 for 765 KV, 3X110 MVAR Bus Reactor along with associated bays at Sasaram Sub-station under ",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP248.pdf
+473,Approval of transmission tariff from COD to 31.3.2019 for LILO of both circuits of Tuticorin JV - Madurai 400kV D/C (Quad) line at Tuticorin Pooling S,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP127.pdf
+474,Truing up of transmission tariff for 2009-14 tariff block and determination of transmission tariff for 2014-19 tariff block for Shifting of 50 MVAr Li,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP531.pdf
+475,Truing up of transmission tariff for the tariff block 2009-14 and determination of transmission Tariff for the tariff block 2014-19 for transmission S,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP537.pdf
+476,Truing up of transmission tariff for the tariff block 2009-14 and determination of transmission tariff for the tariff block 2014-19 for Singrauli Tran,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP513.pdf
+477,Truing up transmission tariff for 2009-14 tariff block and approval of transmission tariff for 2014-19 tariff block for Rihand Transmission System (DO,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP133.pdf
+478,Truing up of transmission tariff for the tariff block 2009-14 and determination of transmission tariff for the tariff block 2014-19 for Transmission S,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP172TT.pdf
+479,Determination of transmission tariff for (i) Truing up transmission tariff for 2009-14 tariff block and (ii) Transmission tariff for 2014-19 tariff bl,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP167N.pdf
+480,Determination of (i) Truing up transmission tariff for 2009-14 tariff block and (ii) Transmission tariff for 2014-19 tariff block Tuticorin JV – Madur,India CERC,regulatory,Tariff Order,,,,India,,,S under ATS of Tuticorin JV TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP445.pdf
+481,determination of transmission tariff of Northern Region System Strengthening Scheme-XX (NRSSS-XX) of Northern Region from Anticipated COD (1.3.2013) t,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_36.pdf
+482,Determination of transmission tariff for Asset-I: Reconductoring Ckt-I of 400 kV D/C Siliguri-Purnea (HTLS Cond.) Transmission Line; Asset II: Recondu,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP104.pdf
+483,"Determination of transmission tariff from DOCO to 31.3.2019 for (A) ICT 500 MVA 400/220 kV Bassi Extension S/S, (B) ICT 315 MVA 400/220 kV Allahabad E",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP410.pdf
+484,Petition for determination of transmission tariff for “Loop-out of 220 kV Jalandhar-Hamirpur line at Hamirpur (to be used as LILO of 1stCkt of 220 kV ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP28.pdf
+485,Determination of transmission tariff for Asset-I: 9.292 km of Fibre Optic Communication system (Central Sector) (Actual DOCO: 1.2.2014) and Asset-II: ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP540.pdf
+486,"Determination of transmission tariff from anticipated COD: 1.6.2013 to 31.3.2014 for Asset-1: 400/220 kV, 315 MVA ICT-II along with 3 No. 220 kV Line ",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP111.pdf
+487,Determination of transmission tariff from COD to 31.3.2014 for 3x110 MVAR Line reactor for 765 kV D/C Raipur PS – Wardha Line 1 Ckt2 to be charged as ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP97.pdf
+488,Determination of transmission tariff for extension of 400/220 kV Ballabgarh Sub-station(Realignment Work) under 765 kV system for Central Part of Nort,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP58.pdf
+489,Approval of transmission tariff for “4 Nos 400 KV line bays at Narendra (New) for Kudigi TPS-Narendra (New) 400 KV 2XD/c Quad Lines undr Sub-station E,India CERC,regulatory,Tariff Order,,,,India,,,for Kudigi TPS,800.0,coal,,,https://cercind.gov.in/2015/ROP/ROP201N.pdf
+490,Determination of transmission tariff for 220 kV D/C Vapi-Khadoli transmission line along with associated bays under WRSS-V Transmission System in West,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP241.pdf
+491,Determination of transmission tariff for 400 kV D/C (Quad) Balipara-Bongaigaon Transmission line along with associated bays at Bongaigaon Sub-station ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP65.pdf
+492,Determination of transmission tariff for Asset-A: LILO of 2nd circuit of Neyveli-Trichy 400 kV D/C line at Nagapattinam Pooling Station along with ass,India CERC,regulatory,Tariff Order,,,,India,,,,600.0,,,,https://cercind.gov.in/2015/ROP/ROP51.pdf
+493,Determination of transmission tariff for 2 nos. 400 kV line bays at 400 kV Ranchi Sub-station for Raghunathpur TPS-Ranchi Transmission line under Comm,India CERC,regulatory,Tariff Order,,,,India,,,station for Raghunathpur TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP298-TT-2013.pdf
+494,"Approval of transmission tariff from COD to 31.3.2019 for 80 MVAR Bus Reactor at Kotputli Sub-station under ""Northern Region System Strengthening Sche",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP477TT2014.pdf
+495,Determination of transmission tariff for LILO of one circuit of Neyveli-Trichy 400 kV line at Nagapattinam Pooling Station for initial arrangement whi,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP36-TT-2014.pdf
+496,Determination of transmission tariff from COD to 31.3.2019 for Fibre Optic communication system (847.124 km) in lieu of existing United Load Despatch ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP22TT2014.pdf
+497,Determination of tariff for inter- state transmission of DVC for the period from 1.4.2006 to 31.3.2009.Damodar Valley Corporation.,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/RoP239-TT-2013.pdf
+498,Determination of transmission tariff from COD to 31.3.2019 for Fibre Optic communication system (847.124 km) in lieu of existing United Load Despatch ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP139.pdf
+499,Determination of transmission tariff for 765 kV D/C Wardha-Aurangabad line-2 along with bays and equipment at both ends under System Strengthening in ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_22.pdf
+500,Approval of transmission tariff from COD to 31.3.2019 for Gooty-Madhugiri 400 kV D/C line along with the associated bays & establishment of 400/220 kV,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP403.pdf
+501,Approval of transmission tariff for 765 kV D/C Champa Pooling Station-Raipur Pooling Station Transmission Line with associated bays at Raipur PS under,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP45.pdf
+502,"Approval of transmission tariff for Asset-I: consisting of Nellore-Thiruvalam 400 kV D/C Quad line, Extension of 400/220 kV sub-station at Nellore, Ex",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_108.pdf
+503,Approval of transmission tariff for 400 kV D/C Navsari-New Mumbai (Boisar) {cut-off point of WRTS-II Portion only} {Part of 400 kV Navsari-Boisar TL} ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP57.pdf
+504,"Determination of transmission tariff from anticipated COD to 31.3.2019 for ""Essar Gujrat TPS-Bachau 400 kV D/C (triple) line and extension of Bachau S",India CERC,regulatory,Tariff Order,,,,India,,,Essar Gujrat TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP_64.pdf
+505,Determination of transmission tariff for Re-Conductoring of Ckt.-I of 400 kV D/C Siliguri-Purnea (HTLS Cond.) Transmission Line under Eastern Region S,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP164.pdf
+506,Approval of transmission tariff for Essar Gujarat TPS-Bachau 400 kV D/C (triple) line and Extension of Bachau Sub-station under Transmission System fo,India CERC,regulatory,Tariff Order,,,,India,,,Approval of transmission tariff for Essar Gujarat TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP64.pdf
+507,"Determination of transmission tariff for section of 400 kV (Quad) 2xS/C Parbati- Koldam transmission line, starting from Parbati-II HEP to LILO point ",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP156.pdf
+508,Determination of transmission tariff from DOCO to 31.3.2019 for Six (06) nos. Assets under Vindhyachal-IV & Rihand-III {1000 MV} Generation Project in,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP71.pdf
+509,Approval of transmission tariff for Asset-I: 2 nos. 400 kV line bays at Bhiwani (POWERGRID) Sub-station under “Construction of 2 nos. 400 kV line bays,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP77.pdf
+510,Determinationof transmission tariff for Installation of 1X315 MVA 400/220 kV ICT at Bhadrawati HDVC back to back station under “Installation of transf,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_56.pdf
+511,Determination of transmission tariff for Combined Assets for transmission system associated with Augmentation of Transformation Capacity (Part-1) in N,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_164_TT_2013.pdf
+512,"Approval of transmission tariff for ""500 MVA, 400/220/33 KV ICT-II along with associated bays at Moga Sub-station; and ""500 MVA, 400/220/33 KV ICT al",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP26.pdf
+513,Petition for truing-up of Annual transmission Charges for the period FY 2009-13 and revised estimates of FY 2013-14 under Regulation 6 of Central Elec,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP18.pdf
+514,Determination of transmission tariff for assets associated with Transmission System for connectivity of M.B. Power (M.P.) Limited in Western Region.Po,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP38.pdf
+515,Determination of transmission tariff in respect of HVPNL owned transmission lines/system connecting with other states and intervening transmission lin,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP246.pdf
+516,"Approval of transmission tariff for (i) Malanpur-Auraiya 220 kV line, (ii) Mehgaon-Auraiya 220 kV line, (iii) Badod-Kota 220 kV line, (iv) Badod-Modak",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP217.pdf
+517,"Approval of Transmission tariff for (i) Chitoor-Thiruvalam 230 kV SC line, (ii) Sulurpet-Giummidipoondi 230 kV SC line, (iii) Yeerandhalli-Hosur 230 k",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP212.pdf
+518,Determination of tariff of the Inter State Transmission Lines connecting two States.Chhattisgarh State Power Transmission Co. Ltd. (CSPTCL).,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP245.pdf
+519,Determination of tariff of the Inter State Transmission Lines connecting two States.Himachal Pradesh Power Transmission Co. Ltd. (HPPTCL).,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP550.pdf
+520,Determination of tariff of the Inter State Transmission Lines connecting two States.Damodar Valley Corporation (DVC).,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP257.pdf
+521,Determination of tariff of the Inter State Transmission Lines connecting two States.Odisha Power Transmission Corporation Ltd. (OPTCL).,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP203.pdf
+522,"Determination of tariff of the Inter State Transmission Lines connecting two States.Electricity Department, Government of Manipur.",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP202.pdf
+523,Determination of tariff of the Inter State Transmission Lines connecting two States.Himachal Pradesh Power Transmission Co. Ltd. (HPPTCL).,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP119.pdf
+524,"Approval of transmission tariff for (i) 220 kV line Chittoor-Thiruvalam, (ii) 220 kV line from Gooty-Bellary, (iii) 220 kV line from Sulurpet-Gummidip",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP214.pdf
+525,"Approval of transmission tariff for (i) 400 kV Roorkee-Muzaffarnagar, (ii) 220 kV Khodri-Saharanpur-1 line, (iii) 220 kV Khodri-Saharanpur-2 line, (iv",India CERC,regulatory,Tariff Order,,,,India,,,BTPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP286.pdf
+526,"Approval of Transmission tariff for (i) 220 kV D/C line from Ambewadi-Ponda (Karnataka-Goa), (ii) 220 kV S/C line from Ambewadi-Xyldom (Karnataka-Goa)",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP225.pdf
+527,Approval of Transmission tariff for 132 kV Dharmnagar (Tripura)-Dullavcherra (Assam)-upto Churaibari (Tripura portion) line in Western Region.Tripura ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP201.pdf
+528,Determination of transmission tariff for Meerut-Moga 765 kV S/C transmission line along with associated bays at Meerut & Moga 765/400 kV sub-station w,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP87.pdf
+529,Approval of additional expenditure towards the cost of the insurance of 400 kV D/C Koldam-Ludhiana Transmission Line in Northern Region under Regullat,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP03.pdf
+530,Determination of transmission tariff of Two nos of 63 MVAR 400kV Line Reactor Balia (PG) Sub-station (Extn) from the COD (1.2.2014) to 31.3.2014 under,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP31.pdf
+531,Truing up application under Regulation 5 of Central Electricity Regulatory Commission (Fees & Charges of Regional Load Despatch Centre and other relat,India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP519.pdf
+532,Approval of transmission tariff from anticipated DOCO to 31.3.2014 for assets under transmission system associated with Pallatana Gas Based Power Proj,India CERC,regulatory,Tariff Order,,,,India,,,2014 for assets under transmission system associated with Pallatana Gas Based Power Project and Bongaigaon Thermal Power Station,,coal,,,https://cercind.gov.in/2015/ROP/ROP44.pdf
+533,Approval of transmission tariff for Vallur TPS-Melakottaiyur 400 kV D/C line under Supplementary Transmission System associated with Vallur TPS for th,India CERC,regulatory,Tariff Order,,,,India,,,Approval of transmission tariff for Vallur TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP48.pdf
+534,Determination of transmission tariff for Sasan UMPP TS (Group 1) in Northern region for tariff block 2009-14 period.Power Grid Corporation of India Li,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_33.pdf
+535,"Approval of transmission tariff of 125 MVAR, 400 kV Bus Reactor along with associated bays at Patna Sub-station under transmission system for “Transfe",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP292.pdf
+536,Approval of transmission tariff from DOCO to 31.3.2014 for a section of 400 kV (Quad) S/C Parbati-Koldam transmission line (CKT-II) starting from LILO,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP297.pdf
+537,Approval of Transmission tariff for Asset-1: Aurangabad-Aurangabad (MSETCL) 400 kV D/C (Quad) line and Shifting of 400 kV D/C Akola-Aurangabad (MSETCL,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP296.pdf
+538,"Approval of transmission tariff for 315 MVA, 400/220/33 kV 3-Phase Spare Transformer at Madurai Sub-station (Anticipated DOCO: 1.2.2013) & 400, 80 MVA",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP47.pdf
+539,"Determination of transmission tariff for spare ICT at Bhiwadi under Provision of Spare interconnecting transformers (ICTs) and Reactors for Northern, ",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP98.pdf
+540,Determination of fees and charges for Fibre Optic Communication System in lieu of existing Unified Load Dispatch & Communication (ULDC) Microwave Link,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP181.pdf
+541,"Determination of transmission tariff from DOCO to 31.3.2019 for Installation of 1X315 MVA, 400/220 kV ICT at Bhadrawati HVDC Back to Back station unde",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP56.pdf
+542,"Approval of Transmission tariff for Asset-I: 3x80 MVAR Switchable line reactor for 765 kV S/C Gaya-Balia Transmission line at Gaya Sub-station, Asset-",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP450.pdf
+543,Approval of transmission tariff for (a) LILO of 2nd Circuit of Neyveli - Trichy 400kV D/C Line at Nagapattinam Pooling Station along with associated b,India CERC,regulatory,Tariff Order,,,,India,,,,600.0,,,,https://cercind.gov.in/2015/ROP/ROP_51_TT_2015.pdf
+544,"Determination of transmission tariff from anticipated date of commercial operation to 31.3.14 for Asset (1) 765/400 kV, 1500 MVA ICT-1 along with asso",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_303.pdf
+545,"Approval of Transmission tariff for Combined Asset-I: HVDC Portion and Combined Asset-II: AC Portion, under the transmission system associated with No",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP67.pdf
+546,Determination of transmission tariff for elements under Transmission System associated with Krishnapatnam UMPP-Part-B in Southern and Western Region f,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP299.pdf
+547,"Approval of Transmission tariff for 400 kV, 80 MVAR Bus Reactor with associated bays at 400/220 kV Sikar Sub-station under System Strengthening scheme",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP61.pdf
+548,"Approval of transmission tariff for 400 kV D/C Kishenpur-Samba transmission line along with bays at both ends, 01 no. 315 MVA, 400/220 kV ICT-I along ",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP35.pdf
+549,Approval of transmission tariff form DOCO to 31.3.2014 for Line Bays and Reactor at 765/400 kV Raichur and Solapur POWERGRID S/S for Raichur-Solapur T,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP291.pdf
+550,"Approval of transmission tariff for 765/400 kV, 1x1500 MVA, ICT-2 at Dharamjayagarh Sub-station along with associated bays (Anticipated DOCO 1.1.2014)",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP305.pdf
+551,Approval of transmission tariff for 765 kV D/C Wardha- Aurangabad Line-2 along with Bays and equipment at both ends under System Strengthening in Ward,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP22.pdf
+552,Approval of transmission tariff of Shifting of 50 MVAR Line Reactor from Rengali to Baripada end under Transmission System Associated With Teesta (Sta,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP53_3001.pdf
+553,Determination of transmission tariff from DOCO to 31.3.2019 for Asset I: 220 kV D/C Rangpo- New Melli Line and associated bays at Rangpo and New Melli,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP530_3001.pdf
+554,Determination of transmission tariff from anticipated DOCOs to 31.3.2019 for Asset I: 01 No. 1x500 MVA ICT at 400/220 KV Subhasgram S/S along with the,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP475_3001.pdf
+555,"Determination of transmission tariff for 125 MVAR 400 kV Bus Reactor along with associated bay at Biharshariff Sub-station under ""Augmentation of Tran",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP498_3001.pdf
+556,Approval of Transmission tariff for 80 MVAR Bus Reactor at Kotputli Sub-station under Northern Region System Strengthening scheme-XV in Northern Regio,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP477_2701.pdf
+557,"Petition under Section 79 of the Electricity Act, 2003 to evolve a mechanism/ adjust tariff on account of subsequent events rendering Petitioner's pow",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP24N.pdf
+558,"Petition under Section 79(1) (c) and 79(1)(f) of the Electricity Act, 2003 and Regulation 32 of the Central Electricity Regulatory Commission (Grant o",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP249N.pdf
+559,"Adjudication of dispute between the parties involving the Termination of PPAS due to high average power purchase cost of NPTC, NHPC and THDC plants, s",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP223.pdf
+560,"Petition under Regulations 24, 111, and 113 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 1999 and Regulation 54",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP188N.pdf
+561,"Petition under Section 79 (1) (f) of the Electricity Act, 2003 for a direction to the respondents to pay additional fixed charges of ` 0.439/kWh for t",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_463N.pdf
+562,"Petition under Section 79(1)(c) and 79(1)(f) of the Electricity Act, 2003 and Regulation 32 of the Central Electricity Regulatory Commission (Grant of",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP249.pdf
+563,Petition seeking approval for revision of lignite transfer price of NLC Barsingar mine for the period 29.12.2011 to 31.3.2014 on account of truing up ,India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP227.pdf
+564,"Petition under Section 79 (1) (f) of the Electricity Act, 2003 for the adjudication of disputes over an increase in tariff sought by the petitioner fo",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP183.pdf
+565,"Petition for implementation/enforcement of the provisions of the CERC (Terms and Conditions of Tariff) Regulations, 2014 regarding declaration of Comm",India CERC,regulatory,Tariff Order,,,,India,,,IV of Barh Super Thermal Power Station,660.0,coal,,,https://cercind.gov.in/2015/ROP/ROP130.pdf
+566,"Petition seeking a declaration that the levy of Cross Subsidy Surcharge by the Respondent on the Petitioner, which is connected to the Central Transmi",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP216.pdf
+567,Petition for computation of compensation for change in law events during operation period.NTPC.,India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP153.pdf
+568,"Petition under Sections 66, 79 and other applicable provisions of the Electricity Act 2003 read with Regulation 14 of the Central Electricity Regulato",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP168.pdf
+569,"Petition under section 79(1) (f) of the Electricity Act, 2003 read with Regulation 8 of the Central Electricity Regulatory Commission (Terms and Condi",India CERC,regulatory,Tariff Order,,,,India,,,,50.0,coal,,,https://cercind.gov.in/2015/ROP/ROP_160.pdf
+570,"Petition under section 79 (1) (b) of the Electricity Act, 2003 read with Article 13.2(b) of the Power Purchase Agreement dated 22.4.2007(as amended fr",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP157N.pdf
+571,Petition for the relinquishment of the Long Term Open Access under the Bulk Power Transmission Agreement dated 13.05.2010 under Regulation 18 read wit,India CERC,regulatory,Tariff Order,,,,India,,,Jindal India Thermal,,coal,,,https://cercind.gov.in/2015/ROP/ROP31N.pdf
+572,"Petition for implementation/enforcement of the provisions of the CERC (Terms & Conditions of Tariff) Regulations, 2014 regarding declaration of Commer",India CERC,regulatory,Tariff Order,,,,India,,,IV of Barh Super Thermal Power Station,660.0,coal,,,https://cercind.gov.in/2015/ROP/RoP130-MP-2015.pdf
+573,Petition for Transmission Network for conveyance of power from the generating stations to the injection points of the Railway network under Regulation,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_197.pdf
+574,"Approval of transmission tariff for Asset-I: consisting of Nellore-Thiruvalam 400 kV D/C Quad line, Extension of 400/220 kV sub-station at Nellore, Ex",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP108.pdf
+575,"Petition under section 79 of the Electricity Act, 2003 for providing clarification on sharing of capacity charges among beneficiaries of the generatin",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP_143.pdf
+576,Seeking approval for revised lignite transfer price of NLC mines for the period 1.4.2009 to 31.3.2014 on account of truing up Additional Capitalizatio,India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP_149.pdf
+577,Petition for Transmission Network for conveyance of power from the generating stations to the injection points of the Railway network under Regulation,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP197.pdf
+578,"Approval of tariff of Kahalgaon Super Thermal Power Station, Stage-II (1500 MW) for the period 1.4.2014 to 31.3.2019.NTPC limited.",India CERC,regulatory,Tariff Order,,,,India,,,Approval of tariff of Kahalgaon Super Thermal Power Station,1500.0,coal,,,https://cercind.gov.in/2015/ROP/ROP283.pdf
+579,Endangering grid security due to non implementation of contingency demand disconnection scheme for sudden loss of wind generation as per CERC order 12,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_420.pdf
+580,"Petition under Section 79 (1) (b) of the Electricity Act, 2003 read with Article 13.2(b) of the Power Purchase Agreement dated 22.4.2007(as amended fr",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_157.pdf
+581,"Petition under section 79(1) (f) and (k) of the Electricity Act, 2003, in connection with the disputes and differences arising under the Transmission ",India CERC,regulatory,Tariff Order,,,,India,,,in respect of the Essar Gujrat TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP_187.pdf
+582,Seeking permission to allow extension of the period for injection of infirm power for testing including full load testing of unit-V (660MW) of Barh ST,India CERC,regulatory,Tariff Order,,,,India,,,,660.0,coal,,,https://cercind.gov.in/2015/ROP/ROP198.pdf
+583,"Petition under section 79(1) (f) and (k) of the Electricity Act, 2003, in connection with the disputes and differences arising under the Transmission ",India CERC,regulatory,Tariff Order,,,,India,,,in respect of the Essar Gujrat TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP187.pdf
+584,"Petition under Section 79(1) (f) of the Electricity Act, 2003 read with Regulation 8 of the Central Electricity Regulatory Commission (Terms and Condi",India CERC,regulatory,Tariff Order,,,,India,,,,50.0,coal,,,https://cercind.gov.in/2015/ROP/ROP160.pdf
+585,Petition for the relinquishment of the Long Term Open Access under the Bulk Power Transmission Agreement dated 13.5.2010 under Regulation 18 ready Reg,India CERC,regulatory,Tariff Order,,,,India,,,Jindal India Thermal,,coal,,,https://cercind.gov.in/2015/ROP/ROP_55N.pdf
+586,"Petition under Section 79 (1) (b) and (c) read with Regulations 4, 5 and 54 of the Central Electricity Regulatory Commission (Terms and Conditions of ",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP171N.pdf
+587,Petition for the relinquishment of the Long Term Open Access under the Bulk Power Transmission Agreement dated 13.05.2010 under Regulation 18 read wit,India CERC,regulatory,Tariff Order,,,,India,,,Jindal India Thermal,,coal,,,https://cercind.gov.in/2015/ROP/ROP55N.pdf
+588,"Petition under Section 79 of the Electricity Act, 2003 for providing clarification on sharing of capacity charges among beneficiaries of the generatin",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP143.pdf
+589,"Petition under Section 79 (1) (b) of the Electricity Act, 2003 read with Article 13.2(b) of the Power Purchase Agreement dated 22.4.2007(as amended fr",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP157.pdf
+590,"Petition under Regulation 15 (1) of the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2014 for approval of R",India CERC,regulatory,Tariff Order,,,,India,,,2014 for approval of Renovation and Modernization proposal in respect of Bairasiul Power Station,,,,,https://cercind.gov.in/2015/ROP/ROP_76N.pdf
+591,Seeking approval for revised lignite transfer price of NLC mines for the period 1.4.2009 to 31.3.2014 on account of truing up additional capitalizatio,India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP149.pdf
+592,"Application under Regulation 4 Part-7 of Central Electricity Regulatory Commission (Indian Electricity Grid Code) Regulations, 2010 for extension of t",India CERC,regulatory,Tariff Order,,,,India,,,in respect of certain Thermal,,coal,,,https://cercind.gov.in/2015/ROP/ROP383NN.pdf
+593,Petition for adjustment of generation tariff and other consequential reliefs.Rajasthan Sun Technique Energy Private Limited,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP304N.pdf
+594,Endangering grid security due to non implementation of contingency demand disconnection scheme for sudden loss of wind generation as per CERC order 12,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP420N.pdf
+595,"Petition under Section 79 (1) (b) and (c) read with Regulations 4, 5 and 54 of the Central Electricity Regulatory Commission (Terms and Conditions of ",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/R171_mp_2015.pdf
+596,Petition for the relinquishment of the Long Term Open Access under the Bulk Power Transmission Agreement dated 13.5.2010 under Regulation 18 ready Reg,India CERC,regulatory,Tariff Order,,,,India,,,Jindal India Thermal,,coal,,,https://cercind.gov.in/2015/ROP/55-MP-2015.pdf
+597,"Petition under Section 79 (1) (b) and (c) read with Regulations 4, 5 and 54 of the Central Electricity Regulatory Commission (Terms and Conditions of ",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP171.pdf
+598,"Petition under Regulations 20 and 21 of the Central Electricity Regulatory Commission (Sharing of inter-State Transmission Charges and Losses), Regula",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP211.pdf
+599,"Petition under Section 79 (1) (c) of the Electricity Act, 2003 and Regulation 32 of the Central Electricity Regulatory Commission (Grant of Connectivi",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP_105.pdf
+600,"Petition under Regulation 55 of the Central Electricity Regulatory Commission (Terms and Condition of Tariff) Regulation, 2014 read with Regulation 11",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP68.pdf
+601,"Approval under Regulation-54 and 55 of Central Electricity Regulatory Commission (Terms and condition of Tariff), 2014, power to relax and power to re",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/signed ROP in IA No 3.pdf
+602,"Petition under Section 79(1) (f) of the Electricity Act, 2003 for a direction to the respondents to pay additional fixed charges of `0.439/kWh for the",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_463.pdf
+603,"Petition under Regulation 15 (1) of the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2014 for approval of R",India CERC,regulatory,Tariff Order,,,,India,,,2014 for approval of Renovation and Modernization proposal in respect of Bairasiul Power Station,,,,,https://cercind.gov.in/2015/ROP/ROP76N.pdf
+604,"Petition under Section 38 (2) of the Electricity Act, 2003 read with Section 79 (1) (c) and (k) of the Act, along with (i) Central Electricity Regulat",India CERC,regulatory,Tariff Order,,,,India,,,,1000.0,,,,https://cercind.gov.in/2015/ROP/ROP29N.pdf
+605,"Petition under Section 79 (1) (c) of the Electricity Act, 2003 read with Regulation 111 of the Central Electricity Regulatory Commission (Conduct of B",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP311N.pdf
+606,"Petition under Section 79 (1) (f) of the Electricity Act, 2003 read with Regulations 111 and 119 of the Central Electricity Regulatory Commission (Con",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP_381.pdf
+607,Non-compliance with the provisions of Clause 7 of Regulation 30 of the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regu,India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP14.pdf
+608,Petition for adjustment of generation tariff and other consequential reliefs.Godavari Green Energy Limited.,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_304.pdf
+609,"Petition under section 79 (1) (f) of the Electricity Act, 2003 read with Chapter III of the Central Electricity Regulatory Commission (Terms and Condi",India CERC,regulatory,Tariff Order,,,,India,,,,250.0,coal,,,https://cercind.gov.in/2015/ROP/ROP462N.pdf
+610,"Petition for reduction of long term open access from 60 MW to 30 MW (Unit-1, Unit-II 15 MW) and refund of the excess transmission charges paid by the ",India CERC,regulatory,Tariff Order,,,,India,,,,60.0,coal,,,https://cercind.gov.in/2015/ROP/ROP_76.pdf
+611,"Petition under Section 66 read with Section 79 (1) (k) and other appropriate provisions of the Electricity Ac, 2003 seeking directions to the responde",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_80.pdf
+612,Petition for the relinquishment of the Long Term Open Access under the Bulk Power Transmission Agreement dated 13.05.2010 under Regulation 18 read wit,India CERC,regulatory,Tariff Order,,,,India,,,Jindal India Thermal,,coal,,,https://cercind.gov.in/2015/ROP/ROP_55.pdf
+613,"Petition under Section 79 of the Electricity Act, 2003 read with statutory framework for tariff-based competitive bidding for transmission service.Bho",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP122.pdf
+614,"Petition under Section 79 (1) (c) of the Electricity Act, 2003 and Regulation 32 of the Central Electricity Regulatory Commission (Grant of Connectivi",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP105.pdf
+615,"Application under Clause 4 Part-7 of Central Electricity Regulatory Commission (Indian Electricity Grid Code) Regulations, 2010 for extension of time ",India CERC,regulatory,Tariff Order,,,,India,,,in respect of certain Thermal,,coal,,,https://cercind.gov.in/2015/ROP/ROP383N.pdf
+616,"Petition under Regulation 15 (1) of the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2014 for approval of R",India CERC,regulatory,Tariff Order,,,,India,,,2014 for approval of Renovation and Modernization proposal in respect of Bairasiul Power Station,,,,,https://cercind.gov.in/2015/ROP/ROP76.pdf
+617,"Petition under Section 79 (1) (f) of the Electricity Act, 2003 read with Chapter III of the Central Electricity Regulatory Commission (Terms and Condi",India CERC,regulatory,Tariff Order,,,,India,,,,250.0,coal,,,https://cercind.gov.in/2015/ROP/ROP462.pdf
+618,"Petition under section 79 (1) (f) of the Electricity Act, 2003 read with Regulations 111 and 119 of the Central Electricity Regulatory Commission (Con",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP381.pdf
+619,Despute arising as a result of non furnishing of details by NTPC and DVC in terms of Regulation 21 of the Central Electricity Regulatory Commission (T,India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP33.pdf
+620,"Petition under section 79 (1) (f) of the Electricity Act, 2003 read with Regulations 111 and 119 of the Central Electricity Regulatory Commission (Con",India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP_381mp.pdf
+621,"Petition under Sections 61, 63 and 79 of the Electricity Act, 2003 read with statutory framework governing procurement of power through competitive bi",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_283mp.pdf
+622,"Petition under Section 79 of the Electricity Act, 2003 read with statutory framework governing procurement of power through competitive bidding and Ar",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_81.pdf
+623,Petition under Central Electricity Regulatory Commission (Terms and Conditions for recognition and issuance of Renewable Energy Certificate for Renewa,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP54.pdf
+624,"Petition under Section 38 (2) of the Electricity Act, 2003 read with Section 79 (1) (c) and (k) of the Act, along with- (i) Central Electricity Regula",India CERC,regulatory,Tariff Order,,,,India,,,,1000.0,,,,https://cercind.gov.in/2015/ROP/ROP29.pdf
+625,"Petition under Section 79 (1) (c) of the Electricity Act, 2003 read with Regulation 111 of the Central Electricity Regulatory Commission (Conduct of B",India CERC,regulatory,Tariff Order,,,,India,,,2010 and in the matter of signing of LTA for transmission system for immediate evacuation of power from Darlipalli TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP_311.pdf
+626,Petition under Regulation 7 read with Regulation 14 of the Central Electricity Regulatory Commission (Terms and Conditions for recognition and issuanc,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP520.pdf
+627,Dispute arising as a result of non furnishing of details by NTPC and DVC in terms of Regulation 21 of the Central Electricity Regulatory Commission (T,India CERC,regulatory,Tariff Order,,,,India,,,,,coal,,,https://cercind.gov.in/2015/ROP/ROP33mp_2901.pdf
+628,"Petition under Section 79(1)(f) of the Electricity Act, 2003 for a direction to the respondents to pay additional fixed charges of `0.439/kWh for the ",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP463.pdf
+629,"Petition under Section 79 of the Electricity Act, 2003 read with statutory framework governing procurement of power through competitive bidding and Ar",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP81.pdf
+630,"Petition under Section 79 (1) (c) of the Electricity Act, 2003 read with Regulation 111 of the Central Electricity Regulatory Commission (Conduct of B",India CERC,regulatory,Tariff Order,,,,India,,,2010 and in the matter of signing of LTA for transmission system for immediate evacuation of power from Darlipalli TPS,,coal,,,https://cercind.gov.in/2015/ROP/ROP311.pdf
+631,Review of the Commission's order dated 7.10.2015 in Petition No. 112/TT/2013 in the matter of approval of transmission tariff for 9 nos. of assets und,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP24.pdf
+632,Review of Commission's order dated 10.7.2015 in Petition No.197/GT/2013 regarding approval of generation tariff for Circulating Fluidized Bed Consumpt,India CERC,regulatory,Tariff Order,,,,India,,,Technology based Barsingsar Thermal,125.0,coal,,,https://cercind.gov.in/2015/ROP/ROP18RP.pdf
+633,"Review under Regulation 103(1) of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 1999 of order dated 26.5.2015 in Pe",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP_19.pdf
+634,"Review under Regulation 103(1) of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 1999 of order dated 6.5.2015 in Pet",India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP14N.pdf
+635,Review of Commission's order dated 22.1.2015 in Petition No.115/GT/2013 regarding approval of generation tariff of Teesta Low Dam Project Stage - III ,India CERC,regulatory,Tariff Order,,,,India,,,,,,,,https://cercind.gov.in/2015/ROP/ROP5.pdf
+636,Vietnam Coal-Fired Power Plant PPA (Sample 1),World Bank PPP,development_bank,PPA Template/Sample,,,,Vietnam,,,,,coal,,,https://ppp.worldbank.org/sites/default/files/2021-08/2.1%20-%20Sample%201%20-%20Power%20Purchase%20Agreement%20(coal-fired%20plant).pdf
+637,Annotated Power Purchase Agreement Template,World Bank PPP,development_bank,PPA Template/Sample,,,,International,,,,,,,,https://ppp.worldbank.org/sites/default/files/2024-08/energy%20ppa%205.pdf
+638,Understanding PPAs - Africa Handbook,World Bank PPP,development_bank,PPA Template/Sample,,,,Africa,,,,,,,,https://ppp.worldbank.org/sites/default/files/2024-09/Africa_Understanding_Power_Purchase_Agreements_0.pdf
+639,Tata Mundra UMPP,IFC,development_bank,Project Reference,Tata Power,,Multiple States,India,,,,4000,coal,25,,
+640,Paiton III Coal Power,IFC,development_bank,Project Reference,Paiton Energy,,PLN,Indonesia,,,,815,coal,30,,
+641,Jamshoro Power Generation Project,ADB,development_bank,Project Reference,GENCO-I,,CPPA-G,Pakistan,,,,1320,coal,,,
+642,Java-1 Coal Power Project,ADB,development_bank,Project Reference,Shenhua,,PLN,Indonesia,,,,1000,coal,25,,
+643,Safi Coal Power Plant,AfDB,development_bank,Project Reference,Safi Energy,,ONEE,Morocco,,,,1386,coal,30,,
+644,Sendou Coal Power Plant,AfDB,development_bank,Project Reference,MIGA,,SENELEC,Senegal,,,,125,coal,,,
+645,Medupi Power Project,AfDB,development_bank,Project Reference,Eskom,,,South Africa,,,,4764,coal,,,
+646,Afsin-Elbistan C Coal Plant,EBRD,development_bank,Project Reference,EUAS,,,Turkey,,,,1400,coal,,,
+647,Sostanj Unit 6,EBRD,development_bank,Project Reference,HSE,,,Slovenia,,,,600,coal,,,
+648,,Global Energy Monitor,reference,Power Plant Reference,OG&E,,,United States,Oklahoma,,Sooner Generating Station,1067,coal,,operating,
+649,,Global Energy Monitor,reference,Power Plant Reference,OG&E,,,United States,Oklahoma,,Muskogee Power Plant,1534,coal,,operating,
+650,,Global Energy Monitor,reference,Power Plant Reference,Seminole Electric,,,United States,Florida,,Seminole Generating Station,1355,coal,,operating,
+651,,Global Energy Monitor,reference,Power Plant Reference,JEA,,,United States,Florida,,JEA Northside Generating Station,619,coal,,operating,
+652,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,Florida,,Crystal River Power Plant Units 4-5,739,coal,,operating,
+653,,Global Energy Monitor,reference,Power Plant Reference,San Miguel Electric,,,United States,Texas,,San Miguel Power Plant,410,coal,,operating,
+654,,Global Energy Monitor,reference,Power Plant Reference,LCRA,,,United States,Texas,,Sam Rayburn Power Plant,452,coal,,operating,
+655,,Global Energy Monitor,reference,Power Plant Reference,LCRA/CPS,,,United States,Texas,,Fayette Power Plant,1614,coal,,operating,
+656,,Global Energy Monitor,reference,Power Plant Reference,CPS Energy,,,United States,Texas,,J.T. Deely Power Plant,894,coal,,operating,
+657,,Global Energy Monitor,reference,Power Plant Reference,Vistra,,,United States,Texas,,Coleto Creek Power Plant,632,coal,,operating,
+658,,Global Energy Monitor,reference,Power Plant Reference,TMPA,,,United States,Texas,,Gibbons Creek Steam Electric Station,450,coal,,operating,
+659,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,,Rowan County Power Plant,530,coal,,retired,
+660,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,,Riverbend Steam Station,454,coal,,retired,
+661,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,,Buck Steam Station,363,coal,,retired,
+662,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,,Dan River Steam Station,276,coal,,retired,
+663,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,,Sutton Plant,575,coal,,retired,
+664,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,North Carolina,,Cape Fear Plant,316,coal,,retired,
+665,,Global Energy Monitor,reference,Power Plant Reference,Duke Energy,,,United States,South Carolina,,Robinson Plant,177,coal,,retired,
+666,,Global Energy Monitor,reference,Power Plant Reference,MidAmerican,,,United States,Iowa,,Neal Energy Center,1079,coal,,operating,
+667,,Global Energy Monitor,reference,Power Plant Reference,MidAmerican,,,United States,Iowa,,Louisa Generating Station,767,coal,,operating,
+668,,Global Energy Monitor,reference,Power Plant Reference,Interstate Power,,,United States,Iowa,,Ottumwa Generating Station,726,coal,,operating,
+669,,Global Energy Monitor,reference,Power Plant Reference,MidAmerican,,,United States,Iowa,,George Neal Energy Center,1579,coal,,operating,
+670,,Global Energy Monitor,reference,Power Plant Reference,MidAmerican,,,United States,Iowa,,Council Bluffs Energy Center,894,coal,,operating,
+671,,Global Energy Monitor,reference,Power Plant Reference,MidAmerican,,,United States,Iowa,,Walter Scott Jr Energy Center,1663,coal,,operating,
+672,,Global Energy Monitor,reference,Power Plant Reference,NPPD,,,United States,Nebraska,,Gerald Gentleman Station,1365,coal,,operating,
+673,,Global Energy Monitor,reference,Power Plant Reference,NPPD,,,United States,Nebraska,,Sheldon Station,225,coal,,operating,
+674,,Global Energy Monitor,reference,Power Plant Reference,OPPD,,,United States,Nebraska,,North Omaha Station,643,coal,,operating,
+675,,Global Energy Monitor,reference,Power Plant Reference,OPPD,,,United States,Nebraska,,Nebraska City Station,1365,coal,,operating,
+676,,Global Energy Monitor,reference,Power Plant Reference,Hastings Utilities,,,United States,Nebraska,,Whelan Energy Center,220,coal,,operating,
+677,,Global Energy Monitor,reference,Power Plant Reference,Dynegy,,,United States,Arkansas,,Plum Point Energy Station,665,coal,,operating,
+678,,Global Energy Monitor,reference,Power Plant Reference,AEP,,,United States,Arkansas,,John W Turk Jr Power Plant,600,coal,,operating,
+679,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Shanghai,Shidongkou Power Station,2520,coal,,operating,
+680,,Global Energy Monitor,reference,Power Plant Reference,Guangdong Energy,,,China,,Guangdong,Leizhou Power Station,2000,coal,,operating,
+681,,Global Energy Monitor,reference,Power Plant Reference,Shanghai Electric,,,China,,Shanghai,Wujing Power Station,1200,coal,,operating,
+682,,Global Energy Monitor,reference,Power Plant Reference,Shanghai Electric,,,China,,Shanghai,Jinshan Power Station,1440,coal,,operating,
+683,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Shanghai,Minhang Power Station,1200,coal,,operating,
+684,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Jiangsu,Nanjing Power Station,2000,coal,,operating,
+685,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Jiangsu,Changshu Power Station,2000,coal,,operating,
+686,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Jiangsu,Jiangyin Power Station,3000,coal,,operating,
+687,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Jiangsu,Taicang Power Station,2300,coal,,operating,
+688,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Jiangsu,Xuzhou Power Station,2400,coal,,operating,
+689,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Jiangsu,Lianyungang Power Station,2000,coal,,operating,
+690,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Jiangsu,Yancheng Power Station,2640,coal,,operating,
+691,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Henan,Qinbei Power Station,2520,coal,,operating,
+692,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Henan,Luohe Power Station,2400,coal,,operating,
+693,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Henan,Yongcheng Power Station,2400,coal,,operating,
+694,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Henan,Pingdingshan Power Station,2640,coal,,operating,
+695,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Henan,Sanmenxia Power Station,2400,coal,,operating,
+696,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Henan,Xinyang Power Station,2640,coal,,operating,
+697,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Henan,Puyang Power Station,2400,coal,,operating,
+698,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Henan,Kaifeng Power Station,2640,coal,,operating,
+699,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Henan,Jiaozuo Power Station,2640,coal,,operating,
+700,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Henan,Xinxiang Power Station,2000,coal,,operating,
+701,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Henan,Hebi Power Station,2400,coal,,operating,
+702,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Henan,Anyang Power Station,2640,coal,,operating,
+703,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Uttar Pradesh,Dadri Super Thermal,1820,coal,,operating,
+704,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Uttar Pradesh,Unchahar Super Thermal,1550,coal,,operating,
+705,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Uttar Pradesh,Tanda Super Thermal,1760,coal,,operating,
+706,,Global Energy Monitor,reference,Power Plant Reference,UPRVUNL,,,India,,Uttar Pradesh,Obra Thermal,1550,coal,,operating,
+707,,Global Energy Monitor,reference,Power Plant Reference,UPRVUNL,,,India,,Uttar Pradesh,Anpara Thermal,2630,coal,,operating,
+708,,Global Energy Monitor,reference,Power Plant Reference,UPRVUNL,,,India,,Uttar Pradesh,Harduaganj Thermal,610,coal,,operating,
+709,,Global Energy Monitor,reference,Power Plant Reference,UPRVUNL,,,India,,Uttar Pradesh,Parichha Thermal,1140,coal,,operating,
+710,,Global Energy Monitor,reference,Power Plant Reference,UPRVUNL,,,India,,Uttar Pradesh,Panki Thermal,210,coal,,operating,
+711,,Global Energy Monitor,reference,Power Plant Reference,UPRVUNL,,,India,,Uttar Pradesh,Paricha Thermal Extension,500,coal,,operating,
+712,,Global Energy Monitor,reference,Power Plant Reference,Reliance,,,India,,Uttar Pradesh,Rosa Thermal,1200,coal,,operating,
+713,,Global Energy Monitor,reference,Power Plant Reference,Prayagraj Power,,,India,,Uttar Pradesh,Bara Thermal,1980,coal,,operating,
+714,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Uttar Pradesh,Meja Thermal,1320,coal,,operating,
+715,,Global Energy Monitor,reference,Power Plant Reference,MAHAGENCO,,,India,,Maharashtra,Chandrapur Super Thermal,2920,coal,,operating,
+716,,Global Energy Monitor,reference,Power Plant Reference,MAHAGENCO,,,India,,Maharashtra,Koradi Thermal,2400,coal,,operating,
+717,,Global Energy Monitor,reference,Power Plant Reference,MAHAGENCO,,,India,,Maharashtra,Khaperkheda Thermal,1340,coal,,operating,
+718,,Global Energy Monitor,reference,Power Plant Reference,MAHAGENCO,,,India,,Maharashtra,Bhusawal Thermal,1210,coal,,operating,
+719,,Global Energy Monitor,reference,Power Plant Reference,MAHAGENCO,,,India,,Maharashtra,Nashik Thermal,630,coal,,operating,
+720,,Global Energy Monitor,reference,Power Plant Reference,MAHAGENCO,,,India,,Maharashtra,Parli Thermal,1170,coal,,operating,
+721,,Global Energy Monitor,reference,Power Plant Reference,MAHAGENCO,,,India,,Maharashtra,Paras Thermal,500,coal,,operating,
+722,,Global Energy Monitor,reference,Power Plant Reference,Adani,,,India,,Maharashtra,Wardha Warora Thermal,1200,coal,,operating,
+723,,Global Energy Monitor,reference,Power Plant Reference,GMR,,,India,,Maharashtra,GMR Warora Thermal,600,coal,,operating,
+724,,Global Energy Monitor,reference,Power Plant Reference,JSW,,,India,,Maharashtra,JSW Ratnagiri Thermal,1200,coal,,operating,
+725,,Global Energy Monitor,reference,Power Plant Reference,EMCO,,,India,,Maharashtra,EMCO Warora,600,coal,,operating,
+726,,Global Energy Monitor,reference,Power Plant Reference,Adani Power,,,India,,Gujarat,Mundra Thermal,4620,coal,,operating,
+727,,Global Energy Monitor,reference,Power Plant Reference,GSECL,,,India,,Gujarat,Wanakbori Thermal,1470,coal,,operating,
+728,,Global Energy Monitor,reference,Power Plant Reference,GSECL,,,India,,Gujarat,Gandhinagar Thermal,870,coal,,operating,
+729,,Global Energy Monitor,reference,Power Plant Reference,GSECL,,,India,,Gujarat,Ukai Thermal,1250,coal,,operating,
+730,,Global Energy Monitor,reference,Power Plant Reference,GSECL,,,India,,Gujarat,Sikka Thermal,240,coal,,operating,
+731,,Global Energy Monitor,reference,Power Plant Reference,Torrent Power,,,India,,Gujarat,Sabarmati Thermal,780,coal,,operating,
+732,,Global Energy Monitor,reference,Power Plant Reference,GMDC,,,India,,Gujarat,Akrimota Thermal,250,coal,,operating,
+733,,Global Energy Monitor,reference,Power Plant Reference,TANGEDCO,,,India,,Tamil Nadu,Mettur Thermal,1440,coal,,operating,
+734,,Global Energy Monitor,reference,Power Plant Reference,TANGEDCO,,,India,,Tamil Nadu,North Chennai Thermal,1830,coal,,operating,
+735,,Global Energy Monitor,reference,Power Plant Reference,TANGEDCO,,,India,,Tamil Nadu,Tuticorin Thermal,1050,coal,,operating,
+736,,Global Energy Monitor,reference,Power Plant Reference,TANGEDCO,,,India,,Tamil Nadu,Ennore Thermal,450,coal,,operating,
+737,,Global Energy Monitor,reference,Power Plant Reference,NTPC-TANGEDCO,,,India,,Tamil Nadu,Vallur Thermal,1500,coal,,operating,
+738,,Global Energy Monitor,reference,Power Plant Reference,KPCL,,,India,,Karnataka,Bellary Thermal,1700,coal,,operating,
+739,,Global Energy Monitor,reference,Power Plant Reference,KPCL,,,India,,Karnataka,Raichur Thermal,1720,coal,,operating,
+740,,Global Energy Monitor,reference,Power Plant Reference,Adani,,,India,,Karnataka,Udupi Power,1200,coal,,operating,
+741,,Global Energy Monitor,reference,Power Plant Reference,APGENCO,,,India,,Andhra Pradesh,Vijayawada Thermal,1760,coal,,operating,
+742,,Global Energy Monitor,reference,Power Plant Reference,APGENCO,,,India,,Andhra Pradesh,Rayalaseema Thermal,1050,coal,,operating,
+743,,Global Energy Monitor,reference,Power Plant Reference,TSGENCO,,,India,,Telangana,Kothagudem Thermal,1720,coal,,operating,
+744,,Global Energy Monitor,reference,Power Plant Reference,TSGENCO,,,India,,Telangana,Ramagundam Thermal B,62.5,coal,,operating,
+745,,Global Energy Monitor,reference,Power Plant Reference,TSGENCO,,,India,,Telangana,Bhadradri Thermal,1080,coal,,operating,
+746,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,Odisha,Talcher Kaniha Thermal,3000,coal,,operating,
+747,,Global Energy Monitor,reference,Power Plant Reference,OPGC,,,India,,Odisha,IB Valley Thermal,840,coal,,operating,
+748,,Global Energy Monitor,reference,Power Plant Reference,Vedanta,,,India,,Odisha,Sterlite Jharsuguda,2400,coal,,operating,
+749,,Global Energy Monitor,reference,Power Plant Reference,GMR,,,India,,Odisha,Kamalanga Thermal,1050,coal,,operating,
+750,,Global Energy Monitor,reference,Power Plant Reference,Vedanta,,,India,,Odisha,Vedanta Jharsuguda II,1215,coal,,operating,
+751,,Global Energy Monitor,reference,Power Plant Reference,CESC,,,India,,Odisha,CESC Chandrapur,600,coal,,operating,
+752,,Global Energy Monitor,reference,Power Plant Reference,NTPC,,,India,,West Bengal,Farakka Super Thermal,2100,coal,,operating,
+753,,Global Energy Monitor,reference,Power Plant Reference,DVC,,,India,,West Bengal,Bakreswar Thermal,630,coal,,operating,
+754,,Global Energy Monitor,reference,Power Plant Reference,WBPDCL,,,India,,West Bengal,Kolaghat Thermal,1260,coal,,operating,
+755,,Global Energy Monitor,reference,Power Plant Reference,WBPDCL,,,India,,West Bengal,Bandel Thermal,450,coal,,operating,
+756,,Global Energy Monitor,reference,Power Plant Reference,WBPDCL,,,India,,West Bengal,Santaldih Thermal,500,coal,,operating,
+757,,Global Energy Monitor,reference,Power Plant Reference,DVC,,,India,,West Bengal,Durgapur Steel Thermal,1000,coal,,operating,
+758,,Global Energy Monitor,reference,Power Plant Reference,DVC,,,India,,Jharkhand,Chandrapura Thermal,920,coal,,operating,
+759,,Global Energy Monitor,reference,Power Plant Reference,DVC,,,India,,Jharkhand,Bokaro Thermal A,630,coal,,operating,
+760,,Global Energy Monitor,reference,Power Plant Reference,TPPDCL,,,India,,Jharkhand,Tenughat Thermal,420,coal,,operating,
+761,,Global Energy Monitor,reference,Power Plant Reference,JSEB,,,India,,Jharkhand,Patratu Thermal,840,coal,,operating,
+762,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,West Java,Indramayu PLTU,1000,coal,,operating,
+763,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Banten,Labuan PLTU,600,coal,,operating,
+764,,Global Energy Monitor,reference,Power Plant Reference,BPJT,,PLN,Indonesia,,Banten,Banten PLTU,660,coal,,operating,
+765,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Riau,Tenayan PLTU,220,coal,,operating,
+766,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,West Sumatra,Teluk Sirih PLTU,224,coal,,operating,
+767,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,West Sumatra,Ombilin PLTU,200,coal,,operating,
+768,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,South Sumatra,Bukit Asam PLTU,260,coal,,operating,
+769,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Lampung,Tarahan PLTU,200,coal,,operating,
+770,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,South Kalimantan,Asam Asam PLTU,130,coal,,operating,
+771,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,East Kalimantan,Balikpapan PLTU,110,coal,,operating,
+772,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Central Kalimantan,Pulang Pisau PLTU,120,coal,,operating,
+773,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,East Kalimantan,Embalut PLTU,200,coal,,operating,
+774,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Southeast Sulawesi,Kendari PLTU,100,coal,,operating,
+775,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,East Java,Tanjung Awar-Awar PLTU,700,coal,,operating,
+776,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,East Java,Pacitan PLTU,630,coal,,operating,
+777,,Global Energy Monitor,reference,Power Plant Reference,DMCI,,MERALCO,Philippines,,Luzon,Limay BCCP Power Plant,600,coal,,operating,
+778,,Global Energy Monitor,reference,Power Plant Reference,SMGP,,Various,Philippines,,Luzon,Sem-Calaca Power Plant,600,coal,,operating,
+779,,Global Energy Monitor,reference,Power Plant Reference,GNPower,,Various,Philippines,,Luzon,GNPower Mariveles,632,coal,,operating,
+780,,Global Energy Monitor,reference,Power Plant Reference,SMGP,,Various,Philippines,,Luzon,San Buenaventura Power,455,coal,,operating,
+781,,Global Energy Monitor,reference,Power Plant Reference,SMGP,,MERALCO,Philippines,,Luzon,Masinloc Unit 3,335,coal,,operating,
+782,,Global Energy Monitor,reference,Power Plant Reference,SPC,,NGCP,Philippines,,Mindanao,Mindanao Coal Power,200,coal,,operating,
+783,,Global Energy Monitor,reference,Power Plant Reference,KSPC,,VECO,Philippines,,Visayas,Naga Power Plant,153,coal,,operating,
+784,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Hai Duong,Pha Lai 2 Thermal,600,coal,,operating,
+785,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Ninh Binh,Ninh Binh Thermal,100,coal,,operating,
+786,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Thai Nguyen,Cao Ngan Thermal,100,coal,,operating,
+787,,Global Energy Monitor,reference,Power Plant Reference,Vinacomin,,EVN,Vietnam,,Quang Ninh,Cam Pha 1 Thermal,300,coal,,operating,
+788,,Global Energy Monitor,reference,Power Plant Reference,Vinacomin,,EVN,Vietnam,,Quang Ninh,Cam Pha 2 Thermal,600,coal,,operating,
+789,,Global Energy Monitor,reference,Power Plant Reference,Vinacomin,,EVN,Vietnam,,Quang Ninh,Mao Khe Thermal,440,coal,,operating,
+790,,Global Energy Monitor,reference,Power Plant Reference,Vinacomin,,EVN,Vietnam,,Lang Son,Na Duong Thermal,110,coal,,operating,
+791,,Global Energy Monitor,reference,Power Plant Reference,Vinacomin,,EVN,Vietnam,,Thai Nguyen,Cao Ngan 2 Thermal,100,coal,,operating,
+792,,Global Energy Monitor,reference,Power Plant Reference,PVPower,,EVN,Vietnam,,Hau Giang,Song Hau 1 Thermal,1200,coal,,operating,
+793,,Global Energy Monitor,reference,Power Plant Reference,PVPower,,EVN,Vietnam,,Soc Trang,Long Phu 1 Thermal,1200,coal,,under_construction,
+794,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Tra Vinh,Duyen Hai 1 Thermal,1244,coal,,operating,
+795,,Global Energy Monitor,reference,Power Plant Reference,EVN/China Southern,,EVN,Vietnam,,Binh Thuan,Vinh Tan 1 Thermal,1200,coal,,operating,
+796,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Binh Thuan,Vinh Tan 2 Thermal,1244,coal,,operating,
+797,,Global Energy Monitor,reference,Power Plant Reference,Formosa,,Formosa,Vietnam,,Ha Tinh,Formosa Ha Tinh Steel,650,coal,,operating,
+798,,Global Energy Monitor,reference,Power Plant Reference,WAPDA,,NTDC,Pakistan,,Sindh,Lakhra Power Plant,150,coal,,operating,
+799,,Global Energy Monitor,reference,Power Plant Reference,TEL,,CPPA-G,Pakistan,,Sindh,Thar Energy Ltd Unit 1,330,coal,30,operating,
+800,,Global Energy Monitor,reference,Power Plant Reference,TEL,,CPPA-G,Pakistan,,Sindh,Thar Energy Ltd Unit 2,330,coal,30,operating,
+801,,Global Energy Monitor,reference,Power Plant Reference,Shanghai Electric,,CPPA-G,Pakistan,,Sindh,Shanghai Electric Thar,660,coal,30,operating,
+802,,Global Energy Monitor,reference,Power Plant Reference,Oracle Power,,CPPA-G,Pakistan,,Sindh,Oracle Power Thar Block VI,1320,coal,30,planned,
+803,,Global Energy Monitor,reference,Power Plant Reference,APSCL,,BPDB,Bangladesh,,Brahmanbaria,Ashuganj Power Station,720,coal,,operating,
+804,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Narayanganj,Shiddhirganj Power Station,335,coal,,operating,
+805,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Narsingdi,Ghorashal Power Station,950,coal,,operating,
+806,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Bhola,Bhola Power Station,225,coal,,operating,
+807,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Bagerhat,Mongla Power Station,220,coal,,operating,
+808,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Sylhet,Sylhet Power Station,150,coal,,operating,
+809,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Komati Power Station,1000,coal,,operating,
+810,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Grootvlei Power Station,1200,coal,,operating,
+811,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Camden Power Station,1600,coal,,operating,
+812,,Global Energy Monitor,reference,Power Plant Reference,Marubeni,,,South Africa,,Limpopo,Thabametsi Power Project,630,coal,,planned,
+813,,Global Energy Monitor,reference,Power Plant Reference,Khanyisa,,,South Africa,,Mpumalanga,Khanyisa Coal Power,306,coal,,planned,
+814,,Global Energy Monitor,reference,Power Plant Reference,Chinese investors,,,South Africa,,Limpopo,Musina-Makhado SEZ Coal,3300,coal,,planned,
+815,,Global Energy Monitor,reference,Power Plant Reference,Drax Group,,,United Kingdom,,Yorkshire,Drax Units 5-6,1320,coal,,operating,
+816,,Global Energy Monitor,reference,Power Plant Reference,Vattenfall,,,Germany,,Hamburg,Moorburg Power Station,1730,coal,,operating,
+817,,Global Energy Monitor,reference,Power Plant Reference,Uniper,,,Germany,,North Rhine-Westphalia,Datteln 4 Power Station,1100,coal,,operating,
+818,,Global Energy Monitor,reference,Power Plant Reference,Trianel,,,Germany,,North Rhine-Westphalia,Lünen Power Station,750,coal,,operating,
+819,,Global Energy Monitor,reference,Power Plant Reference,STEAG,,,Germany,,North Rhine-Westphalia,Walsum Power Station,1330,coal,,operating,
+820,,Global Energy Monitor,reference,Power Plant Reference,STEAG,,,Germany,,North Rhine-Westphalia,Voerde Power Station,1400,coal,,operating,
+821,,Global Energy Monitor,reference,Power Plant Reference,Trianel,,,Germany,,North Rhine-Westphalia,Hamm-Uentrop Power Station,1600,coal,,operating,
+822,,Global Energy Monitor,reference,Power Plant Reference,STEAG,,,Germany,,North Rhine-Westphalia,Herne Power Station,620,coal,,operating,
+823,,Global Energy Monitor,reference,Power Plant Reference,STEAG,,,Germany,,North Rhine-Westphalia,Bergkamen Power Station,717,coal,,operating,
+824,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,North Rhine-Westphalia,Gersteinwerk Power Station,2234,coal,,operating,
+825,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,Lower Saxony,Meppen Power Station,775,coal,,operating,
+826,,Global Energy Monitor,reference,Power Plant Reference,E.ON,,,Germany,,North Rhine-Westphalia,Paderborn Power Station,124,coal,,operating,
+827,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,North Rhine-Westphalia,Frimmersdorf Power Station,2275,coal,,operating,
+828,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,North Rhine-Westphalia,Frechen Power Station,1200,coal,,operating,
+829,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,North Rhine-Westphalia,Ville/Berrenrath Power Station,1175,coal,,operating,
+830,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,North Rhine-Westphalia,Fortuna Power Station,575,coal,,operating,
+831,,Global Energy Monitor,reference,Power Plant Reference,RWE,,,Germany,,North Rhine-Westphalia,Goldenberg Power Station,161,coal,,operating,
+832,,Global Energy Monitor,reference,Power Plant Reference,Sev.en Energy,,,Czech Republic,,Pardubice,Chvaletice Power Station,800,coal,,operating,
+833,,Global Energy Monitor,reference,Power Plant Reference,CEZ,,,Czech Republic,,Central Bohemia,Melnik Power Station,1260,coal,,operating,
+834,,Global Energy Monitor,reference,Power Plant Reference,EP,,,Czech Republic,,Pardubice,Opatovice Power Station,363,coal,,operating,
+835,,Global Energy Monitor,reference,Power Plant Reference,EP,,,Czech Republic,,Moravia-Silesia,Trebovice Power Station,155,coal,,operating,
+836,,Global Energy Monitor,reference,Power Plant Reference,Veolia,,,Czech Republic,,Moravia-Silesia,Ostrava Power Station,160,coal,,operating,
+837,,Global Energy Monitor,reference,Power Plant Reference,CEZ,,,Czech Republic,,Usti nad Labem,Trmice Power Station,150,coal,,operating,
+838,,Global Energy Monitor,reference,Power Plant Reference,PGE,,,Poland,,West Pomerania,Dolna Odra Power Station,1772,coal,,operating,
+839,,Global Energy Monitor,reference,Power Plant Reference,Tauron,,,Poland,,Subcarpathia,Stalowa Wola Power Station,650,coal,,operating,
+840,,Global Energy Monitor,reference,Power Plant Reference,Tauron,,,Poland,,Silesia,Blachownia Power Station,165,coal,,operating,
+841,,Global Energy Monitor,reference,Power Plant Reference,Zespol,,,Poland,,Lower Silesia,Czechnica Power Station,162,coal,,operating,
+842,,Global Energy Monitor,reference,Power Plant Reference,Tauron,,,Poland,,Lesser Poland,Siersza Power Station,720,coal,,operating,
+843,,Global Energy Monitor,reference,Power Plant Reference,CEZ,,,Poland,,Lesser Poland,Skawina Power Station,575,coal,,operating,
+844,,Global Energy Monitor,reference,Power Plant Reference,Enea,,,Poland,,Holy Cross,Polaniec Power Station,1800,coal,,operating,
+845,PG&E Gateway Generating Station PPA,California PUC,regulatory,Regulatory Approved PPA,NRG,,PG&E,United States,California,,,530,coal,,,
+846,SCE Mountainview Power PPA,California PUC,regulatory,Regulatory Approved PPA,Mountainview Power,,SCE,United States,California,,,1054,coal,,,
+847,SDG&E Palomar Energy PPA,California PUC,regulatory,Regulatory Approved PPA,Palomar,,SDG&E,United States,California,,,545,coal,,,
+848,CPS Energy JK Spruce PPA,Texas PUC,regulatory,Regulatory Approved PPA,CPS Energy,,CPS Energy,United States,Texas,,,824,coal,,,
+849,ERCOT Limestone PPA,Texas PUC,regulatory,Regulatory Approved PPA,NRG,,ERCOT,United States,Texas,,,1846,coal,,,
+850,ERCOT WA Parish PPA,Texas PUC,regulatory,Regulatory Approved PPA,NRG,,ERCOT,United States,Texas,,,3653,coal,,,
+851,Georgia Power Scherer PPA,Georgia PUC,regulatory,Regulatory Approved PPA,Georgia Power,,Georgia Power,United States,Georgia,,,3520,coal,,,
+852,Georgia Power Bowen PPA,Georgia PUC,regulatory,Regulatory Approved PPA,Georgia Power,,Georgia Power,United States,Georgia,,,3160,coal,,,
+853,Georgia Power Hammond PPA,Georgia PUC,regulatory,Regulatory Approved PPA,Georgia Power,,Georgia Power,United States,Georgia,,,800,coal,,,
+854,Alabama Power Miller PPA,Alabama PUC,regulatory,Regulatory Approved PPA,Alabama Power,,Alabama Power,United States,Alabama,,,2822,coal,,,
+855,Alabama Power Barry PPA,Alabama PUC,regulatory,Regulatory Approved PPA,Alabama Power,,Alabama Power,United States,Alabama,,,2077,coal,,,
+856,Alabama Power Gorgas PPA,Alabama PUC,regulatory,Regulatory Approved PPA,Alabama Power,,Alabama Power,United States,Alabama,,,1254,coal,,,
+857,Kentucky Utilities Ghent PPA,Kentucky PUC,regulatory,Regulatory Approved PPA,PPL,,Kentucky Utilities,United States,Kentucky,,,2227,coal,,,
+858,LG&E Mill Creek PPA,Kentucky PUC,regulatory,Regulatory Approved PPA,PPL,,LG&E,United States,Kentucky,,,1472,coal,,,
+859,LG&E Trimble County PPA,Kentucky PUC,regulatory,Regulatory Approved PPA,PPL,,LG&E,United States,Kentucky,,,1066,coal,,,
+860,Duke Indiana Gibson PPA,Indiana PUC,regulatory,Regulatory Approved PPA,Duke Energy,,Duke Energy Indiana,United States,Indiana,,,3340,coal,,,
+861,Duke Indiana Cayuga PPA,Indiana PUC,regulatory,Regulatory Approved PPA,Duke Energy,,Duke Energy Indiana,United States,Indiana,,,1060,coal,,,
+862,AEP Rockport PPA,Indiana PUC,regulatory,Regulatory Approved PPA,AEP,,AEP,United States,Indiana,,,2600,coal,,,
+863,AEP Gavin PPA,Ohio PUC,regulatory,Regulatory Approved PPA,AEP,,AEP Ohio,United States,Ohio,,,2600,coal,,,
+864,FirstEnergy Sammis PPA,Ohio PUC,regulatory,Regulatory Approved PPA,FirstEnergy,,FirstEnergy,United States,Ohio,,,2220,coal,,,
+865,FirstEnergy Bruce Mansfield PPA,Ohio PUC,regulatory,Regulatory Approved PPA,FirstEnergy,,FirstEnergy,United States,Ohio,,,2490,coal,,,
+866,AEP John Amos PPA,West Virginia PUC,regulatory,Regulatory Approved PPA,AEP,,AEP,United States,West Virginia,,,2932,coal,,,
+867,AEP Mountaineer PPA,West Virginia PUC,regulatory,Regulatory Approved PPA,AEP,,AEP,United States,West Virginia,,,1300,coal,,,
+868,FirstEnergy Harrison PPA,West Virginia PUC,regulatory,Regulatory Approved PPA,FirstEnergy,,FirstEnergy,United States,West Virginia,,,1984,coal,,,
+869,Duke Belews Creek PPA,North Carolina PUC,regulatory,Regulatory Approved PPA,Duke Energy,,Duke Energy Carolinas,United States,North Carolina,,,2240,coal,,,
+870,Duke Marshall PPA,North Carolina PUC,regulatory,Regulatory Approved PPA,Duke Energy,,Duke Energy Carolinas,United States,North Carolina,,,2090,coal,,,
+871,Duke Roxboro PPA,North Carolina PUC,regulatory,Regulatory Approved PPA,Duke Energy,,Duke Energy Progress,United States,North Carolina,,,2462,coal,,,
+872,PPL Montour PPA,Pennsylvania PUC,regulatory,Regulatory Approved PPA,PPL,,PPL Electric,United States,Pennsylvania,,,1505,coal,,,
+873,PPL Brunner Island PPA,Pennsylvania PUC,regulatory,Regulatory Approved PPA,PPL,,PPL Electric,United States,Pennsylvania,,,1411,coal,,,
+874,GenOn Homer City PPA,Pennsylvania PUC,regulatory,Regulatory Approved PPA,GenOn,,PJM,United States,Pennsylvania,,,1884,coal,,,
+875,DTE Monroe PPA,Michigan PUC,regulatory,Regulatory Approved PPA,DTE Energy,,DTE Electric,United States,Michigan,,,3280,coal,,,
+876,DTE Belle River PPA,Michigan PUC,regulatory,Regulatory Approved PPA,DTE Energy,,DTE Electric,United States,Michigan,,,1270,coal,,,
+877,Consumers JH Campbell PPA,Michigan PUC,regulatory,Regulatory Approved PPA,Consumers Energy,,Consumers Energy,United States,Michigan,,,1454,coal,,,
+878,WE Energies Pleasant Prairie PPA,Wisconsin PUC,regulatory,Regulatory Approved PPA,WEC,,WE Energies,United States,Wisconsin,,,1210,coal,,,
+879,WE Energies Oak Creek PPA,Wisconsin PUC,regulatory,Regulatory Approved PPA,WEC,,WE Energies,United States,Wisconsin,,,1135,coal,,,
+880,Alliant Columbia PPA,Wisconsin PUC,regulatory,Regulatory Approved PPA,Alliant,,Alliant Energy,United States,Wisconsin,,,1132,coal,,,
+881,Ameren Labadie PPA,Missouri PUC,regulatory,Regulatory Approved PPA,Ameren,,Ameren Missouri,United States,Missouri,,,2389,coal,,,
+882,Ameren Rush Island PPA,Missouri PUC,regulatory,Regulatory Approved PPA,Ameren,,Ameren Missouri,United States,Missouri,,,1178,coal,,,
+883,Ameren Sioux PPA,Missouri PUC,regulatory,Regulatory Approved PPA,Ameren,,Ameren Missouri,United States,Missouri,,,1007,coal,,,
+884,Evergy Jeffrey PPA,Kansas PUC,regulatory,Regulatory Approved PPA,Evergy,,Evergy,United States,Kansas,,,1857,coal,,,
+885,Evergy La Cygne PPA,Kansas PUC,regulatory,Regulatory Approved PPA,Evergy,,Evergy,United States,Kansas,,,1414,coal,,,
+886,Evergy Iatan PPA,Kansas PUC,regulatory,Regulatory Approved PPA,Evergy,,Evergy,United States,Kansas,,,1457,coal,,,
+887,Xcel Sherburne County PPA,Minnesota PUC,regulatory,Regulatory Approved PPA,Xcel,,Xcel Energy,United States,Minnesota,,,2200,coal,,,
+888,Minnesota Power Boswell PPA,Minnesota PUC,regulatory,Regulatory Approved PPA,Allete,,Minnesota Power,United States,Minnesota,,,916,coal,,,
+889,Otter Tail Coyote PPA,Minnesota PUC,regulatory,Regulatory Approved PPA,Otter Tail,,Otter Tail Power,United States,Minnesota,,,427,coal,,,
+890,Xcel Comanche PPA,Colorado PUC,regulatory,Regulatory Approved PPA,Xcel,,Xcel Energy,United States,Colorado,,,1410,coal,,,
+891,Xcel Pawnee PPA,Colorado PUC,regulatory,Regulatory Approved PPA,Xcel,,Xcel Energy,United States,Colorado,,,505,coal,,,
+892,Tri-State Craig PPA,Colorado PUC,regulatory,Regulatory Approved PPA,Tri-State,,Tri-State G&T,United States,Colorado,,,1284,coal,,,
+893,PacifiCorp Jim Bridger PPA,Wyoming PUC,regulatory,Regulatory Approved PPA,PacifiCorp,,PacifiCorp,United States,Wyoming,,,2120,coal,,,
+894,Basin Electric Laramie River PPA,Wyoming PUC,regulatory,Regulatory Approved PPA,Basin Electric,,Basin Electric,United States,Wyoming,,,1710,coal,,,
+895,PacifiCorp Naughton PPA,Wyoming PUC,regulatory,Regulatory Approved PPA,PacifiCorp,,PacifiCorp,United States,Wyoming,,,707,coal,,,
+896,,Global Energy Monitor,reference,Power Plant Reference,TransAlta,,,United States,Washington,,Centralia Power Plant,1404,coal,,operating,
+897,,Global Energy Monitor,reference,Power Plant Reference,PGE,,,United States,Oregon,,Boardman Power Plant,585,coal,,retired,
+898,,Global Energy Monitor,reference,Power Plant Reference,NV Energy,,,United States,Nevada,,North Valmy Generating Station,522,coal,,operating,
+899,,Global Energy Monitor,reference,Power Plant Reference,NV Energy,,,United States,Nevada,,Reid Gardner Generating Station,557,coal,,retired,
+900,,Global Energy Monitor,reference,Power Plant Reference,SCE,,,United States,Nevada,,Mohave Generating Station,1580,coal,,retired,
+901,,Global Energy Monitor,reference,Power Plant Reference,APS,,,United States,Arizona,,Apache Generating Station,560,coal,,retired,
+902,,Global Energy Monitor,reference,Power Plant Reference,APS,,,United States,Arizona,,Cholla Power Plant Units 1-3,615,coal,,operating,
+903,,Global Energy Monitor,reference,Power Plant Reference,PNM,,,United States,New Mexico,,San Juan 1-2,847,coal,,retired,
+904,,Global Energy Monitor,reference,Power Plant Reference,Tri-State,,,United States,New Mexico,,Escalante Generating Station,253,coal,,operating,
+905,,Global Energy Monitor,reference,Power Plant Reference,SRP,,,United States,Arizona,,Navajo 1-3,2250,coal,,retired,
+906,,Global Energy Monitor,reference,Power Plant Reference,PacifiCorp,,,United States,Utah,,Carbon Power Plant,189,coal,,retired,
+907,,Global Energy Monitor,reference,Power Plant Reference,Deseret Power,,,United States,Utah,,Bonanza Power Plant,500,coal,,operating,
+908,,Global Energy Monitor,reference,Power Plant Reference,Xcel,,,United States,Colorado,,Hayden Generating Station,465,coal,,operating,
+909,,Global Energy Monitor,reference,Power Plant Reference,PRPA,,,United States,Colorado,,Rawhide Energy Station,280,coal,,operating,
+910,,Global Energy Monitor,reference,Power Plant Reference,Xcel,,,United States,Colorado,,Valmont Power Station,186,coal,,retired,
+911,,Global Energy Monitor,reference,Power Plant Reference,Xcel,,,United States,Colorado,,Cherokee Generating Station,717,coal,,retired,
+912,,Global Energy Monitor,reference,Power Plant Reference,Xcel,,,United States,Colorado,,Arapahoe Generating Station,234,coal,,retired,
+913,,Global Energy Monitor,reference,Power Plant Reference,Xcel,,,United States,Texas,,Tolk Generating Station,1070,coal,,operating,
+914,,Global Energy Monitor,reference,Power Plant Reference,PSO,,,United States,Texas,,Oklaunion Power Station,720,coal,,retired,
+915,,Global Energy Monitor,reference,Power Plant Reference,WFEC,,,United States,Oklahoma,,Hugo Power Station,440,coal,,operating,
+916,,Global Energy Monitor,reference,Power Plant Reference,GRDA,,,United States,Oklahoma,,Chouteau Generating Station,520,coal,,operating,
+917,,Global Energy Monitor,reference,Power Plant Reference,PSO,,,United States,Oklahoma,,Northeastern Power Station,947,coal,,operating,
+918,,Global Energy Monitor,reference,Power Plant Reference,AEP,,,United States,Texas,,Welsh Power Plant Units 1-2,1056,coal,,operating,
+919,,Global Energy Monitor,reference,Power Plant Reference,Vistra,,,United States,Texas,,Monticello 1-2,1250,coal,,operating,
+920,,Global Energy Monitor,reference,Power Plant Reference,Vistra,,,United States,Texas,,Big Brown 1-2,1150,coal,,retired,
+921,,Global Energy Monitor,reference,Power Plant Reference,Vistra,,,United States,Texas,,Sandow 4-5,545,coal,,retired,
+922,,Global Energy Monitor,reference,Power Plant Reference,Optim Energy,,,United States,Texas,,Twin Oaks Power Station,305,coal,,operating,
+923,,Global Energy Monitor,reference,Power Plant Reference,Luminant,,,United States,Texas,,Sandy Creek Energy Station,900,coal,,operating,
+924,,Global Energy Monitor,reference,Power Plant Reference,CPS Energy,,,United States,Texas,,JK Spruce 1-2,824,coal,,operating,
+925,,Global Energy Monitor,reference,Power Plant Reference,PSO,,,United States,Texas,,Oklaunion Unit 1,720,coal,,retired,
+926,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Henan,Zhengzhou Power Station,2400,coal,,operating,
+927,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Henan,Luoyang Power Station,2640,coal,,operating,
+928,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Henan,Zhumadian Power Station,2400,coal,,operating,
+929,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Henan,Shangqiu Power Station,2640,coal,,operating,
+930,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Henan,Nanyang Power Station,2400,coal,,operating,
+931,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Hubei,Wuhan Power Station,2640,coal,,operating,
+932,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Hubei,Yichang Power Station,2400,coal,,operating,
+933,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Hubei,Xiangyang Power Station,2640,coal,,operating,
+934,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Hubei,Jingmen Power Station,2400,coal,,operating,
+935,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Hubei,Huangshi Power Station,2400,coal,,operating,
+936,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Hubei,Shiyan Power Station,2640,coal,,operating,
+937,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Hubei,Jingzhou Power Station,2400,coal,,operating,
+938,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Hunan,Changsha Power Station,2640,coal,,operating,
+939,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Hunan,Zhuzhou Power Station,2400,coal,,operating,
+940,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Hunan,Xiangtan Power Station,2400,coal,,operating,
+941,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Hunan,Hengyang Power Station,2640,coal,,operating,
+942,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Hunan,Chenzhou Power Station,2400,coal,,operating,
+943,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Hunan,Yueyang Power Station,2640,coal,,operating,
+944,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Hunan,Changde Power Station,2400,coal,,operating,
+945,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Hunan,Shaoyang Power Station,2400,coal,,operating,
+946,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Hunan,Loudi Power Station,2640,coal,,operating,
+947,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Hunan,Yiyang Power Station,2400,coal,,operating,
+948,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Jiangxi,Nanchang Power Station,2640,coal,,operating,
+949,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Jiangxi,Jiujiang Power Station,2400,coal,,operating,
+950,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Jiangxi,Ganzhou Power Station,2400,coal,,operating,
+951,,Global Energy Monitor,reference,Power Plant Reference,Huaneng,,,China,,Jiangxi,Jingdezhen Power Station,2640,coal,,operating,
+952,,Global Energy Monitor,reference,Power Plant Reference,Datang,,,China,,Jiangxi,Pingxiang Power Station,2400,coal,,operating,
+953,,Global Energy Monitor,reference,Power Plant Reference,CPI,,,China,,Jiangxi,Xinyu Power Station,2640,coal,,operating,
+954,,Global Energy Monitor,reference,Power Plant Reference,Guodian,,,China,,Jiangxi,Yichun Power Station,2400,coal,,operating,
+955,,Global Energy Monitor,reference,Power Plant Reference,Huadian,,,China,,Jiangxi,Ji'an Power Station,2400,coal,,operating,
+956,,Global Energy Monitor,reference,Power Plant Reference,Kelvin Power,,,South Africa,,Gauteng,Kelvin Power Station,600,coal,,operating,
+957,,Global Energy Monitor,reference,Power Plant Reference,City of Tshwane,,,South Africa,,Gauteng,Rooiwal Power Station,333,coal,,operating,
+958,,Global Energy Monitor,reference,Power Plant Reference,City of Tshwane,,,South Africa,,Gauteng,Pretoria West Power Station,165,coal,,operating,
+959,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Western Cape,Sere Wind Farm,100,coal,,operating,
+960,,Global Energy Monitor,reference,Power Plant Reference,Eskom,,,South Africa,,Mpumalanga,Majuba Rail Coal,4110,coal,,operating,
+961,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Jakarta,Muara Karang PLTU,1180,coal,,operating,
+962,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,West Java,Muara Tawar PLTU,800,coal,,operating,
+963,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Jakarta,Priok PLTU,680,coal,,operating,
+964,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,East Java,Gresik PLTU,2520,coal,,operating,
+965,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Central Java,Tambak Lorok PLTU,1253,coal,,operating,
+966,,Global Energy Monitor,reference,Power Plant Reference,PLN,,PLN,Indonesia,,Central Java,Semarang PLTU,200,coal,,operating,
+967,,Global Energy Monitor,reference,Power Plant Reference,First Gen,,MERALCO,Philippines,,Luzon,Batangas Coal Power,700,coal,,operating,
+968,,Global Energy Monitor,reference,Power Plant Reference,Aboitiz,,Various,Philippines,,Mindanao,Therma Marine Inc,300,coal,,operating,
+969,,Global Energy Monitor,reference,Power Plant Reference,Alcantara,,DLPC,Philippines,,Mindanao,Davao Baseload Power,150,coal,,operating,
+970,,Global Energy Monitor,reference,Power Plant Reference,CPP,,VECO,Philippines,,Visayas,Cebu Private Power,52,coal,,operating,
+971,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Thai Binh,An Khanh Thermal,300,coal,,operating,
+972,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Quang Nam,Nong Son Thermal,30,coal,,operating,
+973,,Global Energy Monitor,reference,Power Plant Reference,Vinacomin,,EVN,Vietnam,,Thai Nguyen,Cao Ngan 3 Thermal,50,coal,,operating,
+974,,Global Energy Monitor,reference,Power Plant Reference,EVN,,EVN,Vietnam,,Bac Giang,Son Dong Thermal,220,coal,,operating,
+975,,Global Energy Monitor,reference,Power Plant Reference,KAPCO,,WAPDA,Pakistan,,Punjab,Kot Addu Power Plant,1638,coal,,operating,
+976,,Global Energy Monitor,reference,Power Plant Reference,FESCO,,NTDC,Pakistan,,Punjab,Faisalabad Power Station,450,coal,,operating,
+977,,Global Energy Monitor,reference,Power Plant Reference,GENCO-I,,NTDC,Pakistan,,Sindh,Guddu Power Station,1650,coal,,operating,
+978,,Global Energy Monitor,reference,Power Plant Reference,GENCO-II,,NTDC,Pakistan,,Punjab,Muzaffargarh Power Station,1350,coal,,operating,
+979,,Global Energy Monitor,reference,Power Plant Reference,GENCO-III,,NTDC,Pakistan,,Punjab,Nandipur Power Station,425,coal,,operating,
+980,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Narayanganj,Haripur Power Station,360,coal,,operating,
+981,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Khulna,Khulna Power Station,150,coal,,operating,
+982,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Chittagong,Raujan Power Station,210,coal,,operating,
+983,,Global Energy Monitor,reference,Power Plant Reference,BPDB,,BPDB,Bangladesh,,Chittagong,Sikalbaha Power Station,225,coal,,operating,
+984,,Global Energy Monitor,reference,Power Plant Reference,EGAT,,EGAT,Thailand,,Krabi,Krabi Power Plant,340,coal,,operating,
+985,,Global Energy Monitor,reference,Power Plant Reference,EGAT,,EGAT,Thailand,,Chachoengsao,Bang Pakong Power Plant,1242,coal,,operating,
+986,,Global Energy Monitor,reference,Power Plant Reference,EGAT,,EGAT,Thailand,,Ayutthaya,Wang Noi Power Plant,660,coal,,operating,
+987,,Global Energy Monitor,reference,Power Plant Reference,EGAT,,EGAT,Thailand,,Bangkok,South Bangkok Power Plant,1400,coal,,operating,
+988,,Global Energy Monitor,reference,Power Plant Reference,TNB,,TNB,Malaysia,,Selangor,Sultan Salahuddin Abdul Aziz Power Station,2420,coal,,operating,
+989,,Global Energy Monitor,reference,Power Plant Reference,TNB,,TNB,Malaysia,,Negeri Sembilan,Tuanku Jaafar Power Station,1500,coal,,operating,
+990,,Global Energy Monitor,reference,Power Plant Reference,TNB,,TNB,Malaysia,,Penang,Prai Power Station,350,coal,,operating,
+991,,Global Energy Monitor,reference,Power Plant Reference,TNB,,TNB,Malaysia,,Johor,Pasir Gudang Power Station,440,coal,,operating,
+992,,Global Energy Monitor,reference,Power Plant Reference,ONE,,ONEE,Morocco,,Casablanca,Mohammedia Power Station,600,coal,,operating,
+993,,Global Energy Monitor,reference,Power Plant Reference,ONE,,ONEE,Morocco,,Oriental,Jerada Power Station,165,coal,,operating,
+994,,Global Energy Monitor,reference,Power Plant Reference,VRA,,VRA,Ghana,,Western,Takoradi Power Station,550,coal,,operating,
+995,,Global Energy Monitor,reference,Power Plant Reference,VRA,,VRA,Ghana,,Greater Accra,Tema Power Station,200,coal,,operating,
+996,,Global Energy Monitor,reference,Power Plant Reference,Cenpower,,ECG,Ghana,,Greater Accra,Kpone Power Station,220,coal,,operating,
+997,,Global Energy Monitor,reference,Power Plant Reference,Sahara Power,,NBET,Nigeria,,Lagos,Egbin Power Station,1320,coal,,operating,
+998,,Global Energy Monitor,reference,Power Plant Reference,Taleveras,,NBET,Nigeria,,Rivers,Afam Power Station,650,coal,,operating,
+999,,Global Energy Monitor,reference,Power Plant Reference,Amperion,,NBET,Nigeria,,Kogi,Geregu Power Station,434,coal,,operating,
+1000,,Global Energy Monitor,reference,Power Plant Reference,NDPHC,,NBET,Nigeria,,Delta,Sapele Power Station,1020,coal,,operating,
+1001,,Global Energy Monitor,reference,Power Plant Reference,Mainstream,,NBET,Nigeria,,Niger,Shiroro Power Station,600,coal,,operating,
+1002,,Global Energy Monitor,reference,Power Plant Reference,Mainstream,,NBET,Nigeria,,Kwara,Jebba Power Station,540,coal,,operating,
+1003,,Global Energy Monitor,reference,Power Plant Reference,Mainstream,,NBET,Nigeria,,Niger,Kainji Power Station,760,coal,,operating,
+1004,,Global Energy Monitor,reference,Power Plant Reference,KenGen,,KPLC,Kenya,,Nakuru,Olkaria Power Station,745,coal,,operating,
+1005,,Global Energy Monitor,reference,Power Plant Reference,Amu Power,,KPLC,Kenya,,Lamu,Lamu Coal Power,1050,coal,,cancelled,
+1006,,Global Energy Monitor,reference,Power Plant Reference,KenGen,,KPLC,Kenya,,Mombasa,Kipevu Power Station,115,coal,,operating,
+1007,,Global Energy Monitor,reference,Power Plant Reference,KenGen,,KPLC,Kenya,,Kisumu,Muhoroni Power Station,30,coal,,operating,

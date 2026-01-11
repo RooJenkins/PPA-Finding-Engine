@@ -1,0 +1,163 @@
+# PPA Finding Engine - Search Terms Configuration
+# Multi-language search terms for finding Power Purchase Agreements
+
+english:
+  primary:
+    - "power purchase agreement"
+    - "PPA"
+    - "electricity purchase agreement"
+    - "generation agreement"
+    - "offtake agreement"
+    - "power supply agreement"
+    - "electricity supply agreement"
+    - "energy purchase agreement"
+
+  coal_specific:
+    - "coal-fired power purchase agreement"
+    - "thermal power purchase agreement"
+    - "baseload generation agreement"
+    - "coal IPP"
+    - "coal independent power producer"
+    - "steam electric generation"
+
+  legal_variants:
+    - "power sale agreement"
+    - "bulk power agreement"
+    - "wholesale power contract"
+    - "capacity purchase agreement"
+    - "energy delivery agreement"
+    - "tolling agreement"
+
+  combined_searches:
+    - '"power purchase agreement" AND coal'
+    - '"PPA" AND "thermal power"'
+    - '"generation agreement" AND "coal-fired"'
+    - '"electricity purchase" AND "baseload"'
+    - '"offtake agreement" AND "power plant"'
+
+hindi:
+  # India - Hindi translations
+  primary:
+    - "विद्युत क्रय करार"  # Power Purchase Agreement
+    - "बिजली खरीद समझौता"  # Electricity Purchase Agreement
+    - "पीपीए"  # PPA
+
+  coal_specific:
+    - "ताप विद्युत"  # Thermal Power
+    - "कोयला आधारित"  # Coal-based
+    - "तापीय संयंत्र"  # Thermal Plant
+
+indonesian:
+  # Indonesia - Bahasa Indonesia
+  primary:
+    - "Perjanjian Jual Beli Tenaga Listrik"  # Power Purchase Agreement (PJBTL)
+    - "Kontrak Pembelian Listrik"  # Electricity Purchase Contract
+
+  coal_specific:
+    - "PLTU"  # Pembangkit Listrik Tenaga Uap (Steam Power Plant)
+    - "batubara"  # Coal
+    - "pembangkit termal"  # Thermal power plant
+
+mandarin:
+  # China - Simplified Chinese
+  primary:
+    - "购电协议"  # Power Purchase Agreement
+    - "电力购买协议"  # Electricity Purchase Agreement
+    - "售电合同"  # Power Sales Contract
+
+  coal_specific:
+    - "煤电"  # Coal Power
+    - "火电"  # Thermal Power
+    - "燃煤发电"  # Coal-fired Generation
+
+spanish:
+  # Latin America
+  primary:
+    - "contrato de compraventa de energía"
+    - "acuerdo de compra de energía"
+    - "PPA"  # Used internationally
+
+  coal_specific:
+    - "central térmica"
+    - "carbón"
+    - "generación a carbón"
+
+portuguese:
+  # Brazil
+  primary:
+    - "contrato de compra de energia"
+    - "acordo de compra de energia"
+    - "PPA"
+
+  coal_specific:
+    - "usina termelétrica"
+    - "carvão"
+    - "geração a carvão"
+
+vietnamese:
+  # Vietnam
+  primary:
+    - "hợp đồng mua bán điện"  # Power Purchase Agreement
+    - "thỏa thuận mua điện"  # Electricity Purchase Agreement
+
+  coal_specific:
+    - "nhiệt điện"  # Thermal power
+    - "than"  # Coal
+    - "nhà máy điện than"  # Coal power plant
+
+urdu:
+  # Pakistan
+  primary:
+    - "بجلی خرید معاہدہ"  # Power Purchase Agreement
+    - "پی پی اے"  # PPA
+
+  coal_specific:
+    - "کوئلہ"  # Coal
+    - "تھرمل پاور"  # Thermal Power
+
+# Document type indicators
+document_type_keywords:
+  full_ppa:
+    - "power purchase agreement"
+    - "entered into"
+    - "between"
+    - "witnesseth"
+    - "whereas"
+    - "article"
+    - "schedule"
+    - "tariff"
+    - "term"
+    - "capacity"
+    - "delivery point"
+
+  amendment:
+    - "amendment"
+    - "addendum"
+    - "modification"
+    - "supplement"
+    - "revised"
+
+  exhibit:
+    - "exhibit"
+    - "attachment"
+    - "appendix"
+    - "schedule"
+
+  tariff_order:
+    - "tariff order"
+    - "rate determination"
+    - "tariff petition"
+    - "tariff approval"
+
+# Exclusion terms (to filter out irrelevant results)
+exclusions:
+  - "solar PPA"
+  - "wind PPA"
+  - "renewable PPA"
+  - "green PPA"
+  - "virtual PPA"
+  - "VPPA"
+  - "synthetic PPA"
+  - "photovoltaic"
+  - "wind farm"
+  - "solar farm"

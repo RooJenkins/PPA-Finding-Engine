@@ -1,0 +1,24 @@
+{
+  "sec_edgar": [],
+  "sec_edgar_exhibits": [],
+  "ferc": [],
+  "world_bank": [
+    {
+      "source": "World Bank PPP",
+      "title": "Power Purchase Agreement (PPA) (Example 1)",
+      "url": "https://ppp.worldbank.org/public-private-partnership/library/power-purchase-agreement-ppa-example-1"
+    },
+    {
+      "source": "World Bank PPP",
+      "title": "[PDF] Power Purchase Agreement (PPA) (Example 1)",
+      "url": "https://ppp.worldbank.org/sites/default/files/2024-09/energy%20ppa%201_0.pdf",
+      "type": "pdf"
+    },
+    {
+      "source": "World Bank PPP",
+      "title": "Power Purchase Agreements (PPAs) and Energy Purchase Agreements (EPAs)",
+      "url": "https://ppp.worldbank.org/public-private-partnership/sector/energy/energy-power-agreements/power-purchase-agreements"
+    }
+  ],
+  "analyzed_ppas": []
+}

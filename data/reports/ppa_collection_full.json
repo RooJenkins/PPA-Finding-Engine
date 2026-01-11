@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-01-09T15:23:05.675563",
+  "total_ppas": 10,
+  "coal_ppas": 2,
+  "total_capacity_mw": 5047.0,
+  "statistics": {
+    "by_source": {
+      "SEC EDGAR": 3,
+      "World Bank/PPIAF": 1,
+      "India CERC": 5,
+      "ADB": 1
+    },
+    "by_country": {
+      "United States": 3,
+      "International": 1,
+      "India": 6
+    },
+    "by_fuel_type": {
+      "natural_gas": 1,
+      "coal": 2
+    }
+  },
+  "ppas": [
+    {
+      "source": "SEC EDGAR",
+      "title": "Pacificorp Power Purchase Agreement for Large Scale Power Plants",
+      "url": "https://www.sec.gov/Archives/edgar/data/783325/000119312507041253/dex1046b.htm",
+      "company": "Pacificorp",
+      "country": "United States",
+      "state": "Arizona",
+      "capacity_mw": 45.0,
+      "term_years": null,
+      "fuel_type": "natural_gas",
+      "price_per_mwh": null,
+      "document_type": "PPA",
+      "content_length": 460008,
+      "local_file": "data/raw/sec_Pacificorp_Power_Purchase_Agre.html"
+    },
+    {
+      "source": "SEC EDGAR",
+      "title": "Electric Energy Inc (EEI) Power Supply Agreement - Coal-fired Joppa Station",
+      "url": "https://www.sec.gov/Archives/edgar/data/49816/000119312510043155/dex102.htm",
+      "company": "Electric Energy Inc",
+      "country": "United States",
+      "state": "Illinois",
+      "capacity_mw": 1002.0,
+      "term_years": null,
+      "fuel_type": "coal",
+      "price_per_mwh": null,
+      "document_type": "PPA",
+      "content_length": 16101,
+      "local_file": "data/raw/sec_Electric_Energy_Inc__EEI__Powe.html"
+    },
+    {
+      "source": "SEC EDGAR",
+      "title": "Dominion Master Power Purchase and Sale Agreement",
+      "url": "https://www.sec.gov/Archives/edgar/data/31978/000119312505099245/dex1003.htm",
+      "company": "Dominion Energy",
+      "country": "United States",
+      "state": "Colorado",
+      "capacity_mw": null,
+      "term_years": null,
+      "fuel_type": null,
+      "price_per_mwh": null,
+      "document_type": "PPA",
+      "content_length": 194000,
+      "local_file": "data/raw/sec_Dominion_Master_Power_Purchase.html"
+    },
+    {
+      "source": "World Bank/PPIAF",
+      "title": "PPIAF Power Purchase Agreement Example 2",
+      "url": "https://ppiaf.org/documents/1825",
+      "country": "International",
+      "fuel_type": null,
+      "capacity_mw": null,
+      "term_years": null,
+      "document_type": "PPA Template"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulati",
+      "url": "https://cercind.gov.in/2026/Orders/516-TT-2025.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "file_type": "pdf"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Section 62 read with Section 79 (1)(d) of the Electricity Act, 2003 and under Regulat",
+      "url": "https://cercind.gov.in/2026/Orders/197-TT-2025.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "file_type": "pdf"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003, and under Regulat",
+      "url": "https://cercind.gov.in/2026/Orders/635-TT-2025.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "file_type": "pdf"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under the Regu",
+      "url": "https://cercind.gov.in/2026/Orders/456-TT-2024.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "file_type": "pdf"
+    },
+    {
+      "source": "India CERC",
+      "title": "Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003, and under Regulat",
+      "url": "https://cercind.gov.in/2026/Orders/497-TT-2025.pdf",
+      "country": "India",
+      "document_type": "Tariff Order",
+      "file_type": "pdf"
+    },
+    {
+      "source": "ADB",
+      "url": "https://www.adb.org/projects/41946-014/main",
+      "title": "Mundra Ultra Mega Power Project (India)",
+      "country": "India",
+      "capacity_mw": 4000,
+      "fuel_type": "coal",
+      "document_type": "Project"
+    }
+  ]
+}
